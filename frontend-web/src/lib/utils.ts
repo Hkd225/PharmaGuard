@@ -6,7 +6,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatEpoch(epoch?: number | null): string {
-  if (!epoch) return "Tidak tersedia";
+  if (!epoch) return "Not available";
   return new Date(epoch * 1000).toLocaleString("id-ID", {
     dateStyle: "medium",
     timeStyle: "short",

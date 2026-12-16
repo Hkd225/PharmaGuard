@@ -9,8 +9,10 @@ import {
   HelpCircle,
   LayoutDashboard,
   Menu,
+  Moon,
   Settings,
   ShieldCheck,
+  Sun,
   X,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -23,11 +25,11 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   {
-    group: "Ruang Kerja",
+    group: "Workspace",
     items: [
-      { to: "/", label: "Ringkasan", icon: LayoutDashboard, end: true },
-      { to: "/investigations", label: "Investigasi", icon: FolderSearch },
-      { to: "/documents", label: "Dokumen", icon: FileText },
+      { to: "/", label: "Overview", icon: LayoutDashboard, end: true },
+      { to: "/investigations", label: "Investigations", icon: FolderSearch },
+      { to: "/documents", label: "Documents", icon: FileText },
     ],
   },
   {
@@ -38,29 +40,55 @@ const NAV = [
     ],
   },
   {
-    group: "Pembelajaran",
+    group: "Learning",
     items: [
       { to: "/demo", label: "Demo Center", icon: GraduationCap },
       { to: "/help", label: "Help Center", icon: HelpCircle },
     ],
   },
   {
-    group: "Sistem",
-    items: [{ to: "/settings", label: "Pengaturan", icon: Settings }],
+    group: "System",
+    items: [{ to: "/settings", label: "Settings", icon: Settings }],
   },
 ];
 
 function pageLabel(pathname: string): string {
-  if (pathname.startsWith("/investigations/new")) return "Investigasi baru";
+  if (pathname.startsWith("/investigations/new")) return "Investigations baru";
   if (pathname.startsWith("/investigations/")) return "Workspace investigasi";
-  if (pathname.startsWith("/investigations")) return "Investigasi";
-  if (pathname.startsWith("/documents")) return "Dokumen";
+  if (pathname.startsWith("/investigations")) return "Investigations";
+  if (pathname.startsWith("/documents")) return "Documents";
   if (pathname.startsWith("/review")) return "Quality Review";
   if (pathname.startsWith("/audit")) return "Audit";
   if (pathname.startsWith("/demo")) return "Demo Center";
   if (pathname.startsWith("/help")) return "Help Center";
-  if (pathname.startsWith("/settings")) return "Pengaturan";
-  return "Ringkasan";
+  if (pathname.startsWith("/settings")) return "Settings";
+  return "Overview";
+}
+
+
+function ThemeToggle() {
+  const [dark, setDark] = React.useState(
+    () => typeof document !== "undefined" && document.documentElement.classList.contains("dark"),
+  );
+  React.useEffect(() => {
+    document.documentElement.classList.toggle("dark", dark);
+    try {
+      localStorage.setItem("pg_theme", dark ? "dark" : "light");
+    } catch {
+      /* storage unavailable - theme stays for this session */
+    }
+  }, [dark]);
+  return (
+    <button
+      type="button"
+      aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
+      title={dark ? "Light theme" : "Dark theme"}
+      className="rounded-md border border-line p-1.5 text-ink-2 hover:bg-canvas hover:text-ink"
+      onClick={() => setDark((value) => !value)}
+    >
+      {dark ? <Sun size={15} /> : <Moon size={15} />}
+    </button>
+  );
 }
 
 function EnvironmentBanner({ mode, dataDir }: { mode: string; dataDir: string }) {
@@ -68,7 +96,7 @@ function EnvironmentBanner({ mode, dataDir }: { mode: string; dataDir: string })
   if (production) {
     return (
       <div role="alert" className="border-b border-danger/30 bg-danger-soft px-4 py-2 text-[12px] font-medium text-danger">
-        PRODUCTION DATABASE TERDETEKSI - operasi tulis diblokir pada mode demo. Tidak ada perpindahan otomatis ke production.
+        PRODUCTION DATABASE DETECTED - write operations are blocked in demo mode. There is no automatic switch to production.
       </div>
     );
   }
@@ -81,7 +109,7 @@ function EnvironmentBanner({ mode, dataDir }: { mode: string; dataDir: string })
           : "SYNTHETIC DEMO ENVIRONMENT - TEMPORARY DATABASE - NOT PRODUCTION"}
       </span>
       <span className="ml-2">
-        Database: {dataDir || "tidak diketahui"} · Koneksi production: TIDAK · Data: {pilot ? "sesuai kebijakan pilot" : "SYNTHETIC / FICTIONAL"}
+        Database: {dataDir || "unknown"} · Production connection: NO · Data: {pilot ? "per pilot policy" : "SYNTHETIC / FICTIONAL"}
       </span>
     </div>
   );
@@ -90,15 +118,15 @@ function EnvironmentBanner({ mode, dataDir }: { mode: string; dataDir: string })
 function DemoIdentityPanel() {
   const { actorId, role, setActor } = useAuth();
   return (
-    <div className="rounded-md border border-white/15 bg-white/5 p-3">
+    <div className="rounded-md border border-white/15 bg-surface/5 p-3">
       <p className="text-[11px] font-semibold uppercase tracking-wide text-white/70">
         Simulated demo identity
       </p>
       <p className="mt-1 text-[11px] leading-relaxed text-white/70">
-        Hanya untuk data sintetis. Backend tetap menjadi otoritas.
+        Synthetic data only. The backend remains the authority.
       </p>
       <Select
-        aria-label="Role demo"
+        aria-label="Demo role"
         className="mt-2 h-8 border-white/20 bg-navy-2 text-[12px] text-white"
         value={role}
         onChange={(e) => setActor(actorId, e.target.value)}
@@ -110,7 +138,7 @@ function DemoIdentityPanel() {
         ))}
       </Select>
       <Input
-        aria-label="Actor ID demo"
+        aria-label="Demo actor ID"
         className="mt-2 h-8 border-white/20 bg-navy-2 text-[12px] text-white"
         value={actorId}
         onChange={(e) => setActor(e.target.value, role)}
@@ -134,11 +162,11 @@ export function AppShell() {
           <p className="text-[15px] font-bold tracking-wide">PHARMAGUARD AI</p>
           <p className="text-[11px] text-white/70">Quality Investigation</p>
         </div>
-        <button className="md:hidden" aria-label="Tutup navigasi" onClick={() => setMobileOpen(false)}>
+        <button className="md:hidden" aria-label="Close navigation" onClick={() => setMobileOpen(false)}>
           <X size={18} />
         </button>
       </div>
-      <nav className="pg-scroll flex-1 overflow-y-auto px-2 pb-3" aria-label="Navigasi utama">
+      <nav className="pg-scroll flex-1 overflow-y-auto px-2 pb-3" aria-label="Navigation utama">
         {NAV.map((group) => (
           <div key={group.group} className="mt-3">
             <p className="px-3 text-[10px] font-semibold uppercase tracking-widest text-white/60">
@@ -157,8 +185,8 @@ export function AppShell() {
                       cn(
                         "flex items-center gap-2.5 rounded-md px-3 py-2 text-[13px] transition-colors",
                         isActive
-                          ? "bg-white/12 font-semibold text-white"
-                          : "text-white/70 hover:bg-white/8 hover:text-white",
+                          ? "bg-surface/12 font-semibold text-white"
+                          : "text-white/70 hover:bg-surface/8 hover:text-white",
                       )
                     }
                   >
@@ -175,12 +203,12 @@ export function AppShell() {
         {mode === "demo" ? (
           <DemoIdentityPanel />
         ) : token ? (
-          <div className="rounded-md border border-white/15 bg-white/5 p-3 text-[11px] text-white/70">
+          <div className="rounded-md border border-white/15 bg-surface/5 p-3 text-[11px] text-white/70">
             <p className="font-semibold text-white">Pilot session</p>
             <p className="mt-1 break-all">{actorId}</p>
             <p>Role: {role}</p>
             <Button
-              className="mt-2 h-7 w-full border-white/25 bg-transparent text-white hover:bg-white/10"
+              className="mt-2 h-7 w-full border-white/25 bg-transparent text-white hover:bg-surface/10"
               size="sm"
               variant="secondary"
               onClick={() => setToken(undefined)}
@@ -189,8 +217,8 @@ export function AppShell() {
             </Button>
           </div>
         ) : (
-          <div className="rounded-md border border-white/15 bg-white/5 p-3 text-[11px] text-white/60">
-            Mode pilot: masuk dengan akun lokal di halaman utama.
+          <div className="rounded-md border border-white/15 bg-surface/5 p-3 text-[11px] text-white/60">
+            Pilot mode: sign in with a local account on the main page.
           </div>
         )}
       </div>
@@ -203,14 +231,14 @@ export function AppShell() {
       {mobileOpen ? (
         <div className="fixed inset-0 z-40 flex md:hidden">
           <div className="w-64">{sidebar}</div>
-          <button className="flex-1 bg-black/40" aria-label="Tutup" onClick={() => setMobileOpen(false)} />
+          <button className="flex-1 bg-black/40" aria-label="Close" onClick={() => setMobileOpen(false)} />
         </div>
       ) : null}
       <div className="flex min-w-0 flex-1 flex-col">
         <header className="sticky top-0 z-30 border-b border-line bg-surface/95 backdrop-blur">
           <div className="flex items-center justify-between gap-3 px-4 py-3 md:px-6">
             <div className="flex items-center gap-2 text-[13px] text-ink-2">
-              <button className="md:hidden" aria-label="Buka navigasi" onClick={() => setMobileOpen(true)}>
+              <button className="md:hidden" aria-label="Open navigation" onClick={() => setMobileOpen(true)}>
                 <Menu size={18} />
               </button>
               <span>PharmaGuard</span>
@@ -218,11 +246,12 @@ export function AppShell() {
               <span className="font-medium text-ink">{pageLabel(pathname)}</span>
             </div>
             <div className="flex items-center gap-2">
+              <ThemeToggle />
               <Badge variant={meta.isError ? "danger" : "teal"}>
-                {meta.isError ? "API TERPUTUS" : "API SIAP"}
+                {meta.isError ? "API DISCONNECTED" : "API READY"}
               </Badge>
               <Badge variant={mode === "pilot" ? "info" : "warning"}>
-                MODE {mode.toUpperCase()}
+                {mode.toUpperCase()} MODE
               </Badge>
               <Badge variant="neutral">v{meta.data?.version ?? "?"}</Badge>
             </div>
@@ -234,14 +263,14 @@ export function AppShell() {
             <PilotTokenGate />
           ) : (
             <React.Suspense
-              fallback={<p className="py-6 text-[13px] text-ink-2">Memuat halaman...</p>}
+              fallback={<p className="py-6 text-[13px] text-ink-2">Loading page...</p>}
             >
               <Outlet />
             </React.Suspense>
           )}
         </main>
         <footer className="border-t border-line px-4 py-3 text-[11px] text-ink-2 md:px-8">
-          Prototipe sintetis - bukan production-ready, bukan GMP-compliant. Keputusan tetap milik manusia.
+          Synthetic prototype - not production-ready, not GMP-compliant. Decisions remain human.
         </footer>
       </div>
     </div>
@@ -292,10 +321,10 @@ function PilotTokenGate() {
       {oidc ? (
         <div className="mt-4">
           <Button className="w-full" onClick={() => (window.location.href = "/auth/oidc/login")}>
-            Masuk dengan penyedia identitas (SSO)
+            Sign in with identity provider (SSO)
           </Button>
           <p className="mt-2 text-[12px] text-ink-2">
-            Anda akan diarahkan ke penyedia identitas resmi, lalu kembali ke aplikasi.
+            You will be redirected to the official identity provider and then back to the application.
           </p>
         </div>
       ) : null}
@@ -323,12 +352,12 @@ function PilotTokenGate() {
                  onChange={(e) => setPassword(e.target.value)} />
         </div>
         <Button type="submit" disabled={busy || !username || !password}>
-          {busy ? "Memeriksa..." : "Masuk"}
+          {busy ? "Checking..." : "Masuk"}
         </Button>
       </form>
       <details className="mt-5 rounded-md border border-line p-3">
         <summary className="cursor-pointer text-[12px] font-medium text-ink-2">
-          Akses teknis dengan Bearer token
+          Technical access with a Bearer token
         </summary>
         <div className="mt-2 flex gap-2">
           <Input type="password" placeholder="Bearer token" value={tokenValue}
@@ -338,7 +367,7 @@ function PilotTokenGate() {
             Gunakan token
           </Button>
         </div>
-        <p className="mt-2 text-[11px] text-ink-2">Token hanya disimpan di sesi ini.</p>
+        <p className="mt-2 text-[11px] text-ink-2">The token is stored only in this session.</p>
       </details>
     </div>
   );

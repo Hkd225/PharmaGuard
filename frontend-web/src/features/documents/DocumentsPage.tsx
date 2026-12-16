@@ -53,7 +53,7 @@ export function DocumentsPage() {
     upload.reset();
     if (!f) return;
     const ext = `.${f.name.split(".").pop()?.toLowerCase()}`;
-    if (!ALLOWED.includes(ext)) setFileError(`Ekstensi ${ext} tidak didukung. Didukung: ${ALLOWED.join(", ")}.`);
+    if (!ALLOWED.includes(ext)) setFileError(`Extension ${ext} is not supported. Supported: ${ALLOWED.join(", ")}.`);
     else if (f.size > MAX_MB * 1024 * 1024) setFileError(`Ukuran melebihi batas ${MAX_MB} MB.`);
     else if (f.size === 0) setFileError("File kosong.");
   }
@@ -71,14 +71,14 @@ export function DocumentsPage() {
   return (
     <div>
       <PageHeader
-        title="Dokumen"
-        description="Unggah dokumen sumber, kelola versi, dan setujui SOP. Persetujuan versi SOP hanya dapat dilakukan manusia."
+        title="Documents"
+        description="Upload source documents, manage versions, and approve SOPs. SOP version approval is human-only."
       />
 
       <div className="grid gap-5 xl:grid-cols-[1fr_1.6fr]">
         <Card>
           <CardContent>
-            <h2 className="text-[15px] font-semibold">Unggah dokumen</h2>
+            <h2 className="text-[15px] font-semibold">Upload document</h2>
             <p className="mt-1 text-[12px] text-ink-2">
               Format didukung: {ALLOWED.join(", ")} · maksimal {MAX_MB} MB.
             </p>
@@ -86,14 +86,14 @@ export function DocumentsPage() {
               type="file"
               accept={ALLOWED.join(",")}
               className="mt-3 block w-full text-[13px]"
-              aria-label="Pilih dokumen"
+              aria-label="Select document"
               onChange={(e) => onSelect(e.target.files?.[0] ?? null)}
             />
             {file ? (
               <div className="mt-3 rounded-md border border-line p-3 text-[12px]">
                 <p className="font-medium">{file.name}</p>
                 <p className="text-ink-2">
-                  {(file.size / 1024).toFixed(1)} KB · {file.type || "tipe tidak diketahui"}
+                  {(file.size / 1024).toFixed(1)} KB · {file.type || "unknown type"}
                 </p>
                 <p className="mt-1 text-ink-2">
                   Alur: File dipilih → Validasi → Upload → Ingestion → Normalisasi → Klasifikasi → Chunking → Index.
@@ -112,17 +112,17 @@ export function DocumentsPage() {
             {upload.isError ? (
               <div className="mt-3">
                 <Alert variant="danger" title="Upload gagal">
-                  {upload.error instanceof Error ? upload.error.message : "Kesalahan tidak diketahui."}
+                  {upload.error instanceof Error ? upload.error.message : "Unknown error."}
                 </Alert>
               </div>
             ) : null}
             {upload.data ? (
               <div className="mt-3">
-                <Alert variant="success" title="Dokumen diterima backend">
+                <Alert variant="success" title="Documents diterima backend">
                   <KeyValue label="Document ID" value={upload.data.document_id} />
                   <KeyValue label="Tipe" value={upload.data.doc_type} />
                   <KeyValue label="Status" value={upload.data.status} />
-                  <KeyValue label="Versi" value={upload.data.versions.map((v) => v.version).join(", ") || "tidak tersedia"} />
+                  <KeyValue label="Version" value={upload.data.versions.map((v) => v.version).join(", ") || "not available"} />
                   <p className="mt-1 text-[11px]">
                     Status tersimpan ≠ jumlah chunk/index. Jumlah chunk dan index tidak diekspos API ini.
                   </p>
@@ -136,14 +136,14 @@ export function DocumentsPage() {
           <CardContent>
             <div className="flex flex-wrap items-end gap-2">
               <div className="min-w-48 flex-1">
-                <Input placeholder="Cari nama atau ID..." value={search} onChange={(e) => setSearch(e.target.value)} aria-label="Cari dokumen" />
+                <Input placeholder="Search name or ID..." value={search} onChange={(e) => setSearch(e.target.value)} aria-label="Search documents" />
               </div>
-              <Select className="w-40" value={typeFilter} onChange={(e) => setTypeFilter(e.target.value)} aria-label="Filter tipe">
-                <option value="all">Semua tipe</option>
+              <Select className="w-40" value={typeFilter} onChange={(e) => setTypeFilter(e.target.value)} aria-label="Filter type">
+                <option value="all">All types</option>
                 {types.map((t) => <option key={t} value={t}>{t}</option>)}
               </Select>
               <Select className="w-40" value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} aria-label="Filter status">
-                <option value="all">Semua status</option>
+                <option value="all">All statuses</option>
                 {statuses.map((t) => <option key={t} value={t}>{t}</option>)}
               </Select>
             </div>
@@ -151,17 +151,17 @@ export function DocumentsPage() {
             {documents.isLoading ? (
               <Skeleton className="mt-3 h-40" />
             ) : filtered.length === 0 ? (
-              <div className="mt-3"><EmptyState title="Belum ada dokumen" description="Unggah dokumen pertama di panel kiri." /></div>
+              <div className="mt-3"><EmptyState title="No documents yet" description="Upload the first document in the left panel." /></div>
             ) : (
               <div className="mt-3 overflow-x-auto">
                 <table className="w-full text-left text-[12px]">
                   <thead className="bg-canvas text-[11px] uppercase text-ink-2">
                     <tr>
-                      <th className="px-3 py-2">Nama</th>
+                      <th className="px-3 py-2">Name</th>
                       <th className="px-3 py-2">Tipe</th>
                       <th className="px-3 py-2">Status</th>
-                      <th className="px-3 py-2">Versi</th>
-                      <th className="px-3 py-2">Aksi</th>
+                      <th className="px-3 py-2">Version</th>
+                      <th className="px-3 py-2">Action</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-line">
@@ -194,14 +194,14 @@ export function DocumentsPage() {
           <CardContent>
             <div className="flex items-center justify-between">
               <h2 className="text-[15px] font-semibold">Detail dokumen <span className="font-mono text-[12px] text-ink-2">{detailId}</span></h2>
-              <Button size="sm" variant="ghost" onClick={() => setDetailId(null)}>Tutup</Button>
+              <Button size="sm" variant="ghost" onClick={() => setDetailId(null)}>Close</Button>
             </div>
             {detail.isLoading ? <Skeleton className="mt-3 h-24" /> : null}
             {detail.isError ? <ErrorPanel error={detail.error} /> : null}
             {detail.data ? (
               <div className="mt-3">
                 <KeyValue label="Judul" value={detail.data.title} />
-                <KeyValue label="Nama file" value={detail.data.name} />
+                <KeyValue label="Name file" value={detail.data.name} />
                 <KeyValue label="Tipe" value={detail.data.doc_type} />
                 <KeyValue label="Status" value={detail.data.status} />
                 <KeyValue label="Owner role" value={detail.data.owner_role} />
@@ -232,7 +232,7 @@ export function DocumentsPage() {
                   </Button>
                   {approve.isError ? (
                     <span className="text-[12px] text-danger">
-                      {approve.error instanceof Error ? approve.error.message : "Gagal menyetujui."}
+                      {approve.error instanceof Error ? approve.error.message : "Failed menyetujui."}
                     </span>
                   ) : null}
                   {approve.data ? (

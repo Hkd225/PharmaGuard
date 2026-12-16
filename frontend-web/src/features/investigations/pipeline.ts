@@ -69,23 +69,23 @@ export const STAGE_META: Record<
   },
 };
 
-export type StageView = "Selesai" | "Siap dijalankan" | "Gagal" | "Belum dijalankan";
+export type StageView = "Done" | "Ready to run" | "Failed" | "Not run";
 
 export function stageState(
   stage: StageKey,
   inv?: Investigation,
   outputs: AgentOutput[] = [],
 ): StageView {
-  if (!inv) return "Belum dijalankan";
+  if (!inv) return "Not run";
   const meta = STAGE_META[stage];
   const completed = outputs.some((o) => o.agent_id === meta.agent && o.status === "completed");
-  if (completed) return "Selesai";
+  if (completed) return "Done";
   const current = STATE_ORDER.indexOf(inv.status);
-  if (current < 0) return "Belum dijalankan";
+  if (current < 0) return "Not run";
   const target = STATE_ORDER.indexOf(meta.status);
-  if (target <= current) return "Gagal";
-  if (target === current + 1) return "Siap dijalankan";
-  return "Belum dijalankan";
+  if (target <= current) return "Failed";
+  if (target === current + 1) return "Ready to run";
+  return "Not run";
 }
 
 export const STAGE_ORDER: StageKey[] = [

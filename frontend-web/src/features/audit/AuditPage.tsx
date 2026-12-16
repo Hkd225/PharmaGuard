@@ -17,11 +17,11 @@ export function AuditPage() {
     <div>
       <PageHeader
         title="Audit Trail"
-        description="Riwayat tindakan yang tercatat sistem, dengan verifikasi rantai hash. Audit hanya dapat dibaca role dengan izin view_audit_log."
+        description="Recorded action history with hash-chain verification. Audit is readable only by roles with view_audit_log permission."
       />
       <div className="mb-4 max-w-md">
-        <Select value={selected ?? ""} onChange={(e) => setSelected(e.target.value || null)} aria-label="Pilih investigasi untuk audit">
-          <option value="">Pilih investigasi...</option>
+        <Select value={selected ?? ""} onChange={(e) => setSelected(e.target.value || null)} aria-label="Select an investigation for audit">
+          <option value="">Select an investigation...</option>
           {(investigations.data ?? []).map((i) => (
             <option key={i.investigation_id} value={i.investigation_id}>
               {i.investigation_id} - {i.title}
@@ -31,12 +31,12 @@ export function AuditPage() {
       </div>
 
       {!selected ? (
-        <EmptyState title="Pilih investigasi" description="Audit ditampilkan per investigasi." />
+        <EmptyState title="Select an investigation" description="Audit is shown per investigation." />
       ) : audit.isLoading ? (
         <Skeleton className="h-40" />
       ) : audit.isError ? (
-        <Alert variant="warning" title="Audit tidak dapat dibaca">
-          Role Anda saat ini: <strong>{role}</strong>.{" "}
+        <Alert variant="warning" title="Audit cannot be read">
+          Your current role: <strong>{role}</strong>.{" "}
           {audit.error instanceof Error ? audit.error.message : "Akses ditolak."} Gunakan role qa_auditor, qa_reviewer,
           qa_approver, atau it_admin.
         </Alert>
@@ -44,13 +44,13 @@ export function AuditPage() {
         <div className="space-y-4">
           <div className="flex flex-wrap gap-2">
             <Badge variant={audit.data.chain_verified ? "success" : "danger"}>
-              Hash chain {audit.data.chain_verified ? "VALID" : "TIDAK VALID"}
+              Hash chain {audit.data.chain_verified ? "VALID" : "NOT VALID"}
             </Badge>
             <Badge variant="neutral">{audit.data.count} event investigasi</Badge>
             <Badge variant="neutral">panjang rantai global {audit.data.chain_length}</Badge>
           </div>
           {!audit.data.chain_verified ? (
-            <Alert variant="danger" title="Rantai tidak valid">
+            <Alert variant="danger" title="Chain is not valid">
               <ul className="list-disc pl-4">{audit.data.chain_issues.map((i, n) => <li key={n}>{i}</li>)}</ul>
             </Alert>
           ) : null}
@@ -59,10 +59,10 @@ export function AuditPage() {
               <table className="w-full text-left text-[12px]">
                 <thead className="bg-canvas text-[11px] uppercase text-ink-2">
                   <tr>
-                    <th className="px-3 py-2">Waktu</th>
+                    <th className="px-3 py-2">Time</th>
                     <th className="px-3 py-2">Actor</th>
                     <th className="px-3 py-2">Role</th>
-                    <th className="px-3 py-2">Aksi</th>
+                    <th className="px-3 py-2">Action</th>
                     <th className="px-3 py-2">Prev hash</th>
                     <th className="px-3 py-2">Event hash</th>
                     <th className="px-3 py-2" />
@@ -78,7 +78,7 @@ export function AuditPage() {
                       <td className="px-3 py-2 font-mono text-[10px]">{shortId(e.previous_hash, 8)}</td>
                       <td className="px-3 py-2 font-mono text-[10px]">{shortId(e.event_hash, 8)}</td>
                       <td className="px-3 py-2">
-                        <button className="text-teal hover:underline" onClick={() => setDetailId(e.event_id)}>Detail</button>
+                        <button className="text-teal hover:underline" onClick={() => setDetailId(e.event_id)}>Details</button>
                       </td>
                     </tr>
                   ))}
@@ -91,7 +91,7 @@ export function AuditPage() {
               <CardContent>
                 <div className="flex items-center justify-between">
                   <h3 className="text-[14px] font-semibold">Detail event {detailId}</h3>
-                  <button className="text-[12px] text-teal hover:underline" onClick={() => setDetailId(null)}>Tutup</button>
+                  <button className="text-[12px] text-teal hover:underline" onClick={() => setDetailId(null)}>Close</button>
                 </div>
                 <JsonView value={audit.data.events.find((e) => e.event_id === detailId)} />
               </CardContent>

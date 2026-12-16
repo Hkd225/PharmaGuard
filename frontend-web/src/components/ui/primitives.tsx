@@ -22,7 +22,7 @@ export const Input = React.forwardRef<HTMLInputElement, React.InputHTMLAttribute
     <input
       ref={ref}
       className={cn(
-        "h-9 w-full rounded-md border border-line bg-white px-3 text-sm text-ink placeholder:text-ink-2/70 focus-visible:border-teal",
+        "h-9 w-full rounded-md border border-line bg-surface px-3 text-sm text-ink placeholder:text-ink-2/70 focus-visible:border-teal",
         className,
       )}
       {...props}
@@ -36,7 +36,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTML
     <textarea
       ref={ref}
       className={cn(
-        "w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-ink-2/70 focus-visible:border-teal",
+        "w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-2/70 focus-visible:border-teal",
         className,
       )}
       {...props}
@@ -53,7 +53,7 @@ export function Select({ className, ...props }: React.SelectHTMLAttributes<HTMLS
   return (
     <select
       className={cn(
-        "h-9 w-full rounded-md border border-line bg-white px-3 text-sm text-ink focus-visible:border-teal",
+        "h-9 w-full rounded-md border border-line bg-surface px-3 text-sm text-ink focus-visible:border-teal",
         className,
       )}
       {...props}
@@ -146,7 +146,7 @@ export function PageHeader({
 
 export function TechnicalDetails({
   children,
-  label = "Detail teknis (untuk admin)",
+  label = "Details teknis (untuk admin)",
 }: {
   children: React.ReactNode;
   label?: string;
@@ -163,7 +163,7 @@ export function KeyValue({ label, value }: { label: string; value?: React.ReactN
   return (
     <div className="flex items-baseline gap-2 py-0.5 text-[13px]">
       <span className="w-44 shrink-0 text-ink-2">{label}</span>
-      <span className="font-medium text-ink">{value === undefined || value === null || value === "" ? "Tidak tersedia" : value}</span>
+      <span className="font-medium text-ink">{value === undefined || value === null || value === "" ? "Not available" : value}</span>
     </div>
   );
 }

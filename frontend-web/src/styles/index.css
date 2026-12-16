@@ -22,6 +22,28 @@
 }
 
 @layer base {
+  /* Dark theme: override the semantic tokens so every utility adapts. */
+  .dark {
+    color-scheme: dark;
+    --color-canvas: #0f1720;
+    --color-surface: #16202b;
+    --color-ink: #e6edf3;
+    --color-ink-2: #9aa8b8;
+    --color-line: #26333f;
+    --color-navy: #0b1220;
+    --color-navy-2: #152238;
+    --color-teal: #2dd4bf;
+    --color-teal-soft: #0f2a26;
+    --color-success: #4ade80;
+    --color-success-soft: #0f2417;
+    --color-warning: #fbbf24;
+    --color-warning-soft: #2a1f0b;
+    --color-danger: #f87171;
+    --color-danger-soft: #2a1212;
+    --color-info: #60a5fa;
+    --color-info-soft: #10203a;
+  }
+
   html,
   body,
   #root {

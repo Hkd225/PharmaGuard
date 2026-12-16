@@ -19,7 +19,7 @@ function rcaOutput(data: Record<string, unknown>): AgentOutput {
 
 describe("labels", () => {
   it("translates known statuses and falls back to readable text", () => {
-    expect(statusLabel("human_review")).toBe("Menunggu pemeriksaan manusia");
+    expect(statusLabel("human_review")).toBe("Pending pemeriksaan manusia");
     expect(statusLabel("some_new_state")).toBe("some new state");
   });
 
@@ -49,7 +49,7 @@ describe("components", () => {
   it("renders the help center with topics", () => {
     render(<HelpPage />);
     expect(screen.getByRole("heading", { name: "Help Center" })).toBeInTheDocument();
-    expect(screen.getByText("Apa itu Evidence (bukti)?")).toBeInTheDocument();
-    expect(screen.getByText("Alur kerja singkat")).toBeInTheDocument();
+    expect(screen.getByText("What is Evidence?")).toBeInTheDocument();
+    expect(screen.getByText("Workflow at a glance")).toBeInTheDocument();
   });
 });

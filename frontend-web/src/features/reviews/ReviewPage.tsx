@@ -47,7 +47,7 @@ export function ReviewPage() {
       await qc.invalidateQueries({ queryKey: queryKeys.pending });
       await qc.invalidateQueries({ queryKey: queryKeys.artifacts(selected) });
       await artifacts.refetch();
-      setFeedback({ kind: "ok", message: "Tindakan berhasil dicatat oleh backend." });
+      setFeedback({ kind: "ok", message: "Action berhasil dicatat oleh backend." });
       setConfirmed(false);
     } catch (err) {
       setFeedback({ kind: "err", message: err instanceof Error ? err.message : String(err) });
@@ -60,15 +60,15 @@ export function ReviewPage() {
     <div>
       <PageHeader
         title="Human Review & Approval"
-        description={`Antrean review manusia. Role aktif: ${role}. AI/system tidak dapat menyetujui; keputusan hanya untuk manusia berwenang.`}
+        description={`Human review queue. Active role: ${role}. AI/system cannot approve; decisions are for authorized humans only.`}
       />
 
       <Card className="mb-5">
         <CardContent>
-          <h2 className="text-[15px] font-semibold">Antrean review</h2>
+          <h2 className="text-[15px] font-semibold">Review queue</h2>
           {pending.isLoading ? <Skeleton className="mt-2 h-20" /> : null}
           {(pending.data ?? []).length === 0 ? (
-            <p className="mt-2 text-[13px] text-ink-2">Tidak ada investigasi yang menunggu review.</p>
+            <p className="mt-2 text-[13px] text-ink-2">No investigations awaiting review.</p>
           ) : (
             <div className="mt-2 overflow-x-auto">
               <table className="w-full text-left text-[12px]">
@@ -92,13 +92,13 @@ export function ReviewPage() {
       </Card>
 
       {list.length === 0 ? (
-        <EmptyState title="Belum ada investigasi" />
+        <EmptyState title="No investigations yet" />
       ) : (
         <>
           <div className="mb-4 max-w-md">
             <label className="mb-1 block text-[13px] font-medium">Investigasi untuk ditinjau</label>
-            <Select aria-label="Investigasi untuk ditinjau" value={selected ?? ""} onChange={(e) => { setSelected(e.target.value || null); setConfirmed(false); setFeedback(null); }}>
-              <option value="">Pilih investigasi...</option>
+            <Select aria-label="Investigations untuk ditinjau" value={selected ?? ""} onChange={(e) => { setSelected(e.target.value || null); setConfirmed(false); setFeedback(null); }}>
+              <option value="">Select an investigation...</option>
               {list.map((i) => (
                 <option key={i.investigation_id} value={i.investigation_id}>
                   {i.investigation_id} - {i.title}
@@ -109,8 +109,8 @@ export function ReviewPage() {
 
           {selected ? (
             artifacts.isLoading ? <Skeleton className="h-48" /> : artifacts.isError ? (
-              <Alert variant="danger" title="Gagal memuat investigasi">
-                {artifacts.error instanceof Error ? artifacts.error.message : "Kesalahan tidak diketahui."}
+              <Alert variant="danger" title="Failed to load investigation">
+                {artifacts.error instanceof Error ? artifacts.error.message : "Unknown error."}
               </Alert>
             ) : inv ? (
               <Card>
@@ -125,21 +125,21 @@ export function ReviewPage() {
                     <KeyValue label="Pemilik" value={inv.owner_actor_id} />
                     <KeyValue label="Prioritas" value={inv.priority} />
                     <KeyValue label="Status" value={statusLabel(inv.status)} />
-                    <KeyValue label="Hipotesis" value={inv.hypothesis_ids.length} />
+                    <KeyValue label="Hypotheses" value={inv.hypothesis_ids.length} />
                     <KeyValue label="CAPA" value={inv.capa_ids.length} />
-                    <KeyValue label="Laporan" value={inv.report_id ?? "belum ada"} />
-                    <KeyValue label="Konflik material" value={conflicts.data?.unresolved_count ?? "tidak tersedia"} />
-                    <KeyValue label="Direview oleh" value={inv.reviewed_by} />
-                    <KeyValue label="Ditutup oleh" value={inv.closed_by} />
+                    <KeyValue label="Report" value={inv.report_id ?? "none yet"} />
+                    <KeyValue label="Material conflicts" value={conflicts.data?.unresolved_count ?? "not available"} />
+                    <KeyValue label="Reviewed by" value={inv.reviewed_by} />
+                    <KeyValue label="Closed oleh" value={inv.closed_by} />
                   </div>
 
                   <Alert variant="info" title="Sebelum memutuskan">
-                    Pastikan Anda sudah meninjau bukti, konflik, CAPA (masih usulan), dan draf laporan.
-                    Approval investigasi tidak otomatis menyetujui CAPA atau menerbitkan laporan.
+                    Make sure you have reviewed the evidence, conflicts, CAPA (still proposals), and report draft.
+                    Investigation approval does not automatically approve CAPA or publish the report.
                   </Alert>
 
                   {feedback ? (
-                    <Alert variant={feedback.kind === "ok" ? "success" : "danger"} title={feedback.kind === "ok" ? "Berhasil" : "Tindakan gagal"}>
+                    <Alert variant={feedback.kind === "ok" ? "success" : "danger"} title={feedback.kind === "ok" ? "Success" : "Action gagal"}>
                       {feedback.message}
                     </Alert>
                   ) : null}
@@ -147,21 +147,21 @@ export function ReviewPage() {
                   <label className="flex items-center gap-2 text-[13px]">
                     <input type="checkbox" className="h-4 w-4 accent-teal" checked={confirmed}
                            onChange={(e) => setConfirmed(e.target.checked)} />
-                    Saya sudah meninjau bukti, konflik, CAPA, dan laporan sebelum memutuskan.
+                    I have reviewed the evidence, conflicts, CAPA, and report before deciding.
                   </label>
 
                   <div className="flex flex-wrap gap-2">
                     <Button size="sm" disabled={!confirmed || busy !== null || inv.status !== "report_generation"}
                             onClick={() => void action("submit")}>
-                      Ajukan untuk review manusia
+                      Submit for human review
                     </Button>
                     <Button size="sm" disabled={!confirmed || busy !== null || inv.status !== "human_review" || role !== "qa_approver"}
                             onClick={() => void action("approve")}>
-                      Setujui
+                      Approve
                     </Button>
                     <Button size="sm" variant="secondary" disabled={!confirmed || busy !== null || inv.status !== "human_review" || role !== "qa_approver"}
                             onClick={() => void action("reject")}>
-                      Tolak
+                      Reject
                     </Button>
                     <Button size="sm" variant="secondary" disabled={!confirmed || busy !== null || inv.status !== "approved" || role !== "qa_approver"}
                             onClick={() => void action("close")}>
@@ -169,7 +169,7 @@ export function ReviewPage() {
                     </Button>
                   </div>
                   <p className="text-[11px] text-ink-2">
-                    Tombol aktif hanya pada status yang sesuai. Backend tetap menolak aktor yang tidak berwenang (403).
+                    Buttons are enabled only for valid states. The backend still rejects unauthorized actors (403).
                   </p>
                 </CardContent>
               </Card>

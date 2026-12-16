@@ -44,10 +44,10 @@ import {
 } from "./detail-sections";
 
 const STAGE_BADGE: Record<StageView, { variant: "success" | "info" | "danger" | "neutral"; label: string }> = {
-  Selesai: { variant: "success", label: "Selesai" },
-  "Siap dijalankan": { variant: "info", label: "Siap dijalankan" },
-  Gagal: { variant: "danger", label: "Gagal" },
-  "Belum dijalankan": { variant: "neutral", label: "Belum dijalankan" },
+  Done: { variant: "success", label: "Done" },
+  "Ready to run": { variant: "info", label: "Ready to run" },
+  Failed: { variant: "danger", label: "Failed" },
+  "Not run": { variant: "neutral", label: "Not run" },
 };
 
 export function InvestigationDetailPage() {
@@ -101,7 +101,7 @@ export function InvestigationDetailPage() {
       let current = artifacts.data;
       for (const stage of STAGE_ORDER) {
         const state = stageState(stage, current?.investigation, current?.investigation.agent_outputs ?? []);
-        if (state !== "Siap dijalankan") continue;
+        if (state !== "Ready to run") continue;
         const meta = STAGES.find((s) => s.key === stage)!;
         log(`Menjalankan: ${meta.title}...`);
         try {
@@ -142,7 +142,7 @@ export function InvestigationDetailPage() {
   }
   if (!inv) return null;
 
-  const currentIndex = STAGE_ORDER.findIndex((s) => stageState(s, inv, outputs) === "Siap dijalankan");
+  const currentIndex = STAGE_ORDER.findIndex((s) => stageState(s, inv, outputs) === "Ready to run");
   const nextStage = currentIndex >= 0 ? STAGES.find((s) => s.key === STAGE_ORDER[currentIndex]) : undefined;
   const busy = runStage.isPending || runningAll;
 
@@ -154,7 +154,7 @@ export function InvestigationDetailPage() {
 
       <PageHeader
         title={inv.title}
-        description={`${shortId(inv.investigation_id, 14)} · Pemilik ${inv.owner_actor_id ?? "tidak tercatat"} · Diperbarui ${formatEpoch(inv.updated_at)}`}
+        description={`${shortId(inv.investigation_id, 14)} · Pemilik ${inv.owner_actor_id ?? "not recorded"} · Diperbarui ${formatEpoch(inv.updated_at)}`}
         actions={
           <div className="flex items-center gap-2">
             <StatusBadge status={inv.status} />
@@ -170,7 +170,7 @@ export function InvestigationDetailPage() {
         }
       />
 
-      {decisionError ? <div className="mb-4"><Alert variant="danger" title="Tindakan gagal">{decisionError}</Alert></div> : null}
+      {decisionError ? <div className="mb-4"><Alert variant="danger" title="Action gagal">{decisionError}</Alert></div> : null}
 
       {/* Decision panel */}
       <Card className="mb-5">
@@ -183,7 +183,7 @@ export function InvestigationDetailPage() {
           </div>
           <div className="flex flex-wrap gap-2">
             {inv.status === "report_generation" ? (
-              <Button size="sm" onClick={() => void decision("submit")}>Ajukan untuk review manusia</Button>
+              <Button size="sm" onClick={() => void decision("submit")}>Submit for human review</Button>
             ) : null}
             <Button
               size="sm"
@@ -219,7 +219,7 @@ export function InvestigationDetailPage() {
             <div>
               <h2 className="text-[15px] font-semibold">Alur analisis 9 tahap</h2>
               <p className="text-[12px] text-ink-2">
-                Setiap tahap memakai hasil tahap sebelumnya. Jalankan berurutan atau sekaligus.
+                Each stage uses the previous stage's output. Run them in order or all at once.
               </p>
             </div>
             <div className="flex gap-2">
@@ -233,7 +233,7 @@ export function InvestigationDetailPage() {
                 </Button>
               ) : null}
               <Button size="sm" variant="secondary" disabled={busy || !nextStage} onClick={() => void runAll()}>
-                Jalankan semua tahap tersisa
+                Run all remaining stages
               </Button>
             </div>
           </div>
@@ -258,13 +258,13 @@ export function InvestigationDetailPage() {
                         {stage.technical} · {meta.description}
                       </p>
                       {output?.status === "failed" ? (
-                        <p className="text-[11px] text-danger">Error: {output.error ?? "tidak diketahui"}</p>
+                        <p className="text-[11px] text-danger">Error: {output.error ?? "unknown"}</p>
                       ) : null}
                     </div>
                   </div>
                   <div className="flex items-center gap-2">
                     <Badge variant={badge.variant}>{badge.label}</Badge>
-                    {state === "Siap dijalankan" ? (
+                    {state === "Ready to run" ? (
                       <Button
                         size="sm"
                         variant="secondary"
@@ -296,16 +296,16 @@ export function InvestigationDetailPage() {
 
       <Tabs defaultValue="ringkasan">
         <TabsList>
-          <TabsTrigger value="ringkasan">Ringkasan</TabsTrigger>
-          <TabsTrigger value="kronologi">Kronologi</TabsTrigger>
-          <TabsTrigger value="bukti">Bukti</TabsTrigger>
+          <TabsTrigger value="ringkasan">Overview</TabsTrigger>
+          <TabsTrigger value="kronologi">Timeline</TabsTrigger>
+          <TabsTrigger value="bukti">Evidence</TabsTrigger>
           <TabsTrigger value="rca">RCA</TabsTrigger>
           <TabsTrigger value="capa">CAPA</TabsTrigger>
           <TabsTrigger value="sop">SOP</TabsTrigger>
-          <TabsTrigger value="laporan">Laporan</TabsTrigger>
+          <TabsTrigger value="laporan">Report</TabsTrigger>
           <TabsTrigger value="konflik">Konflik &amp; Coverage</TabsTrigger>
           <TabsTrigger value="retrieval">Retrieval &amp; Shadow</TabsTrigger>
-          <TabsTrigger value="dokumen">Dokumen</TabsTrigger>
+          <TabsTrigger value="dokumen">Documents</TabsTrigger>
           <TabsTrigger value="riwayat">Riwayat</TabsTrigger>
         </TabsList>
 
@@ -353,16 +353,16 @@ export function InvestigationDetailPage() {
               Riwayat tindakan dengan verifikasi rantai hash.
             </p>
             {audit.isError ? (
-              <Alert variant="warning" title="Audit tidak dapat dibaca">
+              <Alert variant="warning" title="Audit cannot be read">
                 {audit.error instanceof Error ? audit.error.message : "Akses ditolak untuk role ini."}
               </Alert>
             ) : audit.data ? (
               <div className="mt-2">
                 <KeyValue label="Event" value={audit.data.count} />
-                <KeyValue label="Hash chain" value={audit.data.chain_verified ? "VALID" : "TIDAK VALID"} />
+                <KeyValue label="Hash chain" value={audit.data.chain_verified ? "VALID" : "NOT VALID"} />
                 <KeyValue label="Panjang rantai" value={audit.data.chain_length} />
                 <Button size="sm" variant="secondary" className="mt-2" onClick={() => (window.location.href = "/audit")}>
-                  Buka halaman Audit <ChevronRight size={13} />
+                  Open Audit page <ChevronRight size={13} />
                 </Button>
               </div>
             ) : (
@@ -374,7 +374,7 @@ export function InvestigationDetailPage() {
           <CardContent>
             <h3 className="text-[14px] font-semibold">LLM Shadow Inspection</h3>
             <p className="mt-1 text-[12px] text-ink-2">
-              Eksperimental - bukan hasil investigasi resmi dan tidak memengaruhi keputusan operasional.
+              Experimental - not an official investigation result and does not affect operational decisions.
             </p>
             {shadows.data ? (
               <div className="mt-2">

@@ -31,11 +31,11 @@ export function InvestigationsPage() {
   return (
     <div>
       <PageHeader
-        title="Investigasi"
-        description="Daftar seluruh investigasi pada database yang sedang aktif. Klik satu baris untuk membuka workspace investigasi."
+        title="Investigations"
+        description="All investigations in the active database. Click a row to open the investigation workspace."
         actions={
           <Button onClick={() => navigate("/investigations/new")}>
-            <Plus size={15} /> Buat investigasi
+            <Plus size={15} /> Create investigation
           </Button>
         }
       />
@@ -45,20 +45,20 @@ export function InvestigationsPage() {
           <Search size={14} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-2" />
           <Input
             className="pl-8"
-            placeholder="Cari judul atau ID investigasi..."
+            placeholder="Search investigation title or ID..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            aria-label="Cari investigasi"
+            aria-label="Search investigations"
           />
         </div>
         <div className="w-48">
           <Select aria-label="Filter status" value={status} onChange={(e) => setStatus(e.target.value)}>
-            <option value="all">Semua status</option>
+            <option value="all">All statuses</option>
             {statuses.map((s) => <option key={s} value={s}>{s}</option>)}
           </Select>
         </div>
         <div className="w-44">
-          <Select aria-label="Urutkan" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+          <Select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
             <option value="updated">Terbaru diperbarui</option>
             <option value="priority">Prioritas tertinggi</option>
             <option value="status">Status</option>
@@ -71,9 +71,9 @@ export function InvestigationsPage() {
         <Skeleton className="h-64" />
       ) : filtered.length === 0 ? (
         <EmptyState
-          title="Belum ada investigasi"
-          description="Buat investigasi baru atau jalankan salah satu skenario di Demo Center."
-          action={<Button onClick={() => navigate("/investigations/new")}>Buat investigasi</Button>}
+          title="No investigations yet"
+          description="Create a new investigation or run one of the Demo Center scenarios."
+          action={<Button onClick={() => navigate("/investigations/new")}>Create investigation</Button>}
         />
       ) : (
         <Card className="overflow-hidden">
@@ -102,12 +102,12 @@ export function InvestigationsPage() {
                         {inv.title}
                       </Link>
                       <span className="text-[11px] text-ink-2">
-                        {TERMINAL_STATUSES.has(inv.status) ? "Selesai" : "Berjalan"} · {inv.document_ids.length} dokumen
+                        {TERMINAL_STATUSES.has(inv.status) ? "Done" : "Berjalan"} · {inv.document_ids.length} dokumen
                       </span>
                     </td>
                     <td className="px-4 py-3"><StatusBadge status={inv.status} /></td>
                     <td className="px-4 py-3 tabular-nums">{inv.priority}</td>
-                    <td className="px-4 py-3 text-[12px] text-ink-2">{inv.owner_actor_id ?? "tidak tercatat"}</td>
+                    <td className="px-4 py-3 text-[12px] text-ink-2">{inv.owner_actor_id ?? "not recorded"}</td>
                     <td className="whitespace-nowrap px-4 py-3 text-[12px] text-ink-2">{formatEpoch(inv.updated_at)}</td>
                   </tr>
                 ))}
@@ -116,7 +116,7 @@ export function InvestigationsPage() {
           </div>
         </Card>
       )}
-      <p className="mt-3 text-[11px] text-ink-2">{filtered.length} dari {list.length} investigasi ditampilkan.</p>
+      <p className="mt-3 text-[11px] text-ink-2">{filtered.length} dari {list.length} investigations shown.</p>
     </div>
   );
 }

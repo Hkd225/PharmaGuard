@@ -12,19 +12,19 @@ export const STATUS_LABEL: Record<string, string> = {
   capa_recommendation: "Rekomendasi tindakan",
   sop_consistency_check: "Pemeriksaan SOP",
   report_generation: "Menyusun laporan",
-  human_review: "Menunggu pemeriksaan manusia",
-  approved: "Disetujui",
-  rejected: "Ditolak",
-  closed: "Ditutup",
+  human_review: "Pending pemeriksaan manusia",
+  approved: "Approved",
+  rejected: "Rejected",
+  closed: "Closed",
   aborted: "Dibatalkan",
-  insufficient_evidence: "Bukti belum mencukupi",
+  insufficient_evidence: "Evidence belum mencukupi",
   verification_failed: "Verifikasi gagal",
   needs_more_information: "Perlu informasi tambahan",
 };
 
 export const GATE_LABEL: Record<string, string> = {
-  SUFFICIENT_EVIDENCE: "Bukti mencukupi untuk dianalisis",
-  INSUFFICIENT_EVIDENCE: "Bukti belum mencukupi",
+  SUFFICIENT_EVIDENCE: "Evidence mencukupi untuk dianalisis",
+  INSUFFICIENT_EVIDENCE: "Evidence belum mencukupi",
   NO_DEVIATION_DETECTED: "Tidak ditemukan penyimpangan berdasarkan bukti yang tersedia",
 };
 

@@ -21,16 +21,16 @@ import { useDocuments } from "@/hooks/queries";
 
 const step1Schema = z.object({
   title: z.string().trim().min(3, "Judul minimal 3 karakter."),
-  description: z.string().trim().min(10, "Deskripsi deviasi minimal 10 karakter."),
+  description: z.string().trim().min(10, "Description deviasi minimal 10 karakter."),
   priority: z.number().int().min(1).max(5),
 });
 
 const STEPS = [
   "Informasi penyimpangan",
-  "Dokumen pendukung",
+  "Documents pendukung",
   "Pemeriksaan dokumen",
   "Review informasi",
-  "Buat investigasi",
+  "Create investigation",
 ];
 
 export function NewInvestigationPage() {
@@ -87,8 +87,8 @@ export function NewInvestigationPage() {
   return (
     <div className="mx-auto max-w-3xl">
       <PageHeader
-        title="Buat investigasi baru"
-        description="Alur terbimbing: isi informasi, pilih dokumen, periksa, review, lalu buat."
+        title="Create investigation baru"
+        description="Guided flow: enter information, select documents, check, review, then create."
         actions={
           <Button variant="secondary" size="sm" onClick={() => navigate("/investigations")}>
             <ArrowLeft size={14} /> Kembali
@@ -163,11 +163,11 @@ export function NewInvestigationPage() {
           <CardContent>
             <Label>Dokumen pendukung (opsional)</Label>
             <p className="mb-3 text-[12px] text-ink-2">
-              Pilih dokumen relevan yang sudah diunggah di halaman Dokumen.
+              Select relevant documents already uploaded on the Documents page.
             </p>
             {documents.isError ? (
-              <Alert variant="danger" title="Gagal memuat dokumen">
-                {documents.error instanceof Error ? documents.error.message : "Kesalahan tidak diketahui."}
+              <Alert variant="danger" title="Failed to load documents">
+                {documents.error instanceof Error ? documents.error.message : "Unknown error."}
               </Alert>
             ) : null}
             <div className="space-y-1">
@@ -189,7 +189,7 @@ export function NewInvestigationPage() {
                 </label>
               ))}
               {(documents.data ?? []).length === 0 && !documents.isLoading ? (
-                <p className="text-[13px] text-ink-2">Belum ada dokumen tersimpan.</p>
+                <p className="text-[13px] text-ink-2">No stored documents yet.</p>
               ) : null}
             </div>
             <div className="mt-4 flex justify-between">
@@ -205,11 +205,11 @@ export function NewInvestigationPage() {
           <CardContent>
             <Label>Pemeriksaan dokumen</Label>
             <p className="mb-3 text-[12px] text-ink-2">
-              Periksa metadata dokumen yang akan dikaitkan. Peringatan tidak memblokir, tetapi perlu dipahami.
+              Check the metadata of the documents to be linked. Warnings do not block but must be understood.
             </p>
             {documentIds.length === 0 ? (
               <Alert variant="info" title="Tanpa dokumen">
-                Investigasi dapat dibuat tanpa dokumen, tetapi analisis akan terbatas. Dokumen dapat dikaitkan belakangan dari workspace.
+                An investigation can be created without documents, but analysis will be limited. Documents can be linked later from the workspace.
               </Alert>
             ) : (
               <div className="space-y-2">
@@ -222,10 +222,10 @@ export function NewInvestigationPage() {
                         <StatusBadge status={d?.status} />
                         <Badge variant="neutral">{d?.doc_type}</Badge>
                       </div>
-                      <p className="mt-1">{d?.title ?? "Detail dokumen tidak tersedia."}</p>
+                      <p className="mt-1">{d?.title ?? "Document details are not available."}</p>
                       {d && d.status !== "approved" ? (
                         <p className="mt-1 text-warning">
-                          Versi ini belum disetujui manusia. SOP belum authoritative sampai approval.
+                          This version is not human-approved. The SOP is not authoritative until approved.
                         </p>
                       ) : null}
                     </div>
@@ -250,13 +250,13 @@ export function NewInvestigationPage() {
               <KeyValue label="Prioritas" value={priority} />
               <KeyValue label="Batch" value={batchText} />
               <KeyValue label="Equipment" value={equipmentText} />
-              <KeyValue label="Dokumen" value={`${documentIds.length} dipilih`} />
-              <KeyValue label="Deskripsi" value={description} />
+              <KeyValue label="Documents" value={`${documentIds.length} dipilih`} />
+              <KeyValue label="Description" value={description} />
             </div>
             <label className="mt-3 flex items-center gap-2 text-[13px]">
               <input type="checkbox" className="h-4 w-4 accent-teal" checked={confirmed}
                      onChange={(e) => setConfirmed(e.target.checked)} />
-              Saya sudah memeriksa data di atas dan memahami hasil AI hanya usulan.
+              I have checked the data above and understand that AI output is only a proposal.
             </label>
             <div className="mt-4 flex justify-between">
               <Button variant="secondary" onClick={() => setStep(2)}><ArrowLeft size={14} /> Kembali</Button>
@@ -269,20 +269,20 @@ export function NewInvestigationPage() {
       {step === 4 ? (
         <Card>
           <CardContent>
-            <h2 className="text-[15px] font-semibold">Buat investigasi</h2>
+            <h2 className="text-[15px] font-semibold">Create investigation</h2>
             <p className="mt-1 text-[12px] text-ink-2">
-              ID investigasi dibuat oleh server, bukan oleh antarmuka.
+              The investigation ID is generated by the server, not by the interface.
             </p>
             {create.isError ? (
               <div className="mt-3">
                 <Alert variant="danger" title="Pembuatan gagal">
-                  {create.error instanceof Error ? create.error.message : "Kesalahan tidak diketahui."}
+                  {create.error instanceof Error ? create.error.message : "Unknown error."}
                 </Alert>
               </div>
             ) : null}
             {createdId ? (
               <div className="mt-3">
-                <Alert variant="success" title="Investigasi berhasil dibuat">
+                <Alert variant="success" title="Investigations berhasil dibuat">
                   <p>ID dari server: <code className="font-mono font-semibold">{createdId}</code></p>
                   <Button className="mt-2" size="sm" onClick={() => navigate(`/investigations/${createdId}`)}>
                     Buka workspace investigasi
@@ -293,7 +293,7 @@ export function NewInvestigationPage() {
               <div className="mt-3 flex justify-between">
                 <Button variant="secondary" onClick={() => setStep(3)}><ArrowLeft size={14} /> Kembali</Button>
                 <Button onClick={submit} disabled={create.isPending}>
-                  <Plus size={14} /> {create.isPending ? "Membuat..." : "Buat investigasi"}
+                  <Plus size={14} /> {create.isPending ? "Creating..." : "Create investigation"}
                 </Button>
               </div>
             )}

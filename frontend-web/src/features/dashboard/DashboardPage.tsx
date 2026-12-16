@@ -37,11 +37,11 @@ export function DashboardPage() {
   return (
     <div>
       <PageHeader
-        title="Ringkasan"
-        description={`Selamat datang, ${actorId}. Role aktif: ${role}. Semua keputusan penting tetap memerlukan manusia berwenang.`}
+        title="Overview"
+        description={`Welcome, ${actorId}. Active role: ${role}. All important decisions still require an authorized human.`}
         actions={
           <Button onClick={() => navigate("/investigations/new")}>
-            <Plus size={15} /> Buat investigasi
+            <Plus size={15} /> Create investigation
           </Button>
         }
       />
@@ -55,10 +55,10 @@ export function DashboardPage() {
           Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-24" />)
         ) : (
           <>
-            <Kpi label="Investigasi aktif" value={active.length} hint="Belum selesai / belum ditutup" />
-            <Kpi label="Menunggu review manusia" value={(pending.data ?? []).length} hint="Perlu keputusan reviewer" />
-            <Kpi label="Perlu perhatian" value={attention.length} hint="Bukti kurang / konflik / gagal" />
-            <Kpi label="Dokumen tersimpan" value={(documents.data ?? []).length} />
+            <Kpi label="Active investigations" value={active.length} hint="Not finished / not closed" />
+            <Kpi label="Pending human review" value={(pending.data ?? []).length} hint="Awaiting reviewer decision" />
+            <Kpi label="Needs attention" value={attention.length} hint="Insufficient evidence / conflict / failed" />
+            <Kpi label="Stored documents" value={(documents.data ?? []).length} />
           </>
         )}
       </div>
@@ -66,15 +66,15 @@ export function DashboardPage() {
       <div className="mt-6 grid gap-6 lg:grid-cols-[1.6fr_1fr]">
         <section className="min-w-0">
           <div className="mb-2 flex items-center justify-between">
-            <h2 className="text-[15px] font-semibold">Perlu perhatian</h2>
+            <h2 className="text-[15px] font-semibold">Needs attention</h2>
             <Link to="/investigations" className="text-[12px] font-medium text-teal hover:underline">
-              Lihat semua <ArrowRight size={12} className="inline" />
+              View all <ArrowRight size={12} className="inline" />
             </Link>
           </div>
           {attention.length === 0 ? (
             <EmptyState
-              title="Tidak ada investigasi yang memerlukan perhatian segera"
-              description="Investigasi baru yang menunggu review, bukti kurang, atau gagal akan tampil di sini."
+              title="No investigation needs immediate attention"
+              description="New investigations awaiting review, with insufficient evidence, or failed will appear here."
             />
           ) : (
             <div className="divide-y divide-line rounded-lg border border-line bg-surface">
@@ -103,16 +103,16 @@ export function DashboardPage() {
         <aside className="min-w-0 space-y-3">
           <Card>
             <CardContent>
-              <h2 className="text-[15px] font-semibold">Aksi cepat</h2>
+              <h2 className="text-[15px] font-semibold">Quick actions</h2>
               <div className="mt-3 grid gap-2">
                 <Button variant="secondary" className="justify-start" onClick={() => navigate("/demo")}>
-                  <FolderSearch size={15} /> Buka Demo Center
+                  <FolderSearch size={15} /> Open Demo Center
                 </Button>
                 <Button variant="secondary" className="justify-start" onClick={() => navigate("/documents")}>
-                  <FileText size={15} /> Unggah dokumen
+                  <FileText size={15} /> Upload document
                 </Button>
                 <Button variant="secondary" className="justify-start" onClick={() => navigate("/review")}>
-                  <ClipboardCheck size={15} /> Antrean review
+                  <ClipboardCheck size={15} /> Review queue
                 </Button>
               </div>
             </CardContent>
@@ -120,10 +120,10 @@ export function DashboardPage() {
 
           <Card>
             <CardContent>
-              <h2 className="text-[15px] font-semibold">Aktivitas terbaru</h2>
+              <h2 className="text-[15px] font-semibold">Recent activity</h2>
               <ul className="mt-3 space-y-2">
                 {recent.length === 0 ? (
-                  <li className="text-[12px] text-ink-2">Belum ada aktivitas.</li>
+                  <li className="text-[12px] text-ink-2">No activity yet.</li>
                 ) : (
                   recent.map((inv) => (
                     <li key={inv.investigation_id} className="flex items-start justify-between gap-2 text-[12px]">

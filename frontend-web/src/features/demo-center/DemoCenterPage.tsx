@@ -21,8 +21,8 @@ const COVERAGE = " Monitoring complete: full 24h period, all records reviewed.";
 export const DEMO_SCENARIOS: DemoScenario[] = [
   {
     id: "DEMO-01",
-    title: "Bukti cukup dengan penyimpangan",
-    description: "SOP penyimpanan + laporan deviasi dengan pengukuran eksplisit di atas batas.",
+    title: "Sufficient evidence with a deviation",
+    description: "Storage SOP + deviation report with an explicit measurement above the limit.",
     expected: "SUFFICIENT_EVIDENCE",
     docs: [
       { name: "SOP-ENV-001.txt", text: "SOP-ENV-001: storage temperature must remain within 20-25 C. Verify monitoring records before batch release." },
@@ -31,8 +31,8 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
   },
   {
     id: "DEMO-02",
-    title: "Bukti tidak cukup",
-    description: "Catatan deviasi tanpa pengukuran; catatan kalibrasi tidak tersedia.",
+    title: "Insufficient evidence",
+    description: "Deviation note without a measurement; calibration record not available.",
     expected: "INSUFFICIENT_EVIDENCE",
     docs: [
       { name: "DEV-NOTE-002.txt", text: "Deviation note: batch B-999 had an unusual temperature reading. Calibration record unavailable. No measured value recorded." },
@@ -40,8 +40,8 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
   },
   {
     id: "DEMO-03",
-    title: "Operasi normal",
-    description: "Seluruh pembacaan dalam rentang spesifikasi dan monitoring lengkap.",
+    title: "Normal operation",
+    description: "All readings within the specification range and monitoring complete.",
     expected: "NO_DEVIATION_DETECTED",
     docs: [
       { name: "LOG-ROOM-001.txt", text: "Temperature monitoring log for WH-01. Sensor T-301 reported 22.0 C at 2026-11-02 09:00:00. Acceptable range 20-25 C." + COVERAGE },
@@ -50,8 +50,8 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
   },
   {
     id: "DEMO-04",
-    title: "Bukti bertentangan",
-    description: "Dua sumber melaporkan nilai berbeda untuk sensor dan timestamp yang sama.",
+    title: "Conflicting evidence",
+    description: "Two sources report different values for the same sensor and timestamp.",
     expected: "INSUFFICIENT_EVIDENCE",
     docs: [
       { name: "SENSOR-A.txt", text: "Sensor T-101 reported 26.1 C at 2026-11-02 10:05:00." },
@@ -87,7 +87,7 @@ export function DemoCenterPage() {
         const created = await api.documents.upload(file);
         docIds.push(created.document_id);
       }
-      push("Membuat investigasi...");
+      push("Creating investigation...");
       const inv = await api.investigations.create({
         title: `${scenario.id} - ${scenario.title}`,
         description: scenario.description,
@@ -124,13 +124,13 @@ export function DemoCenterPage() {
     <div>
       <PageHeader
         title="Demo Center"
-        description="Skenario sintetis untuk latihan dan demonstrasi. Semua dokumen dibuat di browser lalu diunggah lewat API; database demo terisolasi, production tidak dipakai."
+        description="Synthetic scenarios for training and demonstration. All documents are created in the browser and uploaded through the API; the demo database is isolated, production is not used."
       />
       <div className="mb-4 flex items-center gap-3">
         <label className="flex items-center gap-2 text-[13px]">
           <input type="checkbox" className="h-4 w-4 accent-teal" checked={autoRun}
                  onChange={(e) => setAutoRun(e.target.checked)} />
-          Jalankan seluruh 9 tahap setelah investigasi dibuat
+          Run all 9 stages after the investigation is created
         </label>
       </div>
       <div className="grid gap-4 lg:grid-cols-2">
@@ -144,12 +144,12 @@ export function DemoCenterPage() {
                     <p className="text-[15px] font-semibold">{sc.id} · {sc.title}</p>
                     <p className="mt-1 text-[12px] text-ink-2">{sc.description}</p>
                   </div>
-                  <Badge variant="neutral">Ekspektasi: {sc.expected}</Badge>
+                  <Badge variant="neutral">Expected: {sc.expected}</Badge>
                 </div>
-                <p className="mt-2 text-[11px] text-ink-2">Dokumen: {sc.docs.map((d) => d.name).join(", ")}</p>
+                <p className="mt-2 text-[11px] text-ink-2">Documents: {sc.docs.map((d) => d.name).join(", ")}</p>
                 <Button className="mt-3" size="sm" disabled={running !== null}
                         onClick={() => void run(sc)}>
-                  <Play size={13} /> {running === sc.id ? "Menjalankan..." : `Jalankan ${sc.id}`}
+                  <Play size={13} /> {running === sc.id ? "Running..." : `Run ${sc.id}`}
                 </Button>
                 {errors[sc.id] ? (
                   <div className="mt-3"><Alert variant="danger" title="Skenario gagal">{errors[sc.id]}</Alert></div>
@@ -163,7 +163,7 @@ export function DemoCenterPage() {
                         <span>Gate aktual:</span>
                         <StatusBadge status={res.gate} />
                         <Badge variant={res.match ? "success" : "warning"}>
-                          {res.match ? "Sesuai ekspektasi" : "Berbeda dari ekspektasi - dicatat sebagai temuan"}
+                          {res.match ? "Matches expectation" : "Differs from expectation - recorded as a finding"}
                         </Badge>
                       </div>
                     ) : null}
@@ -180,7 +180,7 @@ export function DemoCenterPage() {
         </div>
       ) : null}
       <p className="mt-4 text-[11px] text-ink-2">
-        Reset data demo hanya melalui script dengan konfirmasi eksplisit:
+        Demo data reset is only possible through a script with explicit confirmation:
         <code className="ml-1 font-mono">scripts\reset_pharmaguard_demo.ps1 -Confirm</code>
       </p>
     </div>

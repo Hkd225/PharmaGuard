@@ -35,8 +35,8 @@ export function GateCard({ outputs }: { outputs: AgentOutput[] }) {
   const gate = gateFromOutputs(outputs);
   if (!gate.decision) {
     return (
-      <Alert variant="info" title="Belum ada penilaian kecukupan bukti">
-        Jalankan analisis akar penyebab untuk mendapatkan keputusan gate.
+      <Alert variant="info" title="No evidence sufficiency assessment yet">
+        Run root-cause analysis to obtain the gate decision.
       </Alert>
     );
   }
@@ -49,16 +49,16 @@ export function GateCard({ outputs }: { outputs: AgentOutput[] }) {
       >
         <p>
           {gate.decision === "SUFFICIENT_EVIDENCE"
-            ? "Ditemukan indikator penyimpangan yang didukung bukti terukur dan dapat ditelusuri."
+            ? "A deviation indicator was found, supported by measured, traceable evidence."
             : gate.decision === "NO_DEVIATION_DETECTED"
-              ? "Tidak ditemukan penyimpangan berdasarkan bukti yang tersedia dan cakupan monitoring yang diperiksa. Ini bukan jaminan di luar cakupan data."
-              : "Sistem sengaja tidak menyimpulkan. Lengkapi bukti yang kurang lalu jalankan ulang analisis."}
+              ? "No deviation was found in the available evidence and reviewed monitoring coverage. This is not a guarantee beyond the data scope."
+              : "The system deliberately does not conclude. Fill the evidence gaps and rerun the analysis."}
         </p>
       </Alert>
       {gate.missing.length > 0 ? (
         <Card>
           <CardContent>
-            <p className="text-[13px] font-semibold">Informasi yang masih kurang</p>
+            <p className="text-[13px] font-semibold">Missing information</p>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-[13px] text-ink-2">
               {gate.missing.map((m, i) => <li key={i}>{m}</li>)}
             </ul>
@@ -108,11 +108,11 @@ export function SummaryTab({
             <KeyValue label="Status" value={<StatusBadge status={inv.status} />} />
             <KeyValue label="Pemilik" value={inv.owner_actor_id} />
             <KeyValue label="Prioritas" value={inv.priority} />
-            <KeyValue label="Dokumen terkait" value={inv.document_ids.length} />
+            <KeyValue label="Documents terkait" value={inv.document_ids.length} />
             <KeyValue label="Evidence" value={evidenceCount} />
-            <KeyValue label="Hipotesis" value={inv.hypothesis_ids.length} />
+            <KeyValue label="Hypotheses" value={inv.hypothesis_ids.length} />
             <KeyValue label="CAPA" value={inv.capa_ids.length} />
-            <KeyValue label="Laporan" value={inv.report_id ? "tersedia (draf)" : "belum ada"} />
+            <KeyValue label="Report" value={inv.report_id ? "tersedia (draf)" : "belum ada"} />
             <KeyValue label="Dibuat" value={formatEpoch(inv.created_at)} />
             <KeyValue label="Diperbarui" value={formatEpoch(inv.updated_at)} />
             <KeyValue label="Batch" value={inv.batch_ids.join(", ")} />
@@ -129,8 +129,8 @@ export function DocumentsTab({ inv, documents }: { inv: Investigation; documents
   if (related.length === 0) {
     return (
       <EmptyState
-        title="Belum ada dokumen terkait"
-        description="Unggah dokumen dari halaman Dokumen lalu kaitkan ke investigasi ini."
+        title="No documents yet terkait"
+        description="Upload document dari halaman Dokumen lalu kaitkan ke investigasi ini."
       />
     );
   }
@@ -160,7 +160,7 @@ export function DocumentsTab({ inv, documents }: { inv: Investigation; documents
 
 export function TimelineTab({ events }: { events: TimelineEvent[] }) {
   if (events.length === 0) {
-    return <EmptyState title="Belum ada event kronologi" description="Jalankan tahap penyusunan kronologi." />;
+    return <EmptyState title="No timeline events yet" description="Run tahap penyusunan kronologi." />;
   }
   const sorted = [...events].sort((a, b) => (a.event_time ?? Number.MAX_SAFE_INTEGER) - (b.event_time ?? Number.MAX_SAFE_INTEGER));
   return (
@@ -175,8 +175,8 @@ export function TimelineTab({ events }: { events: TimelineEvent[] }) {
           </div>
           <p className="mt-1 text-[13px] text-ink">{e.description}</p>
           <p className="mt-1 text-[11px] text-ink-2">
-            Entity: {e.entity ?? "tidak tersedia"} · Parameter: {e.parameter ?? "tidak tersedia"} ·
-            Nilai: {e.value ?? "tidak tersedia"} {e.unit ?? ""} · Sumber: {e.source_ref ?? "tidak tersedia"}
+            Entity: {e.entity ?? "not available"} · Parameter: {e.parameter ?? "not available"} ·
+            Nilai: {e.value ?? "not available"} {e.unit ?? ""} · Sumber: {e.source_ref ?? "not available"}
           </p>
           <p className="text-[11px] text-ink-2">Evidence: {e.evidence_ids.join(", ") || "tidak ada"}</p>
           <TechnicalDetails>
@@ -190,7 +190,7 @@ export function TimelineTab({ events }: { events: TimelineEvent[] }) {
 
 export function EvidenceTab({ evidence }: { evidence: Evidence[] }) {
   if (evidence.length === 0) {
-    return <EmptyState title="Belum ada evidence tersimpan" description="Jalankan tahap pencarian bukti dan analisis." />;
+    return <EmptyState title="No stored evidence yet" description="Run tahap pencarian bukti dan analisis." />;
   }
   return (
     <div className="space-y-2">
@@ -214,10 +214,10 @@ export function EvidenceTab({ evidence }: { evidence: Evidence[] }) {
               <KeyValue label="Dikutip hipotesis" value={e.cited_by.join(", ")} />
               <KeyValue label="Metode ekstraksi" value={e.extraction_method} />
             </div>
-            <TechnicalDetails label="Detail teknis evidence">
+            <TechnicalDetails label="Details teknis evidence">
               <KeyValue label="Section" value={e.section} />
               <KeyValue label="Source hash (SHA-256)" value={e.source_hash} />
-              <KeyValue label="Source chunk" value="Tidak tersedia pada model Evidence" />
+              <KeyValue label="Source chunk" value="Not available pada model Evidence" />
             </TechnicalDetails>
           </CardContent>
         </Card>
@@ -236,7 +236,7 @@ export function RcaTab({
   if (hypotheses.length === 0) {
     return (
       <EmptyState
-        title="Tidak ada hipotesis"
+        title="No hypotheses"
         description="Ini benar bila gate menyatakan bukti belum mencukupi atau tidak ada penyimpangan. Sistem tidak memaksa membuat hipotesis."
       />
     );
@@ -273,7 +273,7 @@ export function RcaTab({
               ) : null}
               {h.missing_information.length > 0 ? (
                 <div className="mt-2 text-[12px]">
-                  <p className="font-semibold">Informasi yang kurang</p>
+                  <p className="font-semibold">Missing information</p>
                   <ul className="list-disc pl-5 text-ink-2">{h.missing_information.map((a, i) => <li key={i}>{a}</li>)}</ul>
                 </div>
               ) : null}
@@ -307,7 +307,7 @@ export function CapaTab({ capas }: { capas: CAPARecommendation[] }) {
   if (capas.length === 0) {
     return (
       <EmptyState
-        title="Tidak ada rekomendasi CAPA"
+        title="No CAPA recommendation"
         description="Ini benar bila gate tidak mengizinkan analisis kausal. CAPA tidak dibuat untuk masalah yang belum terbukti."
       />
     );
@@ -333,12 +333,12 @@ export function CapaTab({ capas }: { capas: CAPARecommendation[] }) {
                       <StatusBadge status={c.approval_status} />
                     </div>
                     <div className="mt-1 grid gap-x-6 text-[12px] sm:grid-cols-2">
-                      <KeyValue label="Hipotesis" value={c.hypothesis_id} />
+                      <KeyValue label="Hypotheses" value={c.hypothesis_id} />
                       <KeyValue label="Expected outcome" value={c.expected_outcome} />
                       <KeyValue label="Responsible" value={c.responsible_role} />
                       <KeyValue label="Supporting evidence" value={c.supporting_evidence_ids.join(", ")} />
                     </div>
-                    <TechnicalDetails label="Detail teknis CAPA">
+                    <TechnicalDetails label="Details teknis CAPA">
                       <KeyValue label="Risk considerations" value={c.risk_considerations} />
                       <KeyValue label="Effectiveness check" value={c.effectiveness_check} />
                       <KeyValue label="Verification method" value={c.verification_method} />
@@ -357,7 +357,7 @@ export function CapaTab({ capas }: { capas: CAPARecommendation[] }) {
 
 export function SopTab({ outputs }: { outputs: AgentOutput[] }) {
   const sop = lastAgentOutput(outputs, "sop_consistency_agent");
-  if (!sop) return <EmptyState title="Belum ada hasil SOP" description="Jalankan tahap pemeriksaan SOP." />;
+  if (!sop) return <EmptyState title="No SOP result yet" description="Run tahap pemeriksaan SOP." />;
   const data = sop.data as {
     status?: string;
     sop_references?: Array<Record<string, unknown>>;
@@ -371,14 +371,14 @@ export function SopTab({ outputs }: { outputs: AgentOutput[] }) {
         <StatusBadge status={data.status} />
       </div>
       <Alert variant="info">
-        Hasil bersifat advisory, bukan sertifikasi kepatuhan. Ketiadaan konflik bukan bukti kepatuhan penuh.
+        Results are advisory, not a compliance certification. Absence of conflict is not proof of full compliance.
       </Alert>
       {data.conflicts && data.conflicts.length > 0 ? (
         <Alert variant="warning" title="Potensi konflik">
           <ul className="list-disc pl-4">{data.conflicts.map((c, i) => <li key={i}>{c}</li>)}</ul>
         </Alert>
       ) : (
-        <Alert variant="success" title="Tidak ada konflik pada teks SOP yang ditemukan" />
+        <Alert variant="success" title="No conflict found in the SOP text" />
       )}
       {(data.sop_references ?? []).length > 0 ? (
         <Card className="overflow-hidden">
@@ -387,7 +387,7 @@ export function SopTab({ outputs }: { outputs: AgentOutput[] }) {
               <thead className="bg-canvas text-[11px] uppercase text-ink-2">
                 <tr>
                   <th className="px-3 py-2">SOP</th>
-                  <th className="px-3 py-2">Versi</th>
+                  <th className="px-3 py-2">Version</th>
                   <th className="px-3 py-2">Bagian</th>
                   <th className="px-3 py-2">Kebutuhan</th>
                   <th className="px-3 py-2">Evidence</th>
@@ -441,7 +441,7 @@ function ExportButton({ investigationId, format }: { investigationId: string; fo
         onClick={() => void run()}
         disabled={state === "loading"}
       >
-        {state === "loading" ? "Menyiapkan..." : `Unduh ${format.toUpperCase()}`}
+        {state === "loading" ? "Preparing..." : `Unduh ${format.toUpperCase()}`}
       </button>
       {state === "error" ? <span className="mt-1 text-[10px] text-danger">{error}</span> : null}
     </span>
@@ -451,7 +451,7 @@ function ExportButton({ investigationId, format }: { investigationId: string; fo
 
 export function ReportTab({ reports, investigationId }: { reports: InvestigationReport[]; investigationId: string }) {
   if (reports.length === 0) {
-    return <EmptyState title="Belum ada laporan" description="Jalankan tahap penyusunan laporan." />;
+    return <EmptyState title="No report yet" description="Run tahap penyusunan laporan." />;
   }
   return (
     <div className="space-y-4">
@@ -469,7 +469,7 @@ export function ReportTab({ reports, investigationId }: { reports: Investigation
                   className="rounded-md border border-line px-2 py-1 text-[11px] font-medium text-teal hover:bg-canvas"
                   onClick={() => downloadText(`${r.report_id}.md`, r.content)}
                 >
-                  Unduh Markdown
+                  Download Markdown
                 </button>
                 <ExportButton investigationId={investigationId} format="pdf" />
                 <ExportButton investigationId={investigationId} format="docx" />
@@ -506,7 +506,7 @@ export function ConflictsTab({
               </Badge>
             </div>
             {conflicts.findings.length === 0 ? (
-              <Alert variant="success" title="Tidak ada konflik material" />
+              <Alert variant="success" title="No material conflict" />
             ) : (
               <Card className="overflow-hidden">
                 <div className="overflow-x-auto">
@@ -515,9 +515,9 @@ export function ConflictsTab({
                       <tr>
                         <th className="px-3 py-2">Entity</th>
                         <th className="px-3 py-2">Parameter</th>
-                        <th className="px-3 py-2">Waktu</th>
-                        <th className="px-3 py-2">Nilai</th>
-                        <th className="px-3 py-2">Sumber</th>
+                        <th className="px-3 py-2">Time</th>
+                        <th className="px-3 py-2">Value</th>
+                        <th className="px-3 py-2">Source</th>
                         <th className="px-3 py-2">Status</th>
                       </tr>
                     </thead>
@@ -530,7 +530,7 @@ export function ConflictsTab({
                           <td className="px-3 py-2">{f.values.join(" / ")} {f.canonical_unit}</td>
                           <td className="px-3 py-2 font-mono text-[11px]">{f.sources.join(", ")}</td>
                           <td className="px-3 py-2">
-                            {f.material_unresolved ? <Badge variant="warning">Belum terselesaikan</Badge> : <Badge variant="success">Tidak material</Badge>}
+                            {f.material_unresolved ? <Badge variant="warning">Unresolved</Badge> : <Badge variant="success">Not material</Badge>}
                           </td>
                         </tr>
                       ))}
@@ -542,7 +542,7 @@ export function ConflictsTab({
             <p className="mt-2 text-[11px] text-ink-2">{conflicts.note}</p>
           </>
         ) : (
-          <p className="text-[13px] text-ink-2">Data konflik tidak tersedia.</p>
+          <p className="text-[13px] text-ink-2">Conflict data is not available.</p>
         )}
       </section>
       <section>
@@ -552,7 +552,7 @@ export function ConflictsTab({
             {gate.missing.map((m, i) => <li key={i}>{m}</li>)}
           </ul>
         ) : (
-          <p className="text-[13px] text-ink-2">Tidak ada catatan kekurangan cakupan dari gate.</p>
+          <p className="text-[13px] text-ink-2">No coverage gap recorded by the gate.</p>
         )}
       </section>
     </div>
@@ -589,7 +589,7 @@ export function RetrievalTab({
               </p>
             );
           })}
-          {(ids ?? []).length === 0 ? <p className="text-[12px] text-ink-2">Belum ada hasil retrieval.</p> : null}
+          {(ids ?? []).length === 0 ? <p className="text-[12px] text-ink-2">No retrieval results yet.</p> : null}
         </div>
       </section>
       <section>
@@ -599,7 +599,7 @@ export function RetrievalTab({
           resmi dan tidak pernah mengubah status, RCA, CAPA, approval, atau audit.
         </Alert>
         <div className="mt-2">
-          <KeyValue label="Jumlah shadow output" value={shadows?.count ?? "tidak tersedia"} />
+          <KeyValue label="Jumlah shadow output" value={shadows?.count ?? "not available"} />
         </div>
         {(shadows?.items ?? []).map((item) => (
           <details key={item.shadow_id} className="mt-2 rounded-md border border-line p-3 text-[12px]">
@@ -621,7 +621,7 @@ export function RetrievalTab({
 }
 
 export function HistoryTab({ outputs }: { outputs: AgentOutput[] }) {
-  if (outputs.length === 0) return <EmptyState title="Belum ada riwayat analisis" />;
+  if (outputs.length === 0) return <EmptyState title="No analysis history yet" />;
   return (
     <div className="space-y-2">
       {[...outputs].reverse().map((o) => (
