@@ -1,0 +1,3 @@
+# Intended use and limitations
+PharmaGuard helps: evidence organization, timeline, historical comparison, candidate RCA hypotheses, proposed CAPA, draft report, showing limitations/conflicts. **Not**: batch release/rejection, deviation approval, CAPA approval/close, production instruction changes, production authorization, replacing Quality/QMS investigation. 
+Data in tests is synthetic/fictional. Tests passing ≠ regulatory validation. **Not production-ready; not GMP-compliant.** Real use requires validation, governance, security, Quality oversight, organizational procedures. Human investigator/QA final authority; human-only approval.

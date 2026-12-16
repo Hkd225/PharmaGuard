@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local env & secrets (master: never commit credentials)
+.env
+.env.local
+
+# Virtual environments
+.venv/
+venv/
+
+# Project data (master §8: preserve originals; temp files excluded)
+/data/*.db
+/data/original_documents/
+/data/indexes/
+
+# Build & packaging
+/build/
+/dist/
+*.whl
+
+# IDE / editors
+.vscode/
+.idea/
+*.tmp
+.mypy_cache/
+.ruff_cache/
+node_modules/
+**/node_modules/
+dist/
+build/
+frontend-web/dist/
+frontend-web/test-results/
+frontend-web/playwright-report/
+frontend-web/artifacts/
+data/
+**/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env.*
+!.env.example
+auth.json
+**/auth.json
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+*.log
+logs/
+tmp/
+temp/
+*.bak
+*.backup
+test-results/
+playwright-report/
+pharmaguard_external_validation_corpus_v1/raw/
+.DS_Store
+Thumbs.db

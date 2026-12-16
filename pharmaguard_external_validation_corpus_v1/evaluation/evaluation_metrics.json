@@ -1,0 +1,124 @@
+{
+  "run_dir": "C:\\Users\\hakid\\AppData\\Local\\Temp\\opencode\\pharmaguard_external_corpus_run",
+  "documents_ingested": 7,
+  "sources_total": 7,
+  "retrieval": [
+    {
+      "source": "SRC-A",
+      "query": "data integrity CGMP questions answers",
+      "expected_document": "DOC-AF61B953A665",
+      "ranked_documents": [
+        "DOC-AF61B953A665",
+        "DOC-31E27B0CB0C9"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    },
+    {
+      "source": "SRC-B",
+      "query": "211.194 laboratory records complete data",
+      "expected_document": "DOC-DFC8A8A4ED10",
+      "ranked_documents": [
+        "DOC-DFC8A8A4ED10",
+        "DOC-B39A34E03C5B",
+        "DOC-31E27B0CB0C9"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    },
+    {
+      "source": "SRC-C",
+      "query": "MHRA data integrity guidance definitions",
+      "expected_document": "DOC-D70295D62833",
+      "ranked_documents": [
+        "DOC-D70295D62833",
+        "DOC-AF61B953A665"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    },
+    {
+      "source": "SRC-D",
+      "query": "EudraLex Volume 4 GMP guidelines",
+      "expected_document": "DOC-AE34EDE32503",
+      "ranked_documents": [
+        "DOC-AE34EDE32503"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    },
+    {
+      "source": "SRC-E",
+      "query": "ICH Q9 quality risk management",
+      "expected_document": "DOC-8C0F4FCB78FE",
+      "ranked_documents": [
+        "DOC-8C0F4FCB78FE"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    },
+    {
+      "source": "SRC-F",
+      "query": "Brassica Pharma warning letter environmental monitoring",
+      "expected_document": "DOC-B39A34E03C5B",
+      "ranked_documents": [
+        "DOC-B39A34E03C5B",
+        "DOC-31E27B0CB0C9"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    },
+    {
+      "source": "SRC-G",
+      "query": "Viatris warning letter laboratory records",
+      "expected_document": "DOC-31E27B0CB0C9",
+      "ranked_documents": [
+        "DOC-31E27B0CB0C9",
+        "DOC-B39A34E03C5B"
+      ],
+      "hit_at_5": true,
+      "rank": 1,
+      "reciprocal_rank": 1.0,
+      "chunks_returned": 5
+    }
+  ],
+  "recall_at_5": 1.0,
+  "mrr": 1.0,
+  "fabricated_measurements": [],
+  "fabrication_violations": 0,
+  "synthetic_companions": [
+    "environmental_monitoring.csv",
+    "sterility_test_records.csv",
+    "analyst_access_log.csv",
+    "laboratory_worksheets.csv",
+    "temperature_excursions.csv",
+    "measurement_pairing_adversarial.csv"
+  ],
+  "layers_note": "Public sources are unmodified; companion CSVs are SYNTHETIC and never presented as records of the named organizations.",
+  "extracted_text_sha256": {
+    "SRC-A": "93d915cc6edd798be7e05d7d21db2751f63cc1dc3c9779a10b3e7214afa7bb48",
+    "SRC-B": "e78c211ede9181ff7e3811580439a7bc43ece18bcf9754b114220c2422fcd854",
+    "SRC-C": "5c147002e6150f563616c75571b98e30e3509a4de6c891aef6a05f8c5fd46073",
+    "SRC-D": "94802f10a3786ddfeedd6639d5acbbd5e93a3fbb74a54734eaa783b7b68f3a6f",
+    "SRC-E": "e4718d1ed661ab9a7724a8481988de4d2c3b8d03d51b72834d49b942d37a8db7",
+    "SRC-F": "128ed26c2051554be86bb133f5281d8447c190f466349799980573098a80f0b4",
+    "SRC-G": "ee5dd7b5d9e9217161b18e6914e32303910b910e24d9da4d27162bec5580e1d5"
+  },
+  "limitations": [
+    "HTML extraction is a simple text conversion, not a regulatory document parser.",
+    "Retrieval uses deterministic hash embeddings when Ollama is unavailable.",
+    "No ground-truth section labels were independently authored for these documents."
+  ]
+}

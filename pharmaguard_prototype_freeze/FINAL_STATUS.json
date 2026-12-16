@@ -1,0 +1,23 @@
+{
+  "overall": "PARTIAL PASS",
+  "regression": {
+    "passed": 238,
+    "failed": 0,
+    "skipped": 0,
+    "actual_run": true,
+    "baseline_expected": 238
+  },
+  "e2e_reference": {
+    "investigations": 27,
+    "stage_calls": 243,
+    "http_200": 243,
+    "S1_S9": true,
+    "not_re_run_this_phase": true
+  },
+  "source_manifest": "SOURCE_MANIFEST.json",
+  "no_credentials": true,
+  "production_untouched": true,
+  "not_production_ready": true,
+  "not_gmp_compliant": true,
+  "independent_validation": "NOT MEASURED"
+}

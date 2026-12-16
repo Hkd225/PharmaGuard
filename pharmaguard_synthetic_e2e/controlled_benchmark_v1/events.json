@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "EV-S1_TEMP_EXCURSION-0",
+    "scenario_id": "S1_TEMP_EXCURSION",
+    "description": "Sensor T-101 reported 28.4 C at 2026-11-21 10:05:00. Storage limit is 25.0 C."
+  },
+  {
+    "event_id": "EV-S2_EQUIPMENT_FAILURE-0",
+    "scenario_id": "S2_EQUIPMENT_FAILURE",
+    "description": "Mixer EQ-07 reported 31.2 C during batch run; calibration overdue."
+  },
+  {
+    "event_id": "EV-S3_PROCEDURAL_DEVIATION-0",
+    "scenario_id": "S3_PROCEDURAL_DEVIATION",
+    "description": "Batch B-114 released without documented line clearance verification."
+  },
+  {
+    "event_id": "EV-S4_MULTIPLE_FACTORS-0",
+    "scenario_id": "S4_MULTIPLE_FACTORS",
+    "description": "Sensor T-204 reported 29.1 C while EQ-03 was in maintenance."
+  },
+  {
+    "event_id": "EV-S5_NORMAL_OPERATION-0",
+    "scenario_id": "S5_NORMAL_OPERATION",
+    "description": "Sensor T-301 reported 22.0 C within 20-25 C. Monitoring complete: full 24h period."
+  },
+  {
+    "event_id": "EV-S6_INCOMPLETE_EVIDENCE-0",
+    "scenario_id": "S6_INCOMPLETE_EVIDENCE",
+    "description": "Sensor T-402 reported 27.5 C; calibration record unavailable."
+  },
+  {
+    "event_id": "EV-S7_CONFLICTING_EVIDENCE-0",
+    "scenario_id": "S7_CONFLICTING_EVIDENCE",
+    "description": "Sensor T-101 reported 26.1 C and 29.3 C at the same timestamp."
+  },
+  {
+    "event_id": "EV-S8_HISTORICAL_RECURRENCE-0",
+    "scenario_id": "S8_HISTORICAL_RECURRENCE",
+    "description": "Prior deviation on sensor T-101 recorded in historical incident report."
+  },
+  {
+    "event_id": "EV-S9_NORMAL_PARTIAL_COVERAGE-0",
+    "scenario_id": "S9_NORMAL_PARTIAL_COVERAGE",
+    "description": "Sensor T-501 reported 22.4 C; monitoring partial, coverage period not confirmed."
+  }
+]

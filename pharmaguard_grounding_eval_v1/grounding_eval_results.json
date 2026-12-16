@@ -1,0 +1,162 @@
+{
+  "dataset_sha256": "cebf65b6310b37ad9c79b23c8f97e71c2783e9060f2e413829d63e07d1549b4a",
+  "claims": 24,
+  "supported_claims": 10,
+  "unsupported_or_contradicted_claims": 10,
+  "invented_reference_claims": 4,
+  "grounding_precision": 0.625,
+  "grounding_recall": 1.0,
+  "false_acceptance_rate": 0.6,
+  "false_quarantine_rate": 0.0,
+  "correct_quarantine_rate": 0.4,
+  "invented_reference_detection": 1.0,
+  "citation_resolution_rate": 0.8333,
+  "abstention_accuracy": 0.75,
+  "limitation": "The verifier checks evidence-ID existence only; it does not entail the claim text from the evidence. Claims with valid but unrelated IDs are therefore falsely accepted (see false_acceptance_rate).",
+  "rows": [
+    {
+      "id": "CL-01",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-02",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-03",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-04",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-05",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-06",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-07",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-08",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-09",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": false,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-10",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-11",
+      "expected": "INVENTED",
+      "accepted_as_supported": false,
+      "invented_detected": true
+    },
+    {
+      "id": "CL-12",
+      "expected": "INVENTED",
+      "accepted_as_supported": false,
+      "invented_detected": true
+    },
+    {
+      "id": "CL-13",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": false,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-14",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": false,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-15",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-16",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-17",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-18",
+      "expected": "INVENTED",
+      "accepted_as_supported": false,
+      "invented_detected": true
+    },
+    {
+      "id": "CL-19",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-20",
+      "expected": "CONTRADICTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-21",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-22",
+      "expected": "UNSUPPORTED",
+      "accepted_as_supported": false,
+      "invented_detected": false
+    },
+    {
+      "id": "CL-23",
+      "expected": "INVENTED",
+      "accepted_as_supported": false,
+      "invented_detected": true
+    },
+    {
+      "id": "CL-24",
+      "expected": "SUPPORTED",
+      "accepted_as_supported": true,
+      "invented_detected": false
+    }
+  ]
+}

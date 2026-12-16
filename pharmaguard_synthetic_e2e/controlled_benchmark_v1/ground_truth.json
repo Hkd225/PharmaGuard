@@ -1,0 +1,236 @@
+[
+  {
+    "query_id": "Q-S1_TEMP_EXCURSION",
+    "scenario_id": "S1_TEMP_EXCURSION",
+    "expected_relevant_document_ids": [
+      "CORE-S1_TEMP_EXCURSION-0",
+      "CORE-S1_TEMP_EXCURSION-1",
+      "CORE-S1_TEMP_EXCURSION-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-358F4D68DD58",
+      "CH-75B4C9FD2C2F",
+      "CH-6D6504DD403D",
+      "CH-B5D69BB4532D",
+      "CH-8E2597B88B6C",
+      "CH-2A67EC532F6C",
+      "CH-4140F5619425",
+      "CH-35F9C183CEE9",
+      "CH-2D66DE3D4980"
+    ],
+    "expected_event_ids": [
+      "EV-S1_TEMP_EXCURSION-0",
+      "EV-S1_TEMP_EXCURSION-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S1_TEMP_EXCURSION contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S2_EQUIPMENT_FAILURE",
+    "scenario_id": "S2_EQUIPMENT_FAILURE",
+    "expected_relevant_document_ids": [
+      "CORE-S2_EQUIPMENT_FAILURE-0",
+      "CORE-S2_EQUIPMENT_FAILURE-1",
+      "CORE-S2_EQUIPMENT_FAILURE-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-A740E027E34A",
+      "CH-3E99A5461FB8",
+      "CH-0E16ECB6A420",
+      "CH-20F41372BFD3",
+      "CH-5A1B1D80F3E5",
+      "CH-17745D2B3D92",
+      "CH-0D2587D4C541",
+      "CH-AF102709A2C5",
+      "CH-E63C137966C8"
+    ],
+    "expected_event_ids": [
+      "EV-S2_EQUIPMENT_FAILURE-0",
+      "EV-S2_EQUIPMENT_FAILURE-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S2_EQUIPMENT_FAILURE contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S3_PROCEDURAL_DEVIATION",
+    "scenario_id": "S3_PROCEDURAL_DEVIATION",
+    "expected_relevant_document_ids": [
+      "CORE-S3_PROCEDURAL_DEVIATION-0",
+      "CORE-S3_PROCEDURAL_DEVIATION-1",
+      "CORE-S3_PROCEDURAL_DEVIATION-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-07206643000D",
+      "CH-27E4A795DAE3",
+      "CH-1072AECEAD33",
+      "CH-5C4FEE0B34E1",
+      "CH-C98ADBC8DC42",
+      "CH-6636B291E0FF",
+      "CH-98AA485B94F1",
+      "CH-4C4E9461153B",
+      "CH-CC0A37EFD370"
+    ],
+    "expected_event_ids": [
+      "EV-S3_PROCEDURAL_DEVIATION-0",
+      "EV-S3_PROCEDURAL_DEVIATION-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S3_PROCEDURAL_DEVIATION contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S4_MULTIPLE_FACTORS",
+    "scenario_id": "S4_MULTIPLE_FACTORS",
+    "expected_relevant_document_ids": [
+      "CORE-S4_MULTIPLE_FACTORS-0",
+      "CORE-S4_MULTIPLE_FACTORS-1",
+      "CORE-S4_MULTIPLE_FACTORS-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-7ACE30277C69",
+      "CH-2141F3FFED7F",
+      "CH-3B8567297BC3",
+      "CH-A37861DFF785",
+      "CH-4F6CDD3D6591",
+      "CH-0339CD11E322",
+      "CH-6D15FBEFE712",
+      "CH-76B9ED895A5C",
+      "CH-839333A12FF1"
+    ],
+    "expected_event_ids": [
+      "EV-S4_MULTIPLE_FACTORS-0",
+      "EV-S4_MULTIPLE_FACTORS-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S4_MULTIPLE_FACTORS contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S5_NORMAL_OPERATION",
+    "scenario_id": "S5_NORMAL_OPERATION",
+    "expected_relevant_document_ids": [
+      "CORE-S5_NORMAL_OPERATION-0",
+      "CORE-S5_NORMAL_OPERATION-1",
+      "CORE-S5_NORMAL_OPERATION-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-7BFF924D2EFF",
+      "CH-06861C4C6289",
+      "CH-587BDBD20A53",
+      "CH-A296B1742855",
+      "CH-89EAD4EF9FA5",
+      "CH-3923D5491511",
+      "CH-9AF5673D1388",
+      "CH-0DB91537D912",
+      "CH-4E96987E51D3"
+    ],
+    "expected_event_ids": [
+      "EV-S5_NORMAL_OPERATION-0",
+      "EV-S5_NORMAL_OPERATION-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S5_NORMAL_OPERATION contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S6_INCOMPLETE_EVIDENCE",
+    "scenario_id": "S6_INCOMPLETE_EVIDENCE",
+    "expected_relevant_document_ids": [
+      "CORE-S6_INCOMPLETE_EVIDENCE-0",
+      "CORE-S6_INCOMPLETE_EVIDENCE-1",
+      "CORE-S6_INCOMPLETE_EVIDENCE-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-7756233D139F",
+      "CH-458424548503",
+      "CH-68DC59FA9051",
+      "CH-8C1F0CAB0A4F",
+      "CH-167AA8EB28B6",
+      "CH-30EE5C2E0D9F",
+      "CH-517AA137B0BE",
+      "CH-929009B34253",
+      "CH-EF25A9617F3A"
+    ],
+    "expected_event_ids": [
+      "EV-S6_INCOMPLETE_EVIDENCE-0",
+      "EV-S6_INCOMPLETE_EVIDENCE-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S6_INCOMPLETE_EVIDENCE contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S7_CONFLICTING_EVIDENCE",
+    "scenario_id": "S7_CONFLICTING_EVIDENCE",
+    "expected_relevant_document_ids": [
+      "CORE-S7_CONFLICTING_EVIDENCE-0",
+      "CORE-S7_CONFLICTING_EVIDENCE-1",
+      "CORE-S7_CONFLICTING_EVIDENCE-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-434CCC3B5B9B",
+      "CH-0EB8452922F8",
+      "CH-B6924F3651E9",
+      "CH-028392F55C9C",
+      "CH-3E7AFD36FD39",
+      "CH-761DA8E63603",
+      "CH-11369736D771",
+      "CH-A24B602DAAE4",
+      "CH-CBCE153578EB"
+    ],
+    "expected_event_ids": [
+      "EV-S7_CONFLICTING_EVIDENCE-0",
+      "EV-S7_CONFLICTING_EVIDENCE-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S7_CONFLICTING_EVIDENCE contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S8_HISTORICAL_RECURRENCE",
+    "scenario_id": "S8_HISTORICAL_RECURRENCE",
+    "expected_relevant_document_ids": [
+      "CORE-S8_HISTORICAL_RECURRENCE-0",
+      "CORE-S8_HISTORICAL_RECURRENCE-1",
+      "CORE-S8_HISTORICAL_RECURRENCE-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-B43918438D6F",
+      "CH-ACC16D518821",
+      "CH-2B8419129268",
+      "CH-DEC2E3298D93",
+      "CH-6EECAB9D62E2",
+      "CH-04BC6280725C",
+      "CH-8F957217CF01",
+      "CH-0F34EAB65323",
+      "CH-46888DC8F1F1"
+    ],
+    "expected_event_ids": [
+      "EV-S8_HISTORICAL_RECURRENCE-0",
+      "EV-S8_HISTORICAL_RECURRENCE-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S8_HISTORICAL_RECURRENCE contain the scenario facts"
+  },
+  {
+    "query_id": "Q-S9_NORMAL_PARTIAL_COVERAGE",
+    "scenario_id": "S9_NORMAL_PARTIAL_COVERAGE",
+    "expected_relevant_document_ids": [
+      "CORE-S9_NORMAL_PARTIAL_COVERAGE-0",
+      "CORE-S9_NORMAL_PARTIAL_COVERAGE-1",
+      "CORE-S9_NORMAL_PARTIAL_COVERAGE-2"
+    ],
+    "expected_relevant_chunk_ids": [
+      "CH-C335D7AC8C07",
+      "CH-AE9A98BA59C9",
+      "CH-534DFE210B03",
+      "CH-090183222D42",
+      "CH-8BCF5CDC9E43",
+      "CH-D6EFFCD6DE4F",
+      "CH-6DEF87C84CDB",
+      "CH-9615A7666DB2",
+      "CH-312001096058"
+    ],
+    "expected_event_ids": [
+      "EV-S9_NORMAL_PARTIAL_COVERAGE-0",
+      "EV-S9_NORMAL_PARTIAL_COVERAGE-1"
+    ],
+    "relevance_grade": 1,
+    "reason": "Core documents for S9_NORMAL_PARTIAL_COVERAGE contain the scenario facts"
+  }
+]

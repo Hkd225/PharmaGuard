@@ -1,0 +1,94 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  PharmaGuard external audit checkpoint infrastructure (reference).
+  Creates a KMS Ed25519 signing key, a versioned Object-Lock S3 bucket and a
+  narrow application role. REVIEW COSTS AND RETENTION BEFORE DEPLOYING.
+  Do not deploy without explicit owner authorization.
+
+Parameters:
+  RetentionDays:
+    Type: Number
+    Default: 30
+    Description: Governance retention in days for a first test. Do not use a regulatory duration without an owner requirement.
+  AppPrincipalArn:
+    Type: String
+    Description: ARN of the principal allowed to sign and upload (the PharmaGuard application role).
+
+Conditions:
+  HasRetention: !Not [!Equals [!Ref RetentionDays, 0]]
+
+Resources:
+  CheckpointSigningKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: PharmaGuard audit checkpoint Ed25519 signing key
+      KeySpec: ECC_NIST_EDWARDS25519
+      KeyUsage: SIGN_VERIFY
+      EnableKeyRotation: false
+      KeyPolicy:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: EnableRootAccount
+            Effect: Allow
+            Principal: { AWS: !Sub "arn:aws:iam::${AWS::AccountId}:root" }
+            Action: "kms:*"
+            Resource: "*"
+          - Sid: AppCanSignAndReadPublicKeyOnly
+            Effect: Allow
+            Principal: { AWS: !Ref AppPrincipalArn }
+            Action: ["kms:Sign", "kms:GetPublicKey", "kms:DescribeKey"]
+            Resource: "*"
+
+  CheckpointKeyAlias:
+    Type: AWS::KMS::Alias
+    Properties:
+      AliasName: !Sub "alias/pharmaguard-audit-checkpoint"
+      TargetKeyId: !Ref CheckpointSigningKey
+
+  AuditCheckpointBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      VersioningConfiguration:
+        Status: Enabled
+      ObjectLockEnabled: !If [HasRetention, true, false]
+      ObjectLockConfiguration: !If
+        - HasRetention
+        - ObjectLockEnabled: Enabled
+          Rule:
+            DefaultRetention:
+              Mode: GOVERNANCE
+              Days: !Ref RetentionDays
+        - !Ref AWS::NoValue
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+
+  CheckpointPrefixDenyDeletePolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref AuditCheckpointBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyDeleteWithoutBypassPermission
+            Effect: Deny
+            Principal: "*"
+            Action: ["s3:DeleteObject", "s3:DeleteObjectVersion"]
+            Resource: !Sub "${AuditCheckpointBucket.Arn}/audit-checkpoints/*"
+            Condition:
+              StringNotLike:
+                "aws:PrincipalArn": !Sub "arn:aws:iam::${AWS::AccountId}:role/*-object-lock-bypass"
+
+Outputs:
+  KmsKeyArn:
+    Value: !GetAtt CheckpointSigningKey.Arn
+  BucketName:
+    Value: !Ref AuditCheckpointBucket
+  BucketArn:
+    Value: !GetAtt AuditCheckpointBucket.Arn

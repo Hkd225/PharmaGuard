@@ -1,0 +1,11 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "cases": [
+    "complete_monitoring_allows_no_deviation",
+    "partial_monitoring_blocks_no_deviation",
+    "no_monitoring_data",
+    "uncalibrated_sensor",
+    "deviation_with_complete_evidence"
+  ]
+}

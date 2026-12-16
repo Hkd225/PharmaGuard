@@ -1,0 +1,110 @@
+{
+  "hash_check": true,
+  "levels": {
+    "medium": {
+      "observed_precision_at_5": {
+        "before": 0.6,
+        "after": 0.6
+      },
+      "fixed_k_precision_at_5": {
+        "before": 0.6,
+        "after": 0.6
+      },
+      "recall_at_5": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "observed_precision_at_10": {
+        "before": 0.3481,
+        "after": 0.3481
+      },
+      "fixed_k_precision_at_10": {
+        "before": 0.3,
+        "after": 0.3
+      },
+      "recall_at_10": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "mrr": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "latency": {
+        "before": 0.0185,
+        "after": 0.0145
+      },
+      "ranking_identical": true
+    },
+    "large": {
+      "observed_precision_at_5": {
+        "before": 0.6,
+        "after": 0.6
+      },
+      "fixed_k_precision_at_5": {
+        "before": 0.6,
+        "after": 0.6
+      },
+      "recall_at_5": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "observed_precision_at_10": {
+        "before": 0.3481,
+        "after": 0.3481
+      },
+      "fixed_k_precision_at_10": {
+        "before": 0.3,
+        "after": 0.3
+      },
+      "recall_at_10": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "mrr": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "latency": {
+        "before": 0.0514,
+        "after": 0.0445
+      },
+      "ranking_identical": true
+    },
+    "stress": {
+      "observed_precision_at_5": {
+        "before": 0.6,
+        "after": 0.6
+      },
+      "fixed_k_precision_at_5": {
+        "before": 0.6,
+        "after": 0.6
+      },
+      "recall_at_5": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "observed_precision_at_10": {
+        "before": 0.3481,
+        "after": 0.3481
+      },
+      "fixed_k_precision_at_10": {
+        "before": 0.3,
+        "after": 0.3
+      },
+      "recall_at_10": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "mrr": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "latency": {
+        "before": 0.1095,
+        "after": 0.0918
+      },
+      "ranking_identical": true
+    }
+  }
+}

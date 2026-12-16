@@ -1,0 +1,4 @@
+{
+  "no_fabricated_measurements": true,
+  "retrieval_expected": "each query should retrieve its own source document in the top 5"
+}

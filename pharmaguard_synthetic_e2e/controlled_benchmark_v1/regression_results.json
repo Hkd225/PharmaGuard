@@ -1,0 +1,13 @@
+{
+  "full_suite": {
+    "passed": 200,
+    "failed": 0,
+    "skipped": 0
+  },
+  "new_regression": {
+    "conflict_coverage": 12,
+    "sufficiency_timeline": 10,
+    "hermes_retry": 3
+  },
+  "notes": "from actual pytest -q runs"
+}

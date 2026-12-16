@@ -1,0 +1,916 @@
+{
+  "seed": 20261127,
+  "level": "stress",
+  "schema_note": "Batch/Equipment have Pydantic models but NO dedicated SQLite table; they are stored as ID references on Investigation. Counts reported as ID pools.",
+  "batch_pool": [
+    "B-0001",
+    "B-0002",
+    "B-0003",
+    "B-0004",
+    "B-0005",
+    "B-0006",
+    "B-0007",
+    "B-0008",
+    "B-0009",
+    "B-0010",
+    "B-0011",
+    "B-0012",
+    "B-0013",
+    "B-0014",
+    "B-0015",
+    "B-0016",
+    "B-0017",
+    "B-0018",
+    "B-0019",
+    "B-0020",
+    "B-0021",
+    "B-0022",
+    "B-0023",
+    "B-0024",
+    "B-0025",
+    "B-0026",
+    "B-0027",
+    "B-0028",
+    "B-0029",
+    "B-0030",
+    "B-0031",
+    "B-0032",
+    "B-0033",
+    "B-0034",
+    "B-0035",
+    "B-0036",
+    "B-0037",
+    "B-0038",
+    "B-0039",
+    "B-0040",
+    "B-0041",
+    "B-0042",
+    "B-0043",
+    "B-0044",
+    "B-0045",
+    "B-0046",
+    "B-0047",
+    "B-0048",
+    "B-0049",
+    "B-0050",
+    "B-0051",
+    "B-0052",
+    "B-0053",
+    "B-0054",
+    "B-0055",
+    "B-0056",
+    "B-0057",
+    "B-0058",
+    "B-0059",
+    "B-0060",
+    "B-0061",
+    "B-0062",
+    "B-0063",
+    "B-0064",
+    "B-0065",
+    "B-0066",
+    "B-0067",
+    "B-0068",
+    "B-0069",
+    "B-0070",
+    "B-0071",
+    "B-0072",
+    "B-0073",
+    "B-0074",
+    "B-0075",
+    "B-0076",
+    "B-0077",
+    "B-0078",
+    "B-0079",
+    "B-0080",
+    "B-0081",
+    "B-0082",
+    "B-0083",
+    "B-0084",
+    "B-0085",
+    "B-0086",
+    "B-0087",
+    "B-0088",
+    "B-0089",
+    "B-0090",
+    "B-0091",
+    "B-0092",
+    "B-0093",
+    "B-0094",
+    "B-0095",
+    "B-0096",
+    "B-0097",
+    "B-0098",
+    "B-0099",
+    "B-0100",
+    "B-0101",
+    "B-0102",
+    "B-0103",
+    "B-0104",
+    "B-0105",
+    "B-0106",
+    "B-0107",
+    "B-0108",
+    "B-0109",
+    "B-0110",
+    "B-0111",
+    "B-0112",
+    "B-0113",
+    "B-0114",
+    "B-0115",
+    "B-0116",
+    "B-0117",
+    "B-0118",
+    "B-0119",
+    "B-0120",
+    "B-0121",
+    "B-0122",
+    "B-0123",
+    "B-0124",
+    "B-0125",
+    "B-0126",
+    "B-0127",
+    "B-0128",
+    "B-0129",
+    "B-0130",
+    "B-0131",
+    "B-0132",
+    "B-0133",
+    "B-0134",
+    "B-0135",
+    "B-0136",
+    "B-0137",
+    "B-0138",
+    "B-0139",
+    "B-0140",
+    "B-0141",
+    "B-0142",
+    "B-0143",
+    "B-0144",
+    "B-0145",
+    "B-0146",
+    "B-0147",
+    "B-0148",
+    "B-0149",
+    "B-0150",
+    "B-0151",
+    "B-0152",
+    "B-0153",
+    "B-0154",
+    "B-0155",
+    "B-0156",
+    "B-0157",
+    "B-0158",
+    "B-0159",
+    "B-0160",
+    "B-0161",
+    "B-0162",
+    "B-0163",
+    "B-0164",
+    "B-0165",
+    "B-0166",
+    "B-0167",
+    "B-0168",
+    "B-0169",
+    "B-0170",
+    "B-0171",
+    "B-0172",
+    "B-0173",
+    "B-0174",
+    "B-0175",
+    "B-0176",
+    "B-0177",
+    "B-0178",
+    "B-0179",
+    "B-0180",
+    "B-0181",
+    "B-0182",
+    "B-0183",
+    "B-0184",
+    "B-0185",
+    "B-0186",
+    "B-0187",
+    "B-0188",
+    "B-0189",
+    "B-0190",
+    "B-0191",
+    "B-0192",
+    "B-0193",
+    "B-0194",
+    "B-0195",
+    "B-0196",
+    "B-0197",
+    "B-0198",
+    "B-0199",
+    "B-0200"
+  ],
+  "equipment_pool": [
+    "EQ-01",
+    "EQ-02",
+    "EQ-03",
+    "EQ-04",
+    "EQ-05",
+    "EQ-06",
+    "EQ-07",
+    "EQ-08",
+    "EQ-09",
+    "EQ-10",
+    "EQ-11",
+    "EQ-12",
+    "EQ-13",
+    "EQ-14",
+    "EQ-15",
+    "EQ-16",
+    "EQ-17",
+    "EQ-18",
+    "EQ-19",
+    "EQ-20",
+    "EQ-21",
+    "EQ-22",
+    "EQ-23",
+    "EQ-24",
+    "EQ-25",
+    "EQ-26",
+    "EQ-27",
+    "EQ-28",
+    "EQ-29",
+    "EQ-30",
+    "EQ-31",
+    "EQ-32",
+    "EQ-33",
+    "EQ-34",
+    "EQ-35",
+    "EQ-36",
+    "EQ-37",
+    "EQ-38",
+    "EQ-39",
+    "EQ-40",
+    "EQ-41",
+    "EQ-42",
+    "EQ-43",
+    "EQ-44",
+    "EQ-45",
+    "EQ-46",
+    "EQ-47",
+    "EQ-48",
+    "EQ-49",
+    "EQ-50"
+  ],
+  "location_pool": [
+    "WH-01",
+    "WH-02",
+    "WH-03",
+    "WH-04",
+    "WH-05",
+    "WH-06",
+    "WH-07",
+    "WH-08",
+    "WH-09",
+    "WH-10",
+    "WH-11",
+    "WH-12",
+    "WH-13",
+    "WH-14",
+    "WH-15",
+    "WH-16",
+    "WH-17",
+    "WH-18",
+    "WH-19",
+    "WH-20",
+    "WH-21",
+    "WH-22",
+    "WH-23",
+    "WH-24",
+    "WH-25",
+    "WH-26",
+    "WH-27",
+    "WH-28",
+    "WH-29",
+    "WH-30"
+  ],
+  "sop_pool": [
+    "SOP-001",
+    "SOP-002",
+    "SOP-003",
+    "SOP-004",
+    "SOP-005",
+    "SOP-006",
+    "SOP-007",
+    "SOP-008",
+    "SOP-009",
+    "SOP-010",
+    "SOP-011",
+    "SOP-012",
+    "SOP-013",
+    "SOP-014",
+    "SOP-015",
+    "SOP-016",
+    "SOP-017",
+    "SOP-018",
+    "SOP-019",
+    "SOP-020",
+    "SOP-021",
+    "SOP-022",
+    "SOP-023",
+    "SOP-024",
+    "SOP-025",
+    "SOP-026",
+    "SOP-027",
+    "SOP-028",
+    "SOP-029",
+    "SOP-030",
+    "SOP-031",
+    "SOP-032",
+    "SOP-033",
+    "SOP-034",
+    "SOP-035",
+    "SOP-036",
+    "SOP-037",
+    "SOP-038",
+    "SOP-039",
+    "SOP-040",
+    "SOP-041",
+    "SOP-042",
+    "SOP-043",
+    "SOP-044",
+    "SOP-045",
+    "SOP-046",
+    "SOP-047",
+    "SOP-048",
+    "SOP-049",
+    "SOP-050",
+    "SOP-051",
+    "SOP-052",
+    "SOP-053",
+    "SOP-054",
+    "SOP-055",
+    "SOP-056",
+    "SOP-057",
+    "SOP-058",
+    "SOP-059",
+    "SOP-060",
+    "SOP-061",
+    "SOP-062",
+    "SOP-063",
+    "SOP-064",
+    "SOP-065",
+    "SOP-066",
+    "SOP-067",
+    "SOP-068",
+    "SOP-069",
+    "SOP-070",
+    "SOP-071",
+    "SOP-072",
+    "SOP-073",
+    "SOP-074",
+    "SOP-075",
+    "SOP-076",
+    "SOP-077",
+    "SOP-078",
+    "SOP-079",
+    "SOP-080",
+    "SOP-081",
+    "SOP-082",
+    "SOP-083",
+    "SOP-084",
+    "SOP-085",
+    "SOP-086",
+    "SOP-087",
+    "SOP-088",
+    "SOP-089",
+    "SOP-090",
+    "SOP-091",
+    "SOP-092",
+    "SOP-093",
+    "SOP-094",
+    "SOP-095",
+    "SOP-096",
+    "SOP-097",
+    "SOP-098",
+    "SOP-099",
+    "SOP-100"
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "S1_TEMP_EXCURSION",
+      "category": "complete",
+      "expected_relevant_document_ids": [
+        "DOC-C26730B138A1",
+        "DOC-EC3257F2CB96",
+        "DOC-D5508BE37BC0"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-3C6191D7C5D0",
+        "EVT-65CEB3C0D719",
+        "EVT-7D10178543DD"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795218337,
+          "entity": "T-101",
+          "value": 28.4
+        },
+        {
+          "time": 1795222342,
+          "entity": "T-101",
+          "value": 28.4
+        },
+        {
+          "time": 1795245052,
+          "entity": "T-101",
+          "value": 28.4
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "complete",
+      "noise_document_ids": [
+        "DOC-50A23459EA88",
+        "DOC-D5DED3B0BC60",
+        "DOC-D74A640638DF",
+        "DOC-E37FD21AA9E2",
+        "DOC-7B20E07B6058",
+        "DOC-05348ADA34A7",
+        "DOC-E1D8CFF603CD",
+        "DOC-525B8F07EE73"
+      ]
+    },
+    {
+      "scenario_id": "S2_EQUIPMENT_FAILURE",
+      "category": "complete",
+      "expected_relevant_document_ids": [
+        "DOC-AEA6A8CACF39",
+        "DOC-73B982CE2A7E",
+        "DOC-3BABC337F628"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-1B1296E1106B",
+        "EVT-99A7D9CA318F",
+        "EVT-DDB1666E3985"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795209052,
+          "entity": "T-402",
+          "value": 26.1
+        },
+        {
+          "time": 1795209572,
+          "entity": "EQ-03",
+          "value": 26.1
+        },
+        {
+          "time": 1795245436,
+          "entity": "T-204",
+          "value": 26.1
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "complete",
+      "noise_document_ids": [
+        "DOC-6E91AE7751ED",
+        "DOC-37B07AD70D3B",
+        "DOC-0220D9086D89",
+        "DOC-A9290BE85422",
+        "DOC-40DAD02AFDC3",
+        "DOC-BC70B72D7C91",
+        "DOC-D20E188E4635",
+        "DOC-E926AD985AFC"
+      ]
+    },
+    {
+      "scenario_id": "S3_PROCEDURAL_DEVIATION",
+      "category": "complete",
+      "expected_relevant_document_ids": [
+        "DOC-6A7139117200",
+        "DOC-85953CE74ADD",
+        "DOC-D4FEAF4B271B",
+        "DOC-2748CCF438A6"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-23FE42E3C13D",
+        "EVT-AA9A49F7C92D",
+        "EVT-3F0D327F264A",
+        "EVT-BDA5E727DD14"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795207130,
+          "entity": "T-301",
+          "value": 26.1
+        },
+        {
+          "time": 1795219749,
+          "entity": "T-204",
+          "value": 26.1
+        },
+        {
+          "time": 1795244048,
+          "entity": "EQ-03",
+          "value": 26.1
+        },
+        {
+          "time": 1795252741,
+          "entity": "T-301",
+          "value": 26.1
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "complete",
+      "noise_document_ids": [
+        "DOC-6AEC58354A65",
+        "DOC-DBD5D45CC2E3",
+        "DOC-50B080F11EC7",
+        "DOC-70EC1A4A7FEC",
+        "DOC-A62FE6C153FD",
+        "DOC-CD49C1D9AD78",
+        "DOC-299C5B2B9CB0",
+        "DOC-A0719429579E"
+      ]
+    },
+    {
+      "scenario_id": "S4_MULTIPLE_FACTORS",
+      "category": "complete",
+      "expected_relevant_document_ids": [
+        "DOC-03D043BF6699",
+        "DOC-FCC82E8B27D9",
+        "DOC-92F33DC1E679",
+        "DOC-F957FDF3BB2F"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-F3B7BA20AAC5",
+        "EVT-7ECC59B73517",
+        "EVT-EACB5A6F6F3F",
+        "EVT-490F57E89B6F"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795231081,
+          "entity": "EQ-03",
+          "value": 26.1
+        },
+        {
+          "time": 1795236531,
+          "entity": "EQ-03",
+          "value": 26.1
+        },
+        {
+          "time": 1795255163,
+          "entity": "T-301",
+          "value": 26.1
+        },
+        {
+          "time": 1795265586,
+          "entity": "T-402",
+          "value": 26.1
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "complete",
+      "noise_document_ids": [
+        "DOC-6A7885C5F0DC",
+        "DOC-CC63CE4A91F6",
+        "DOC-21B09F97B345",
+        "DOC-14068DD90B33",
+        "DOC-21C5FDE75EA4",
+        "DOC-29A348ABD6C7",
+        "DOC-C3CAB169B605",
+        "DOC-5EC7A192814A"
+      ]
+    },
+    {
+      "scenario_id": "S5_NORMAL_OPERATION",
+      "category": "normal",
+      "expected_relevant_document_ids": [
+        "DOC-7811D31E6576",
+        "DOC-A9D1E5A1B12C",
+        "DOC-3A0EAD02DD6C"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-2E6606273264",
+        "EVT-ED617E5BBF76",
+        "EVT-20AD9DC99B05"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795212075,
+          "entity": "T-301",
+          "value": 22.0
+        },
+        {
+          "time": 1795226262,
+          "entity": "T-301",
+          "value": 22.0
+        },
+        {
+          "time": 1795238391,
+          "entity": "T-301",
+          "value": 22.0
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "normal",
+      "noise_document_ids": [
+        "DOC-D20E188E4635",
+        "DOC-B4E3A0D0EE29",
+        "DOC-21C5FDE75EA4",
+        "DOC-4B7C570B83C8",
+        "DOC-EC81278AC544",
+        "DOC-EDCE93C8DE65",
+        "DOC-F879D207AFD2",
+        "DOC-A55B8118BDD0"
+      ]
+    },
+    {
+      "scenario_id": "S6_INCOMPLETE_EVIDENCE",
+      "category": "incomplete",
+      "expected_relevant_document_ids": [
+        "DOC-EC3ED79673F6"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-AD42EC299B73"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795240798,
+          "entity": "T-402",
+          "value": 26.1
+        }
+      ],
+      "known_missing_evidence": [
+        "calibration_record"
+      ],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "incomplete",
+      "noise_document_ids": [
+        "DOC-B96BEF25A897",
+        "DOC-005377093FD0",
+        "DOC-2AD41CD12865",
+        "DOC-E8A65DDCBC32",
+        "DOC-3A896FE7AFDF",
+        "DOC-26A1AE802AF7",
+        "DOC-CD767C3430F3",
+        "DOC-6CD2E1289ABB"
+      ]
+    },
+    {
+      "scenario_id": "S7_CONFLICTING_EVIDENCE",
+      "category": "conflicting",
+      "expected_relevant_document_ids": [
+        "DOC-A64D2A996A82",
+        "DOC-E0CA8587DB68",
+        "DOC-D500E411C59E"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-CCB92554CE11",
+        "EVT-91E7189474EB",
+        "EVT-09A2D597C4C0"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795212345,
+          "entity": "T-101",
+          "value": 26.1
+        },
+        {
+          "time": 1795212345,
+          "entity": "T-101",
+          "value": 29.3
+        },
+        {
+          "time": 1795212345,
+          "entity": "T-101",
+          "value": 26.1
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [
+        "EVT-CCB92554CE11",
+        "EVT-91E7189474EB",
+        "EVT-09A2D597C4C0"
+      ],
+      "expected_outcome_category": "conflicting",
+      "noise_document_ids": [
+        "DOC-DAB0CFFF38DF",
+        "DOC-43D236EE7458",
+        "DOC-72275AC53202",
+        "DOC-6B05C51E8B89",
+        "DOC-E090E82FF3F4",
+        "DOC-E36F8123560A",
+        "DOC-16ACD3464C44",
+        "DOC-23C8A8A90EFC"
+      ]
+    },
+    {
+      "scenario_id": "S8_HISTORICAL_RECURRENCE",
+      "category": "historical",
+      "expected_relevant_document_ids": [
+        "DOC-B422D1E2A6F4",
+        "DOC-47D7EC54CBD1",
+        "DOC-7227803CF7EB"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-EB1DF2CE6D34",
+        "EVT-87AA43097A63",
+        "EVT-0F4695CB57E9"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795204326,
+          "entity": "T-101",
+          "value": 28.4
+        },
+        {
+          "time": 1795265000,
+          "entity": "T-101",
+          "value": 28.4
+        },
+        {
+          "time": 1795273376,
+          "entity": "T-101",
+          "value": 28.4
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "historical",
+      "noise_document_ids": [
+        "DOC-03F171FEB217",
+        "DOC-6B588E6FCD69",
+        "DOC-D0F2190AD971",
+        "DOC-23C8A8A90EFC",
+        "DOC-097D75751E4B",
+        "DOC-D70AD9CF8241",
+        "DOC-9E92FA8EB703",
+        "DOC-B84ABB36DCAB"
+      ]
+    },
+    {
+      "scenario_id": "S9_NORMAL_PARTIAL_COVERAGE",
+      "category": "incomplete",
+      "expected_relevant_document_ids": [
+        "DOC-9CCCBD0FE16D",
+        "DOC-A028C2547455"
+      ],
+      "expected_relevant_event_ids": [
+        "EVT-13F32147120C",
+        "EVT-EF7236AC7025"
+      ],
+      "expected_batch_ids": [
+        "B-0001",
+        "B-0002",
+        "B-0003"
+      ],
+      "expected_equipment_ids": [
+        "EQ-01",
+        "EQ-02",
+        "EQ-03"
+      ],
+      "expected_sop_ids": [
+        "SOP-001",
+        "SOP-002"
+      ],
+      "expected_chronological_sequence": [
+        {
+          "time": 1795222060,
+          "entity": "T-501",
+          "value": 22.4
+        },
+        {
+          "time": 1795250864,
+          "entity": "T-501",
+          "value": 22.4
+        }
+      ],
+      "known_missing_evidence": [],
+      "known_conflicting_evidence": [],
+      "expected_outcome_category": "incomplete",
+      "noise_document_ids": [
+        "DOC-A11564D7A13D",
+        "DOC-72487F8DE8BA",
+        "DOC-3BF9A7B64F21",
+        "DOC-9BA33E42E6D9",
+        "DOC-B4166F50FC93",
+        "DOC-514AD3DCAC95",
+        "DOC-48247BD71704",
+        "DOC-177543990E77"
+      ]
+    }
+  ]
+}

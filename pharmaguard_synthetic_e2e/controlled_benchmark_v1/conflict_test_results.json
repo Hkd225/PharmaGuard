@@ -1,0 +1,18 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "cases": [
+    "genuine_conflict",
+    "different_time",
+    "equivalent_units",
+    "duplicate_same_source",
+    "independent_corroboration",
+    "resolved_conflict",
+    "historical_difference",
+    "complete_monitoring",
+    "partial_monitoring",
+    "no_monitoring",
+    "uncalibrated",
+    "deviation_complete"
+  ]
+}

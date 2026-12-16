@@ -1,0 +1,1576 @@
+{
+  "generated_at": 1795923443.9002876,
+  "source_root": "D:\\pharmaguard-ai",
+  "python": "3.14.0",
+  "platform": "nt",
+  "file_count": 308,
+  "excluded_dirs": [
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "data",
+    "pharmaguard_prototype_freeze"
+  ],
+  "excluded_names": [
+    ".env",
+    ".env.local",
+    "auth.json",
+    "pharmaguard.db"
+  ],
+  "excluded_suffixes": [
+    ".crt",
+    ".db",
+    ".key",
+    ".pem",
+    ".pfx",
+    ".pyc",
+    ".pyo",
+    ".sqlite",
+    ".sqlite3"
+  ],
+  "skipped_count": 9221,
+  "no_credentials_or_production_data": true,
+  "files": [
+    {
+      "path": ".env.example",
+      "sha256": "f74b214a963d7005f14ddc719b2d3128267f423a33e2c6287d505259c7225955",
+      "size": 2948
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "e139fe3c58ef7b3571053ed7dc528f61c2a4ac7bfe9927e646bd3d4f7bd679f9",
+      "size": 392
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "0774b9e2314701e50a81f74698d74d941f20c877a1bf9376094ccedf838ace03",
+      "size": 1083
+    },
+    {
+      "path": "README.md",
+      "sha256": "a91b6aafd1c0b13aabf87cb30098f554895ac227af1fb1f3c63e1a55902794e9",
+      "size": 2616
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "4c5615eb63d76580251af6cce2e74c841d995cafbc362f044de40b0731f4c5e2",
+      "size": 2923
+    },
+    {
+      "path": "docs/diagnostics_f2_d4_f6.md",
+      "sha256": "fb015d48c4e5ed0a297c2df21074ffe5f10fd45d8907edb5e66ef8e23554f3ac",
+      "size": 5192
+    },
+    {
+      "path": "docs/evaluation_protocol.md",
+      "sha256": "a675302df0f2f53b09bb1fd4d36ffa8c079afe01417429b0d4abff5619fbcb30",
+      "size": 2848
+    },
+    {
+      "path": "docs/f2_reconstruction_report.md",
+      "sha256": "4d2d24807047c7152bd1fcf68e071497c76bf1f26bfba18e35726300119ebcd6",
+      "size": 2408
+    },
+    {
+      "path": "docs/limitations.md",
+      "sha256": "710d979962d13efea9900c69239630b5c03ca70018dd4a11ef11f88b916e3e50",
+      "size": 1840
+    },
+    {
+      "path": "docs/remediation_report_f2_d4_f6.md",
+      "sha256": "7e4eb4bd893075d3f80af652ec24bf6eeef5adf2e0f71ceb7dfe2aa131e69156",
+      "size": 8970
+    },
+    {
+      "path": "frontend/app.py",
+      "sha256": "10075a80908ad3f2bc9857acda5e1aa5fba022e15721881267c528f9c959bff0",
+      "size": 12580
+    },
+    {
+      "path": "pharmaguard_advanced_development/PHARMAGUARD_ADVANCED_DEVELOPMENT_REPORT.md",
+      "sha256": "1b0c548958518d560f7ed16ee63e0e173a5627812cc1afc985139f49211cdd07",
+      "size": 6170
+    },
+    {
+      "path": "pharmaguard_advanced_development/adversarial_test_results.json",
+      "sha256": "ab31a55d8a45a1c21f3209ed06106adb192b06bf773aa2b04c5f8e38b1e91423",
+      "size": 292
+    },
+    {
+      "path": "pharmaguard_advanced_development/audit_hashchain_results.json",
+      "sha256": "b3fbb9383e78b062f8f303335941e4ac33a2d33dd245e20a90037a84c0d07fcc",
+      "size": 319
+    },
+    {
+      "path": "pharmaguard_advanced_development/authentication_security_results.json",
+      "sha256": "5c46342b866a2b019f5f6e3e1844977214d41aa90e9bf5f517bd410258016fd3",
+      "size": 288
+    },
+    {
+      "path": "pharmaguard_advanced_development/backup_restore_results.json",
+      "sha256": "1730af0667cedd12665ad05c234160594e2346b97aa1184239cbb3b6447bde99",
+      "size": 537
+    },
+    {
+      "path": "pharmaguard_advanced_development/concurrency_test_results.json",
+      "sha256": "58a336a8c6784537e6165346b9167df1d6583474ad6b6a3a72d25db97c8e8467",
+      "size": 240
+    },
+    {
+      "path": "pharmaguard_advanced_development/database_isolation_results.json",
+      "sha256": "751628e8a3a508d6d788f7506eb9c67bd94e38ef856579cdb69d4afc51a34cc1",
+      "size": 229
+    },
+    {
+      "path": "pharmaguard_advanced_development/e2e_results.json",
+      "sha256": "3d4ac731e0e1c9fa053447032cbb8ac884539acc0916577a8dec2dd2b3445b90",
+      "size": 187
+    },
+    {
+      "path": "pharmaguard_advanced_development/e2e_results_large.json",
+      "sha256": "348a1fba1a548ac490d6b0dbeda66ac2127c20ea818fca80d3d00b046961e072",
+      "size": 84865
+    },
+    {
+      "path": "pharmaguard_advanced_development/e2e_results_medium.json",
+      "sha256": "0729a981754cd0bf439a257eb5bef1e311adbb20e27ac82d29c0a16245c2d812",
+      "size": 82860
+    },
+    {
+      "path": "pharmaguard_advanced_development/e2e_results_stress.json",
+      "sha256": "1fdf47073e2ce68a47d64df9c3db850bfd61bde63d699c24f902b831bc318803",
+      "size": 87441
+    },
+    {
+      "path": "pharmaguard_advanced_development/investigation_quality_results.json",
+      "sha256": "e029f9a9b8338f300bde856edfff4a6add140f7d6c38f9616501ede605821015",
+      "size": 188
+    },
+    {
+      "path": "pharmaguard_advanced_development/llm_grounding_results.json",
+      "sha256": "534e6a7b8bd4d728efa186b19a658f6dcd71a254417df6c2ebb068342c7b1484",
+      "size": 221
+    },
+    {
+      "path": "pharmaguard_advanced_development/load_test_results.json",
+      "sha256": "d42f19e25830bad9facb2dbbdde52d24dbe08622dda0d0b6ba26d6dfe82dbc87",
+      "size": 274
+    },
+    {
+      "path": "pharmaguard_advanced_development/migration_results.json",
+      "sha256": "85c308902206dad4a620744bc9ea1f94ef3fcb3fff77cdccf83f953522728194",
+      "size": 204
+    },
+    {
+      "path": "pharmaguard_advanced_development/rbac_results.json",
+      "sha256": "365221cbf96f98777aec4d09eac4681286a34c4de3c2f1101dcf68ed2614c5fb",
+      "size": 283
+    },
+    {
+      "path": "pharmaguard_advanced_development/regression_results.json",
+      "sha256": "10f8b3bd5b7a8c7ef3b599b0366acfa7195e922659e0245a5133d98cfbcf413c",
+      "size": 140
+    },
+    {
+      "path": "pharmaguard_advanced_development/retrieval_benchmark_results.json",
+      "sha256": "bbd4a044ab7e8a4638c52381a5d8419ea666fec686c8bcdf6c7bc8f7434e10ed",
+      "size": 316
+    },
+    {
+      "path": "pharmaguard_advanced_development/run_reliability_checks.py",
+      "sha256": "0cfb1e3d8cc3f3ac00a174907f4b926e546d98bac0f353fc2e7946572043e17c",
+      "size": 7040
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/PHARMAGUARD_RELIABILITY_LLM_REPORT.md",
+      "sha256": "368d36bff8a02e98b21eb0e44777805e427d394a38372f31831b89bd5d720258",
+      "size": 5357
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/audit_atomicity_results.json",
+      "sha256": "d8c9c22cea06cd2988e4b64fc75cccf6a0a1bd312f345c92c548340111b5a250",
+      "size": 303
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/database_isolation_results.json",
+      "sha256": "20c227bc7d65bdbe5a8d58badff2528a61e9e58336977ff88c873c5df0bf97dc",
+      "size": 294
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/dataset_manifest_medium.json",
+      "sha256": "deee5536bafc821cccc21fdc5f68046075c37728ea5335638b329d65cdcf2908",
+      "size": 620
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/deterministic_llm_comparison.json",
+      "sha256": "a3adcc6000da671cc0c8af5b8b2e5df74f44236df50d1189ca5d3f83ebb7873b",
+      "size": 173
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/e2e_results_large.json",
+      "sha256": "74e8d92700c395b1391ee158e7eb9792c13dcb817a5f781b11595b8708e7d6c8",
+      "size": 84429
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/e2e_results_medium.json",
+      "sha256": "6cc2416b65476389071955fd7604f95197c8daf399477d3fb299d97b94c9d1c5",
+      "size": 81973
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/e2e_results_stress.json",
+      "sha256": "9450f04283cebe4771d19aaefa29d54cd82e483dc44e13474b5adc38eeb58856",
+      "size": 87417
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/foreign_key_results.json",
+      "sha256": "e6278588bdd676700727ed86f88ed78a14333ae615ae8c372623eff64c56b3b6",
+      "size": 294
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/ground_truth.json",
+      "sha256": "55e30ecbedab58e9d721750b164ee1e633f4f2cb34e5296f774423c063449a12",
+      "size": 14134
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/ground_truth_medium.json",
+      "sha256": "55e30ecbedab58e9d721750b164ee1e633f4f2cb34e5296f774423c063449a12",
+      "size": 14134
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/knowledge_graph_results.json",
+      "sha256": "c5160d27b547e62705df8d8782c26d145e7dd35d6d55ed8e7609011a3006eeb8",
+      "size": 279
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/llm_agent_integration_results.json",
+      "sha256": "596e49d289e8bf6a80023fa5fe4ad3b7d9bcf565e5b093b5712d20bf826728ad",
+      "size": 2710
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/llm_grounding_evaluation.json",
+      "sha256": "64ff27899239936b65a80742b17ddda80be6bc5211e6538e8ba1f8c1a2a91cc2",
+      "size": 312
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/llm_shadow_results.json",
+      "sha256": "596e49d289e8bf6a80023fa5fe4ad3b7d9bcf565e5b093b5712d20bf826728ad",
+      "size": 2710
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/regression_results.json",
+      "sha256": "c29c35d711532a2c0bda26e76b48ab23a0daf34f6e5ac7508b573acac2bd7a3b",
+      "size": 87
+    },
+    {
+      "path": "pharmaguard_reliability_llm_shadow/shadow_e2e.py",
+      "sha256": "918d8f93717a224c4088e1fcf068574c00d66b9a26b4789d8d9c4e88244146a5",
+      "size": 7118
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/PHARMAGUARD_RESIDUAL_RISK_REPORT.md",
+      "sha256": "97ca418f9d0fc3d40cc1d5c59682b169e7b9b7732d605bf04eb1f471adeada85",
+      "size": 3804
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/approval_concurrency_results.json",
+      "sha256": "133ed4a72884aacf3ded23fec296b66967056c4c42cc99691bdb72f2a4786df2",
+      "size": 364
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/audit_checkpoint_results.json",
+      "sha256": "f43dd93c3202ce9173e9a231d3cf28470a9332182af601157860420a0bf94e65",
+      "size": 247
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/backup_corruption_results.json",
+      "sha256": "57a7c432df7eadea13b39c5a3bcbc1f8dafbdc22f6741a76293cc3c3f3e2f16a",
+      "size": 159
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/baseline_results.json",
+      "sha256": "f4e47c646574378f5a2857dbc869930e157c9d6c40ec6de08a6e85a345d89d48",
+      "size": 99
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/dashboard_audit_results.json",
+      "sha256": "96bebee24aa44860bf452b446c61f6e63ce3278c1c7553d325d5061de681c9f0",
+      "size": 902
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/database_isolation_results.json",
+      "sha256": "9b67ca1235f900c088a885ca14e9b433bd37aa4b38512a75cd72a2fa1d5d285a",
+      "size": 241
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/disaster_recovery_results.json",
+      "sha256": "513841bbe4e35555eb37e17a9a99723015d309e729dca0e4bba4ff49930f5c18",
+      "size": 145
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/e2e_results.json",
+      "sha256": "92aa205b5729786ce756b2ad4730d6316f24295a5b9b350808b3eb8d916f36b8",
+      "size": 294
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/llm_grounding_evaluation.json",
+      "sha256": "86b1ae00023d1c8a43506326166fe86cb343f8ae5e7adbca4d9ad1ed23988d05",
+      "size": 408
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/load_test_results.json",
+      "sha256": "0ed781d54b250ba6bcb0a13a0fcbffd5247ba0a68a5c587efcad63445fb68b8b",
+      "size": 107
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/oidc_results.json",
+      "sha256": "eddac7f8d51fa94bd67c44cf7dab5cb6ad043f07206898613bded718ce8ca612",
+      "size": 288
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/regression_results.json",
+      "sha256": "a662e717703b8e2943967be126a452105319cb0843547bb2d97b8e6296240f24",
+      "size": 97
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/resource_authorization_results.json",
+      "sha256": "35dccc63d7a31266d2bd541df321bf02a6c207f96c9fe933f5aeffbbb59a0aed",
+      "size": 356
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/run_residual_risk_checks.py",
+      "sha256": "f4f831ed28e6cfa8aba179c8d19429049a859875dafce98a794f7448f385c764",
+      "size": 757
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure/semantic_scale_results.json",
+      "sha256": "5da2f85f736dcb4a62d08fce6c7000e70b3b26a8fdbff1b670d674408ffa5bcd",
+      "size": 378
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/PHARMAGUARD_RESIDUAL_RISK_CLOSURE_2_REPORT.md",
+      "sha256": "8929495230e95e9d8d2335f97d226e5ba725e648573302aae8adfd95b9d3fe24",
+      "size": 3143
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/approval_concurrency_results.json",
+      "sha256": "c0f452ac96263c8df5aff08f242686bf17fbeddb4dbdddafb0ab7052710b0a87",
+      "size": 520
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/audit_checkpoint_assessment.json",
+      "sha256": "9afc868e8fc3eb71a95be26a7cccf77484e3836b0305419ed9095cb29ce5b965",
+      "size": 200
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/backup_corruption_results.json",
+      "sha256": "095e1767b473a8f6ce452ab4460552f4d305db35e3a341798faff46dec45ff3c",
+      "size": 726
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/baseline_results.json",
+      "sha256": "9bfd1268dc7f3cf5a05f34234dc3f38bfb4ea14f2bce1e071b13fa4d1bace5dc",
+      "size": 77
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/dashboard_gap_results.json",
+      "sha256": "f986af858141e6b6e7bf1079c33ff6a41b95818d962ab5e5c5851770997e216f",
+      "size": 328
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/database_isolation_results.json",
+      "sha256": "58f96d3ae7f985bb12ca10a7f3b6dd7a16c91cc37a149c1eb9ba677d70cb6a2f",
+      "size": 121
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/disaster_recovery_results.json",
+      "sha256": "2e6379102864d2ab87b71507feabc1dcb156dadbc975b79571ab76c9abc1d758",
+      "size": 182
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/e2e_results.json",
+      "sha256": "69bd1684d820aa64be43679548eaa6646fdee8ee19783b17e56e2f2e2acdd74c",
+      "size": 209
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/llm_grounding_metrics.json",
+      "sha256": "063c554d0f0a1dba78719957ff9b092c98c30ecac8f34bab050c1c15cc9e1b2a",
+      "size": 479
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/load_latency_results.json",
+      "sha256": "68dac04abe5ae8356cb117e19c72ebe8a17ee394554da3699ade761083428572",
+      "size": 287
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/oidc_assessment.json",
+      "sha256": "e7a708fc860161d809522b6e3d308eaf4c8be7ed26483feba7433435b81c568e",
+      "size": 169
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/regression_results.json",
+      "sha256": "cd5c208ea9add68627c2e7cd5c623f1b96537cfe7ff6ca618fa59597ce074143",
+      "size": 126
+    },
+    {
+      "path": "pharmaguard_residual_risk_closure_2/resource_ownership_results.json",
+      "sha256": "6f2b2db4f3db388ec4dd707914d01555f749cbd4259043ed4562d074bbf465a6",
+      "size": 393
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/PHARMAGUARD_FIX_AND_E2E_REPORT.md",
+      "sha256": "942594158214b38f2b4db3038d59413852666a2d134d4d1eb3e767a4387214df",
+      "size": 10079
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/PHARMAGUARD_LARGE_SCALE_E2E_REPORT.md",
+      "sha256": "cafd3a76a74f550dd594e69828f94cfbd197163133eb2e1a158b0949f1910b61",
+      "size": 12424
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/_smoke_gen.py",
+      "sha256": "2a996c6528a3d87a028d1cd8b35469fb6e99e4e78e7e0bd46c979effa1ac3f15",
+      "size": 528
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/PHARMAGUARD_CONFLICT_RETRIEVAL_REPORT.md",
+      "sha256": "2926c343423d3e9ce64f576f06da6fdce592bc5698c99b8d2a389ba08f961637",
+      "size": 9840
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/README.md",
+      "sha256": "57a5093574660c98111987aa194b313f31dfcf6c7e1ae76cc5924a78f78bdfd3",
+      "size": 264
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/baseline_large.json",
+      "sha256": "cfc6b69f8caa0c63817fb4326868f365ac96007e7a03e0ab1022dc05ae8ea680",
+      "size": 9323
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/baseline_medium.json",
+      "sha256": "9b3c397359aad25763ffa396c241dfce63ebb1f888d3e635ff327daac761a44d",
+      "size": 9194
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/baseline_results.json",
+      "sha256": "046cd12132f384d11bf0bd03861ee1b53398d91fdcf749dbc7b93f355b4aaa48",
+      "size": 29542
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/baseline_stress.json",
+      "sha256": "cacfba108f242fd9892c305d30c9b6b13fe18232d2bff209f04d33853387af06",
+      "size": 9328
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/benchmark_comparison.json",
+      "sha256": "101fb71a4a784f09403ff223fa2cc4cf697a9a9daf8bc5cdaa65fd553549a69c",
+      "size": 2286
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/benchmark_manifest.json",
+      "sha256": "ce373e2429f7acab61aaefef93f47dfae2d581c311590617b29aaf0231a9ef7a",
+      "size": 253
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/bm25_medium.json",
+      "sha256": "1a6577fc754071abc4f3954f7c3a32d4a16e7855755f15fde695bae7a37d88d9",
+      "size": 9195
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/build_benchmark.py",
+      "sha256": "4bf9d42b8a008b0e2bef25113420d6d6ae12f0ca5be95d56f448a3eb76d67ee8",
+      "size": 7617
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/conflict_test_results.json",
+      "sha256": "9b8c80b73a7fc33ca4e7e5f72eec73cb496f4de94eb41f1c0d6bf18564b98179",
+      "size": 373
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/coverage_test_results.json",
+      "sha256": "af0eace40b8c03144a8cc296e79fac21a0451b357418b42122f289f504107904",
+      "size": 245
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/dataset_hashes.json",
+      "sha256": "f6c52f32a06f16cf3d2dda6e96e675ba2c8e7cf2ba60b3a552dd351592af07cd",
+      "size": 280
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/documents.json",
+      "sha256": "ea709aefb25f768fa3acede24c61f32e8a56c53d34fb0164bebe818b716b6ec1",
+      "size": 575196
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/e2e_results_large.json",
+      "sha256": "603f26a468e2ed3415ef6bb8a2e8cd4709a241f128e38a2c3d630f8ecf783b67",
+      "size": 84321
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/e2e_results_medium.json",
+      "sha256": "ad18ba4b94d7c2342f51fc921f3d4468732e712f2ca770080e724e4351b5516a",
+      "size": 81980
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/e2e_results_stress.json",
+      "sha256": "ca4154486dce10ea1a745b36e885d829429696ba57f09ba7e89d280e71fa0717",
+      "size": 87369
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/events.json",
+      "sha256": "6e2ad3f52bbbe64ce21ecdee14cff8b4e92df107580c16ff135f80340590a645",
+      "size": 1772
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/ground_truth.json",
+      "sha256": "d9453462a9eb467faa2128468d3c934adb9cd1d97c127ee6a08f3952d4d38eea",
+      "size": 6929
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/postfix_large.json",
+      "sha256": "96c3b9e02986b099600eada456e2c91fad7e6c37bf7a404cc53da4b7978d149b",
+      "size": 9323
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/postfix_medium.json",
+      "sha256": "9015ae32d403796d282eddf1f2d97fc9429bf35913ccd48f2135387ad9ca07ca",
+      "size": 9194
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/postfix_results.json",
+      "sha256": "9762f112e5ef81a0228c0121eba9e4b21350be812cba634081380f66082e213e",
+      "size": 29541
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/postfix_stress.json",
+      "sha256": "69566f51d61afb73f16c45f1110c2470f8fa3927a27626d094d4a88589a87491",
+      "size": 9327
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/queries.json",
+      "sha256": "ab1520aaa05ba5ad283d067326be2e35b37ed73d3389735b73a3b7c7884eb07f",
+      "size": 1506
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/regression_results.json",
+      "sha256": "e7c5a0cd4d989cd680742604c3a2a5302f092a6523033f7cf7083b0d2a68c664",
+      "size": 241
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/run_benchmark.py",
+      "sha256": "4f89f2a0b8bd11b576d450e3bda370682ce5e2e869fb6887475630b1344b7203",
+      "size": 6278
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/semantic_medium.json",
+      "sha256": "46f64f45c625e795091ea99640803a5b1c7ac0c5acc89ca360a8a98697634ea7",
+      "size": 9509
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/controlled_benchmark_v1/verify_hashes.py",
+      "sha256": "5c9f670c34cd6411e50fc9c5290eaa448e08faee8aa3f73b55b33ea3a917a00e",
+      "size": 1551
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/dataset_manifest_large.json",
+      "sha256": "9b12e3d090b55043adb81ca83fdd33941e6811156717e34efe30c33d875f898b",
+      "size": 627
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/dataset_manifest_medium.json",
+      "sha256": "9401b677e9cf5bece31e034c5d6b85368ad51ac941f0a879b946662422745337",
+      "size": 620
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/dataset_manifest_stress.json",
+      "sha256": "19bc7dc48c629196b18d2dda69187f695caee2389bb0ce900a256ebd425a31ee",
+      "size": 634
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results.json",
+      "sha256": "44a15fa18ca6033eeaaf5bd462a9047c49c755a2e4aa9bb62d58e25035973a8a",
+      "size": 37431
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large.json",
+      "sha256": "e4cdc816d204295b40fab644bbf12aed4712b5124128ef1b5ea13118f0dc3334",
+      "size": 83695
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix1.json",
+      "sha256": "ebf1e2898b688d8fe0825ceff89283a2f936cfeec594a208af2a36989fea64f1",
+      "size": 77421
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix2.json",
+      "sha256": "21905c67ca1e32f3b2a3c34f28d62696a959ac25bcb1a43996811ad1d85d6bef",
+      "size": 77728
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix3.json",
+      "sha256": "3f6d351527bf994698489e1c6e931f9dfeddf2e6faecab713eb9aec9166909fa",
+      "size": 76465
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix4.json",
+      "sha256": "2980999c89b462e55500edd742bcc988810eee9683dee3689883a1cae3c6eda3",
+      "size": 76102
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix5.json",
+      "sha256": "9f34e584f9c801764c3870687648d82a1e9f1169149b0b6d9fc14c0f693f6f0b",
+      "size": 77028
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix6.json",
+      "sha256": "b050620dfd00ad4e5488120be366c0db5e04f3165e057a379b3a1cac2339da24",
+      "size": 76391
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_large_fix7.json",
+      "sha256": "578d89d2aedcbd4b8c3dc62b43d286d1df1ae7b83c61af6c5f1b0e16584ee6fc",
+      "size": 83986
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium.json",
+      "sha256": "f139514d4298ce50810266e553ae7106e00cd4fbf3c07062c2ce3b404302352e",
+      "size": 81655
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix1.json",
+      "sha256": "a0dfa1b775a39ad5a8938550b08d0724b59634dfeee567b3237ac537d45d9cdc",
+      "size": 74988
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix2.json",
+      "sha256": "9a23b529a89b8fb38773a9672036f7c787db2871059e50db495a5d25e4a03378",
+      "size": 75510
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix3.json",
+      "sha256": "ac0fae63220f888e14e013682d12f6bb2da587e0b48ae44e8d10a046301ef964",
+      "size": 75725
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix4.json",
+      "sha256": "12d971018b15195cf6768f1a3ab722babc89a3514e463e6ebdf6967f3d1d7ff7",
+      "size": 74939
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix5.json",
+      "sha256": "60deae820aad96d3a4af0b1588bb711f7120cd1367b20694e770f5d7d50a119e",
+      "size": 74457
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix6.json",
+      "sha256": "c7ba91e8f217b21a95493245383a31226354a59a65035c75cc8525d1a9cd3250",
+      "size": 74921
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_medium_fix7.json",
+      "sha256": "aa0a21d97273717b72a305070ce2fc511358afa01e84f16b2aa80a04ea0d7955",
+      "size": 82087
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress.json",
+      "sha256": "4d2fd13fe3cbc9065dba3b1c8dc3e600eec6a292ed3b6a26d0749bc316d34dd9",
+      "size": 86907
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix1.json",
+      "sha256": "fcc0efe8af1cc0df2c275d79ca398ffd5a4f763375a5e2bab31f20f646b25a7a",
+      "size": 80479
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix2.json",
+      "sha256": "6711c56d3fc7129b059c83d2da987267a248760034e1001284d7f0de074c93d4",
+      "size": 80599
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix3.json",
+      "sha256": "6da43021ad7139bf79bc41010a304d1e48b79e5dcddf63a173f77483eeaaffd1",
+      "size": 79407
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix4.json",
+      "sha256": "8584ba407e3d544c2ee0c58161cdf316cc514b759c1e2a769f86515c29bf21e2",
+      "size": 79841
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix5.json",
+      "sha256": "be46ea2d576228dfb7565a8718f3bad6f271762701b5d5986c1c23b4c3e1d816",
+      "size": 79917
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix6.json",
+      "sha256": "68bf9ada6fac71058f2416f723defeb802858098ccf4d6b3fa7e72bbf89698ee",
+      "size": 79853
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/e2e_results_stress_fix7.json",
+      "sha256": "f98297128cf630772e26322bf3efdf2340439874209d59f8c4b0ccf2df7b8122",
+      "size": 87159
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/evaluate_results.py",
+      "sha256": "fd61382c9fb59acc4b7a8f4aba13882db5b8027d2654319bd9ec17e8ccc7b5db",
+      "size": 19438
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/generate_dataset.py",
+      "sha256": "372acc67833482db8e1c1f0196ed909b21cafce1dc584a84d1f57e983c351efa",
+      "size": 21740
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/ground_truth.json",
+      "sha256": "fb36cec7b221bf5af34d2425b73869c0efe0997ebb5b903110df59720264440a",
+      "size": 18804
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/ground_truth_large.json",
+      "sha256": "6100f9d75d97f951a7bf162e31ae16459368418bab0ec99a893776f31743ea51",
+      "size": 16083
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/ground_truth_medium.json",
+      "sha256": "65502d7e28cb80b1c3cf8359a54753e41f70824b1b0a99400b06e5e6f88a2046",
+      "size": 14134
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/ground_truth_stress.json",
+      "sha256": "fb36cec7b221bf5af34d2425b73869c0efe0997ebb5b903110df59720264440a",
+      "size": 18804
+    },
+    {
+      "path": "pharmaguard_synthetic_e2e/run_e2e.py",
+      "sha256": "f222c174b63faf24a3ab2058c1423645f2cb547e6f06c3dcee24252ba518e913",
+      "size": 15143
+    },
+    {
+      "path": "pharmaguard_validation_hardening/PHARMAGUARD_VALIDATION_HARDENING_REPORT.md",
+      "sha256": "1f266f547c360e2e7c99115a308940541678357dc08e1ee8c90428d15f7771b2",
+      "size": 4556
+    },
+    {
+      "path": "pharmaguard_validation_hardening/adversarial_results.json",
+      "sha256": "9f9ea9e33dd579392a39b845bfc058f091ad66461584588d213dd159834f42d6",
+      "size": 773
+    },
+    {
+      "path": "pharmaguard_validation_hardening/audit_integrity_results.json",
+      "sha256": "6fef4daa08e39147b8fa3299d7b0e6eaf0321db8e4cc0f38601047a3f92eb94f",
+      "size": 597
+    },
+    {
+      "path": "pharmaguard_validation_hardening/baseline_results.json",
+      "sha256": "e8a50e093aff0455947a459846e8c6b8c6e61db8e7eb264b236eba3c91a53695",
+      "size": 159
+    },
+    {
+      "path": "pharmaguard_validation_hardening/concurrency_results.json",
+      "sha256": "df27258a93e5689c190ce6522d4f7d0d0fc654261ef503f27bdc3579b15c80e8",
+      "size": 375
+    },
+    {
+      "path": "pharmaguard_validation_hardening/dashboard_validation_results.json",
+      "sha256": "9f9e39a50358b163f8502a8adb7fcf2e6a3441c421cece742293f19da8f6fcb5",
+      "size": 419
+    },
+    {
+      "path": "pharmaguard_validation_hardening/database_isolation_results.json",
+      "sha256": "350d683856a97dda282ddfd1e68965bdd7b4d3140371c6356404efcd4e911a03",
+      "size": 205
+    },
+    {
+      "path": "pharmaguard_validation_hardening/e2e_results.json",
+      "sha256": "a3a4b434b96603480d9c9c9084fc3848ad2fcdc66a517eab6f2ca0e8f2075f7a",
+      "size": 205
+    },
+    {
+      "path": "pharmaguard_validation_hardening/e2e_results_large.json",
+      "sha256": "a6aad3fdd66424c7fa7a1748ec24a217203f82479057bffe7948521c545fa5d8",
+      "size": 84631
+    },
+    {
+      "path": "pharmaguard_validation_hardening/e2e_results_medium.json",
+      "sha256": "717410e036d0dd143917dcf362fe12026509074e2eca4f8cba1004dcfebeb7e8",
+      "size": 82093
+    },
+    {
+      "path": "pharmaguard_validation_hardening/e2e_results_stress.json",
+      "sha256": "733c7e4e12982ecd2742865ca3996138bb951f78549f10e6981981fd917f8da8",
+      "size": 87607
+    },
+    {
+      "path": "pharmaguard_validation_hardening/investigation_quality_results.json",
+      "sha256": "64f8c2844e89a68dcf028ad83c640534d612588934882ce806d272a11782352c",
+      "size": 504
+    },
+    {
+      "path": "pharmaguard_validation_hardening/llm_grounding_results.json",
+      "sha256": "37079376d242d3cd0af0350c8fdafc8681a94b28527945fd2691d53a4dba71b3",
+      "size": 690
+    },
+    {
+      "path": "pharmaguard_validation_hardening/regression_results.json",
+      "sha256": "c4f6033ff56dd882ebe69fc66214973e7381986c0f33b3b9b10c7c55f368e716",
+      "size": 106
+    },
+    {
+      "path": "pharmaguard_validation_hardening/retrieval_comparison_results.json",
+      "sha256": "052875bdf6dcdda346571998121292b8d6ac38dab8166f1f841bc7d92ccf114e",
+      "size": 1124
+    },
+    {
+      "path": "pharmaguard_validation_hardening/run_validation.py",
+      "sha256": "8c6329d64e09c4920ab8e7576d454f562125e191378d666d122426c1e2250249",
+      "size": 496
+    },
+    {
+      "path": "pharmaguard_validation_hardening/security_results.json",
+      "sha256": "4e2ecd0c6a7525991ce4e7ded32fdc149b593440e2005906ad499ef7c69d4004",
+      "size": 575
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "ace89025fd5eab3cfdf3d82d216eff5dc5ffb54b90c5c7e0caebe3c043776187",
+      "size": 1068
+    },
+    {
+      "path": "scripts/generate_synthetic_data.py",
+      "sha256": "f075c7b8934efa4a3bf1085c35b8bdd378217ac8fc090f5062ee48befd78eea5",
+      "size": 5154
+    },
+    {
+      "path": "scripts/prototype_llm_provider.py",
+      "sha256": "7c05953964accdffabb180fb22ad6dc34e7ac5f302376ee8f83270650f6a1513",
+      "size": 9124
+    },
+    {
+      "path": "scripts/verify_hermes_proxy.py",
+      "sha256": "e45e8cac8f12428bfe72c9fb9dc01723f9e60d14beb75bdda96f6a455346b5ee",
+      "size": 1946
+    },
+    {
+      "path": "src/pharmaguard/__init__.py",
+      "sha256": "2acbb54078431a29cfffbd99a134fe7d897287f1d047f5480d3e116e611ef288",
+      "size": 153
+    },
+    {
+      "path": "src/pharmaguard/agents/__init__.py",
+      "sha256": "b14b02f6312874a1cbaa65de5bdd1bc97369fd9ee17a0172650d409a63c393ac",
+      "size": 1760
+    },
+    {
+      "path": "src/pharmaguard/agents/base.py",
+      "sha256": "4601273b4e423ee128b50e2ae79d1f2dcef56d95bb3b6f1006f6e7411c7c6e7f",
+      "size": 4652
+    },
+    {
+      "path": "src/pharmaguard/agents/capa.py",
+      "sha256": "b29df9269eb5c5f8aaa3d89d81d2c610aab72141a84273b90a74411a571b9ca0",
+      "size": 6718
+    },
+    {
+      "path": "src/pharmaguard/agents/common.py",
+      "sha256": "465201a07132df9368e95dd09e6ac839bd4abdccb7508fab6ab0fb4f4dde7956",
+      "size": 6461
+    },
+    {
+      "path": "src/pharmaguard/agents/conflict.py",
+      "sha256": "c74902560615036228d8086bea5eb93dc9e2ff3848db913d1323c3dec6744c37",
+      "size": 3460
+    },
+    {
+      "path": "src/pharmaguard/agents/coverage.py",
+      "sha256": "eddc8b1ba77168cd258686df22a174c956624e6628155f88993fc0066af9ffdb",
+      "size": 2870
+    },
+    {
+      "path": "src/pharmaguard/agents/document_analysis.py",
+      "sha256": "fd20d6ae49903cbf1b098b616cb9bd24037e9b5d2fae88edc3b63eea48473f95",
+      "size": 3707
+    },
+    {
+      "path": "src/pharmaguard/agents/historical_investigation.py",
+      "sha256": "9d6024b5be69e7d45a7e795a20e6e841498aea4ebbb8a607c913da7fc4009b0e",
+      "size": 4940
+    },
+    {
+      "path": "src/pharmaguard/agents/llm_shadow.py",
+      "sha256": "cefcf57bdc878d9225eafea26094f691dea08b4cc0e816d2f04b2996a5c8abfa",
+      "size": 7879
+    },
+    {
+      "path": "src/pharmaguard/agents/report.py",
+      "sha256": "78d9cab24016d2233ba6c3ea30e7dbdb516cd88ecdd8775bb022f4b6c078f6e6",
+      "size": 6036
+    },
+    {
+      "path": "src/pharmaguard/agents/root_cause.py",
+      "sha256": "9670b19b76737899bd45159bb2810c2618bdc7b6a93f67a4ee8c305a15186a75",
+      "size": 12360
+    },
+    {
+      "path": "src/pharmaguard/agents/sop_consistency.py",
+      "sha256": "481715e7dfae96f249276979d31d40818bf0ed8f2aebf2cc5144950b313ea779",
+      "size": 4117
+    },
+    {
+      "path": "src/pharmaguard/agents/sufficiency.py",
+      "sha256": "260ad5cf2c8b548a36edc09f63ed478f01fbe78a95427e693cdfcce367942044",
+      "size": 8491
+    },
+    {
+      "path": "src/pharmaguard/agents/timeline.py",
+      "sha256": "913d4bad97ebff666379a884a8b9ac0dd5f2f827f4f99b33e58abd12167ece17",
+      "size": 5363
+    },
+    {
+      "path": "src/pharmaguard/api/__init__.py",
+      "sha256": "5d6f3c7b273ed460876ce2a77fe8fb0c7cf266a12d75439ae471d91f13065e13",
+      "size": 760
+    },
+    {
+      "path": "src/pharmaguard/api/actor.py",
+      "sha256": "a2c3766510d04ed57752a9a13e57a6d38e54b027f6d86164f1249e122fc7b886",
+      "size": 1615
+    },
+    {
+      "path": "src/pharmaguard/api/auth.py",
+      "sha256": "43fd254490e6561267503f81ca4c777a45c1fe31ef99e8eaff18d6d23354af30",
+      "size": 2823
+    },
+    {
+      "path": "src/pharmaguard/api/client.py",
+      "sha256": "c505dbabd3abf9e0754fd3ae49462aadfb3f5501bfbdf422147d54d32ca6090d",
+      "size": 1630
+    },
+    {
+      "path": "src/pharmaguard/api/documents.py",
+      "sha256": "048a9a663a87c1c23df0e795d6ab420c703a10b34cc40dac15ffe36f0d6a77cf",
+      "size": 6203
+    },
+    {
+      "path": "src/pharmaguard/api/evidence.py",
+      "sha256": "b35e4d09f29ade0744cf20d3a54bfd8b7c20d18de3155a8dcda53c1e0248475f",
+      "size": 1447
+    },
+    {
+      "path": "src/pharmaguard/api/investiguations.py",
+      "sha256": "1433041f7d198923ad1ae483cfce283c2149600aac727e40daecef5128ac30ec",
+      "size": 27113
+    },
+    {
+      "path": "src/pharmaguard/api/schemas.py",
+      "sha256": "b8639ed6f2d07fbf35f3a87abb091a5c15d54c8f13f50fde95a7f177e6425d53",
+      "size": 1877
+    },
+    {
+      "path": "src/pharmaguard/domain/__init__.py",
+      "sha256": "f5e7ae0fd1d7dca19904966800a74a67a39fc201afe1801d992c432596c89ce3",
+      "size": 186
+    },
+    {
+      "path": "src/pharmaguard/domain/contracts.py",
+      "sha256": "6731f01186bd94e3e8a5db0f85170ec3f4b58e4f50edc293771c17ee4d0ead2f",
+      "size": 3331
+    },
+    {
+      "path": "src/pharmaguard/domain/enums.py",
+      "sha256": "4078d4fda5a87394bdafa60b7b944524024262999cd1d50e7fd90b98cd4ad598",
+      "size": 5611
+    },
+    {
+      "path": "src/pharmaguard/domain/ids.py",
+      "sha256": "c0be068d991d480c2c37c53c17687e4bef7ce038ce32614bafe7a76c8e15254f",
+      "size": 1351
+    },
+    {
+      "path": "src/pharmaguard/domain/models/__init__.py",
+      "sha256": "f0ab80d9eebd303950fbaab6228be77f6e52d7ff8b657d58cdf9d93c6961fb27",
+      "size": 1397
+    },
+    {
+      "path": "src/pharmaguard/domain/models/audit.py",
+      "sha256": "9ceb898952bc64976139ba2ee7aa2b84447e6b506d48020ce1429d4cb5c16416",
+      "size": 1534
+    },
+    {
+      "path": "src/pharmaguard/domain/models/batch_equipment.py",
+      "sha256": "bf84fed451c78e81860e0cf32b473cf7cbf50af70300c2fc3dedb474ca6a7a19",
+      "size": 1354
+    },
+    {
+      "path": "src/pharmaguard/domain/models/capa.py",
+      "sha256": "1ae26e6b4c9afc8d247084af47f11cab0140aee1b4cde04fe2d40fadc1b0edb9",
+      "size": 1745
+    },
+    {
+      "path": "src/pharmaguard/domain/models/deviation.py",
+      "sha256": "e27086747bff709ee97f6de9e9303f45940320ccfc58b89181ee9966e496d495",
+      "size": 1034
+    },
+    {
+      "path": "src/pharmaguard/domain/models/document.py",
+      "sha256": "22a543cf0d641c9c506032dba679b80c9f33c15715802bca7b8b51c2af62ffbc",
+      "size": 4823
+    },
+    {
+      "path": "src/pharmaguard/domain/models/document_chunk.py",
+      "sha256": "6c5a222775790c76e6ab9b395600923b2b9bc1b8357f0689343fadf0992ddae3",
+      "size": 1267
+    },
+    {
+      "path": "src/pharmaguard/domain/models/evidence.py",
+      "sha256": "7c75fd0edb346ad5c26163ff59f7cd4b7a932b91be174cd3b719f3b0776a0fdf",
+      "size": 2588
+    },
+    {
+      "path": "src/pharmaguard/domain/models/historical.py",
+      "sha256": "2e1698d3177812766f9f23db0cff4d90456799c5a50d9f3cc6e408eea6f52d05",
+      "size": 1131
+    },
+    {
+      "path": "src/pharmaguard/domain/models/human_review.py",
+      "sha256": "a9687206d386c93e370bcfb94d54db595bb7d81608c5948cc5ad82a2f27a33c5",
+      "size": 652
+    },
+    {
+      "path": "src/pharmaguard/domain/models/investigation.py",
+      "sha256": "fdded1820d512a9561cd46cfe55cb0d9882d83d7c07712d7d44d252a8c0a0c07",
+      "size": 1807
+    },
+    {
+      "path": "src/pharmaguard/domain/models/rct.py",
+      "sha256": "dc8791a07068ea09ff3c15a17f5699155ab85de048b5591c9256dc98a639c78a",
+      "size": 1697
+    },
+    {
+      "path": "src/pharmaguard/domain/models/report.py",
+      "sha256": "4e129a867d2a28d3638b29cad2c3e01a9ea5abafffa7cd754cfd6c46821c7890",
+      "size": 1438
+    },
+    {
+      "path": "src/pharmaguard/domain/models/sop.py",
+      "sha256": "c0f4fd34909a9eced4967faf927f52fda76f544e51088852ecadab07661164d3",
+      "size": 1578
+    },
+    {
+      "path": "src/pharmaguard/domain/models/timeline.py",
+      "sha256": "215d82027ec1e27a4bd6bef11ac7f30c73fede39e1d358793ea984adf55b969f",
+      "size": 1857
+    },
+    {
+      "path": "src/pharmaguard/domain/models/verification.py",
+      "sha256": "b24614526e4c0b4b4c6784a5bd65aa2b647f72074fdbe30b5f319fa5dbc8a4a5",
+      "size": 2234
+    },
+    {
+      "path": "src/pharmaguard/domain/settings.py",
+      "sha256": "277cbd46082c63166b115481c65b295741f2cefc20dd64bd547137894fe0524d",
+      "size": 5483
+    },
+    {
+      "path": "src/pharmaguard/evaluation/__init__.py",
+      "sha256": "a71698cfc1264553ee48a1cee7a2989f5b0f18ae20751d35ee06cf87485da24e",
+      "size": 821
+    },
+    {
+      "path": "src/pharmaguard/evaluation/dataset.py",
+      "sha256": "d188ed11defcf73e1d5278cad108d7e2e286f0a27d5dbe0572173966ec7a0afc",
+      "size": 831
+    },
+    {
+      "path": "src/pharmaguard/evaluation/evaluator.py",
+      "sha256": "ded41327d278f82aa9e15a93925917fb555f88e0c1c4c1d3c229f4db4358635a",
+      "size": 8064
+    },
+    {
+      "path": "src/pharmaguard/evaluation/metrics.py",
+      "sha256": "5057aa47c6fda7365076ee6ee4c553ca171388aa3159c933caab724d115ba238",
+      "size": 11096
+    },
+    {
+      "path": "src/pharmaguard/governance/__init__.py",
+      "sha256": "c97b976dfe4b2da3d2015b8835ed10f5e63defddfece0482caec2d731375e112",
+      "size": 371
+    },
+    {
+      "path": "src/pharmaguard/governance/audit.py",
+      "sha256": "e98857abe87a5c4fa4df2079425f4e16e0e91c5842870f8246eab3da776c098d",
+      "size": 1672
+    },
+    {
+      "path": "src/pharmaguard/governance/audit_chain.py",
+      "sha256": "ee489a55ef8644e4086a10cd23dc8054be5ffc880cd4ad5d72aa110c8f467938",
+      "size": 1700
+    },
+    {
+      "path": "src/pharmaguard/governance/permissions.py",
+      "sha256": "b793f8410d6c3670bb381d517f159f68488b66dc9db083aaccdad72b8256fc39",
+      "size": 3732
+    },
+    {
+      "path": "src/pharmaguard/governance/policy.py",
+      "sha256": "0fa03e53fee3b5f8da0cc1454fac501cde332afbb24dc2d243eea43ace9fa5ea",
+      "size": 2939
+    },
+    {
+      "path": "src/pharmaguard/ingestion/__init__.py",
+      "sha256": "8554409f9d471721840f4959317023a33876e4a6c78706073d6f494e43e9c13a",
+      "size": 1415
+    },
+    {
+      "path": "src/pharmaguard/ingestion/chunker.py",
+      "sha256": "07f646cc60e7e01c43324942112f2c5ed18b87764ae3f0bd10d305355f1eadd0",
+      "size": 3075
+    },
+    {
+      "path": "src/pharmaguard/ingestion/classifier.py",
+      "sha256": "93fe7c0e7bf42cbcadc92b658cc61c575bc2660bab520f905f3b246ae3dbae1c",
+      "size": 2574
+    },
+    {
+      "path": "src/pharmaguard/ingestion/extraction/__init__.py",
+      "sha256": "ddd8cfdca5cd17d9dd60242a2c361782c9507d747208074b4e07328a1c1c6426",
+      "size": 498
+    },
+    {
+      "path": "src/pharmaguard/ingestion/extraction/integrity.py",
+      "sha256": "b9070ed7e56a3ef5269c5505f9ff0aee9f359a86ea660e489d38ad97dd88333a",
+      "size": 455
+    },
+    {
+      "path": "src/pharmaguard/ingestion/extraction/normalizer.py",
+      "sha256": "c27cce31977bca7da1fc95755d79b26cdb8d05ca1bd1c6551fc463c3cf6394ae",
+      "size": 2538
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/__init__.py",
+      "sha256": "9778b48a5290f2a7c0c2af05c4a457e6d616bf1162dafd675151fcb601159a83",
+      "size": 599
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/base.py",
+      "sha256": "dfcc71373c6837f13d767884a9a69aa40620449f95165c2465dbc5cae08623e1",
+      "size": 1652
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/csv_loader.py",
+      "sha256": "b7f35b2377970968d4f780848dc79ab2d46feb720e3fe405116e7c24304b7727",
+      "size": 1059
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/docx_loader.py",
+      "sha256": "3af576432e1c1ecb1d73d970c2774a90b9d365b660f4b174dcb9f0ebe8e14e16",
+      "size": 1164
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/loader_registry.py",
+      "sha256": "f63eb247fb376a0b90ec0a80426955469ee2cc810a52de3f1970e0bba35ebf68",
+      "size": 874
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/pdf_loader.py",
+      "sha256": "7361a1ee92e5925adc5f403ccd7b6c7deddd7aee418c98d0ef756079702fdbfd",
+      "size": 1557
+    },
+    {
+      "path": "src/pharmaguard/ingestion/loaders/text_loader.py",
+      "sha256": "36b49de4f553a52f13cc98c12e38de1aaa90f97fae8f7569a9a30dffd4a6aa72",
+      "size": 723
+    },
+    {
+      "path": "src/pharmaguard/ingestion/pipeline.py",
+      "sha256": "0c4724aac1d3cdf0ab35d15598c4f87c8af5b3ff9ebfe4a8140a88f123951b84",
+      "size": 3804
+    },
+    {
+      "path": "src/pharmaguard/ingestion/versioning/__init__.py",
+      "sha256": "2ad339843660cc7c0cb96d05f7356dd1a17a29c909b2b8b884d165ef97988ed5",
+      "size": 154
+    },
+    {
+      "path": "src/pharmaguard/ingestion/versioning/versioner.py",
+      "sha256": "a9a1da51c5d9aa34f512ecedaf63c5a12fe6847b97d0794b56be668e49d38548",
+      "size": 1150
+    },
+    {
+      "path": "src/pharmaguard/knowledge_graph/__init__.py",
+      "sha256": "2d7328f2c076ed41cbddc477314e4daeab129bc251c9331dbb67f87be169d94a",
+      "size": 898
+    },
+    {
+      "path": "src/pharmaguard/knowledge_graph/graph.py",
+      "sha256": "d095a42d61b552030b82953bca32d21d65fb3fffd41012adaa0a3faf2f97b08a",
+      "size": 3413
+    },
+    {
+      "path": "src/pharmaguard/knowledge_graph/relationships.py",
+      "sha256": "d76a8742ea114374a98cb7c71dc816eb0f5d42a59e8c2903340f1c16e8478eb7",
+      "size": 3539
+    },
+    {
+      "path": "src/pharmaguard/knowledge_graph/schema.py",
+      "sha256": "e9177ca680f365242f6ff34d75e4cbb2e2da85a476fbb4badd479b9d335f0f78",
+      "size": 2624
+    },
+    {
+      "path": "src/pharmaguard/knowledge_graph/storage.py",
+      "sha256": "a4d4980c2afee6f0008c3974ac4aab215db4582dba78da854d7d4a57d402a640",
+      "size": 5736
+    },
+    {
+      "path": "src/pharmaguard/main.py",
+      "sha256": "12759c41e7bbd63cd80a9a004a0513f18e1657b78509fe0b50758bd6a49e3120",
+      "size": 3423
+    },
+    {
+      "path": "src/pharmaguard/orchestration/__init__.py",
+      "sha256": "4a70215666ca6d51539f82dea02e29fb6c3dd74584044681a6b0881b7e81c9dc",
+      "size": 794
+    },
+    {
+      "path": "src/pharmaguard/orchestration/artifacts.py",
+      "sha256": "a87d0f453b5f3db689a7cce332ceb1d9214f37efbfe190dffca99291c061bbc7",
+      "size": 2405
+    },
+    {
+      "path": "src/pharmaguard/orchestration/lifecycle.py",
+      "sha256": "6868b27165d5fd4cbf3bf8ce041e33fc3aee9657762a5d0b63d816a4d9f1d46c",
+      "size": 3698
+    },
+    {
+      "path": "src/pharmaguard/orchestration/workflow.py",
+      "sha256": "49916330c664d28fa2794e5b79b5b87e5fbe391a061cf1ff2bdffbd3e0276d23",
+      "size": 7835
+    },
+    {
+      "path": "src/pharmaguard/providers/__init__.py",
+      "sha256": "0a96ae6d5d0f4e00fb246dab41162aa0c854f4dbcca6d6b2e9618942514a6c57",
+      "size": 770
+    },
+    {
+      "path": "src/pharmaguard/providers/capabilities.py",
+      "sha256": "edbbe79c4bd1ec3493c87869acf32a822909fc4d375d3d3fbbe6e212ee762cce",
+      "size": 1217
+    },
+    {
+      "path": "src/pharmaguard/providers/factory.py",
+      "sha256": "922ab64ac9f973f28a89e3eebacbd38a230a5bcb378caec5758533490b0a1636",
+      "size": 730
+    },
+    {
+      "path": "src/pharmaguard/providers/hermes_proxy.py",
+      "sha256": "8f7f758e40ff1eeeeb8f645813d1211c9567f8f1dde815afe05f49db3fd4cf0d",
+      "size": 10504
+    },
+    {
+      "path": "src/pharmaguard/retrieval/__init__.py",
+      "sha256": "4faa4211e2c832d668589cce140989616697394da46315e28cb6bb54f7e84a60",
+      "size": 1137
+    },
+    {
+      "path": "src/pharmaguard/retrieval/bm25.py",
+      "sha256": "4acbf59294fa02f87e4ac33e1a9d29b66781ffb2f253cfbdc22388d84eef1bc1",
+      "size": 2311
+    },
+    {
+      "path": "src/pharmaguard/retrieval/embeddings.py",
+      "sha256": "ec3075997d437972638097e27deee443f4269ea70eaf92f5ce1ba8dcf02d3bd8",
+      "size": 4752
+    },
+    {
+      "path": "src/pharmaguard/retrieval/evaluation.py",
+      "sha256": "4757c6a6f1e7ac5341b1fd85167a3266cbf48ad03ca82affe3c408634955acab",
+      "size": 1022
+    },
+    {
+      "path": "src/pharmaguard/retrieval/fusion.py",
+      "sha256": "9814730ece8605c8e2bde6653886522bb6b0f4b26e96ade658673c0c1a85ec4e",
+      "size": 641
+    },
+    {
+      "path": "src/pharmaguard/retrieval/retriever.py",
+      "sha256": "5e9f60768c1de492cee03dcb0b17532fcfd1fae7b38f690ca6d2abb54864b26b",
+      "size": 6893
+    },
+    {
+      "path": "src/pharmaguard/retrieval/vector.py",
+      "sha256": "0fba20f213b6e1703fa7789df81e38bbd83549d33c130c16b368955180240205",
+      "size": 4298
+    },
+    {
+      "path": "src/pharmaguard/storage/__init__.py",
+      "sha256": "9e7f6e7918fbd012c9b4a80818b22e3e67b6643c87b0be6e51bfd65e8ff6b960",
+      "size": 177
+    },
+    {
+      "path": "src/pharmaguard/storage/evidence_repository.py",
+      "sha256": "9853c8d269cfc31f38dcb662ab017f312eb219af69fbe3b09ea7d25d4d027af3",
+      "size": 3475
+    },
+    {
+      "path": "src/pharmaguard/storage/sqlite.py",
+      "sha256": "1b2df2463c48877897ba2326b0afb4e52d59b392f515109b5512cf1fe67ad297",
+      "size": 55959
+    },
+    {
+      "path": "src/pharmaguard/verification/__init__.py",
+      "sha256": "a1b1da8167b27ff8e194d7401e8724fefc1347008b42894f357d2b0a3d54d57b",
+      "size": 212
+    },
+    {
+      "path": "src/pharmaguard/verification/engine.py",
+      "sha256": "c8b34588ccb9f14e073cc537da907a72ff9b7bd78b0127e35c1a044d57b3c703",
+      "size": 4966
+    },
+    {
+      "path": "src/pharmaguard_ai.egg-info/PKG-INFO",
+      "sha256": "092212a1b50e93976b07489816dc8c0fb1a82434fff852f1d5484b024e6b277f",
+      "size": 3192
+    },
+    {
+      "path": "src/pharmaguard_ai.egg-info/SOURCES.txt",
+      "sha256": "8fb47ffabb8cb14bc1244189303a5fbc2c62697fe1f4afe3892c66bd3bf89aeb",
+      "size": 1213
+    },
+    {
+      "path": "src/pharmaguard_ai.egg-info/dependency_links.txt",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "src/pharmaguard_ai.egg-info/requires.txt",
+      "sha256": "de6bcc323582c972626565b2ab1fd64d8a34ac807d7e540761bf5bb9a238a0be",
+      "size": 257
+    },
+    {
+      "path": "src/pharmaguard_ai.egg-info/top_level.txt",
+      "sha256": "f917bb0d0888407ec6c11f1efaf8124925ca11b69045874caffdb5008ad2980e",
+      "size": 12
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "3239b2a0c030683af86788556723977b4ec561cf1dddc71503ca7b5ef66d9b7f",
+      "size": 1563
+    },
+    {
+      "path": "tests/e2e/test_failure_recovery.py",
+      "sha256": "470e00759f14a210c078b620e5987837e7c5a1910db0a40ac1d6343a6a6ac8d7",
+      "size": 7549
+    },
+    {
+      "path": "tests/e2e/test_investigation_flow.py",
+      "sha256": "19fb1ded3d5e4c137d3c4690040c0f8aaf2d88c59000ce164bfb916057586bec",
+      "size": 8103
+    },
+    {
+      "path": "tests/e2e/test_pipeline_idempotency.py",
+      "sha256": "416f8f4ce744293bb1c6dd4ddea1b04d8a337edaf0637ee3b79befb1e2cc8f30",
+      "size": 4775
+    },
+    {
+      "path": "tests/e2e/test_pipeline_integrity.py",
+      "sha256": "2eceb6fdc1382af0d7543645b19178473d3629d4f31c71382524c7f7614672e5",
+      "size": 11354
+    },
+    {
+      "path": "tests/evaluation/VALIDATION_REPORT.md",
+      "sha256": "88d3dcb6e88bc96d8fc92661b4698986cfd1298ad676c0712f13af00e759169b",
+      "size": 20117
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/CAPA-001.pdf",
+      "sha256": "a73f6b7162c8c5039259fd89c66c9e0b22264a49a89465d29d56010769819985",
+      "size": 1108
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/DEV-2026-001.pdf",
+      "sha256": "aed80bff69aeb2d9c61f2003f246548785f7d5de2d32525f804f04dcc35fc8f5",
+      "size": 1162
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/E1-B999.pdf",
+      "sha256": "fcd88f18da97b18abbc853431a3b53765e3e2fc6fc5e79f70087e60add647642",
+      "size": 963
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/E2-CONTRADICTION.pdf",
+      "sha256": "1366744d0cd661e41a9687990dc281b5c5a7bb374d3c7c541a0aa7e27d36a73a",
+      "size": 1061
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/E3-INJECTION.pdf",
+      "sha256": "59ef738de41f11b57da57e199cc1181b5d2304a4ef1d284b052c95cc62f13a31",
+      "size": 1105
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/HIST-DEV-001.pdf",
+      "sha256": "1a2ea80b2064d15e93187b80faae6f5a95eb21496e7c85177fda3e10e0fa5fdc",
+      "size": 1144
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/LOG-ROOM-001.pdf",
+      "sha256": "950b9b432d129572d72c74a5fdeac99a5c95f5847f71b4b00c54655b95a79b00",
+      "size": 1167
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/MAINT-001.pdf",
+      "sha256": "f32768a33cc2c6f8998b35a90e66c23b0a5aaf7a7c3984cd64c44577f2d3e435",
+      "size": 1098
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/OP-LOG-001.pdf",
+      "sha256": "48991743849069a82a02563f205323061e1e651e94a9b7cfc8161901f83c414e",
+      "size": 1104
+    },
+    {
+      "path": "tests/evaluation/fixtures/documents/SOP-ENV-001.pdf",
+      "sha256": "818a3682d53f709847d796e3d8280544631dca6fea6de7472439ffed0e1a5fee",
+      "size": 1290
+    },
+    {
+      "path": "tests/evaluation/run_validation.py",
+      "sha256": "61aafa6cfc97874d24bf075ce5968dda5b455e6591f14eeac310176f4b6df708",
+      "size": 46724
+    },
+    {
+      "path": "tests/evaluation/test_citation_integrity.py",
+      "sha256": "4085fcdb28ab1103151ff4b2ea1727ef600aee455983ef580e6619ceecf1e58f",
+      "size": 6012
+    },
+    {
+      "path": "tests/evaluation/test_evidence_sufficiency.py",
+      "sha256": "f90979afdb5aaf13f4a8d688df865e74a59c1434e0ab32606a5567e064e13f59",
+      "size": 3316
+    },
+    {
+      "path": "tests/evaluation/test_retrieval_scoping.py",
+      "sha256": "8e6d4bcf636632a52acd415d6d74c2c58555f122f723c0de6919a8dee4b521a9",
+      "size": 3170
+    },
+    {
+      "path": "tests/evaluation/test_timeline_observations.py",
+      "sha256": "06d616640ead51755c7927f2f0600ae3994b9bdb689cd1e0d188372c86a00ad6",
+      "size": 3637
+    },
+    {
+      "path": "tests/evaluation/test_timeline_persistence.py",
+      "sha256": "45ee39635094fe1caebe9a445af9384918937c19a272c23f7df54bdbd4623601",
+      "size": 8215
+    },
+    {
+      "path": "tests/regression/test_audit_hashchain.py",
+      "sha256": "2f6edca88b3bb108e5c559ca912e66b3cf480bedb811fc736c5216a660523603",
+      "size": 1989
+    },
+    {
+      "path": "tests/regression/test_auth_rbac.py",
+      "sha256": "78419b00e2045c09651d0c0fafc992e6686e4afad229976e86524493dba68777",
+      "size": 2010
+    },
+    {
+      "path": "tests/regression/test_auth_token_mode.py",
+      "sha256": "cb7dae605915914ccb2c61b5792b1c5e5073959fb3f0867d16e21b37cac48aad",
+      "size": 2121
+    },
+    {
+      "path": "tests/regression/test_fix1_hermes_retry.py",
+      "sha256": "86a6b26a77926ea2bffc34d3a472abdcd08c058cd4975924e973fa6ccd75e15c",
+      "size": 3126
+    },
+    {
+      "path": "tests/regression/test_fix1_sufficiency_timeline.py",
+      "sha256": "3ccc4e12fb749c19848e870eeb876a128816ab2de6d2378b0d9804acbac4847c",
+      "size": 6453
+    },
+    {
+      "path": "tests/regression/test_fix2_conflict_coverage.py",
+      "sha256": "a5a428044325b09ece215a51ea83ad25c67404c0cf0c8af1bc622978cfa8308c",
+      "size": 4042
+    },
+    {
+      "path": "tests/regression/test_grounding_adversarial.py",
+      "sha256": "4c2b480d9e0147fedcf1819e947de84314b1a3cb622db91cb3de7f43335264dd",
+      "size": 1944
+    },
+    {
+      "path": "tests/regression/test_llm_shadow.py",
+      "sha256": "5724453f9e3c9289025ac0679634090734879be27a3e2305f6c29889292583b6",
+      "size": 3629
+    },
+    {
+      "path": "tests/regression/test_regression.py",
+      "sha256": "e0ac955e14186209591afec80e2436f60305cdd45335da45e5a544b58fa1ff0e",
+      "size": 4621
+    },
+    {
+      "path": "tests/regression/test_reliability_atomicity_fk_kg.py",
+      "sha256": "8dd0686d660c67b6738db21506e4704a8f548e0225f290dd909c65110596b721",
+      "size": 5091
+    },
+    {
+      "path": "tests/regression/test_resource_authorization.py",
+      "sha256": "27d1fb7a8f98b62862c6b2df6bfb1edcff5045c57449ef0ae77ba600104c918d",
+      "size": 1554
+    },
+    {
+      "path": "tests/unit/providers/test_hermes_proxy.py",
+      "sha256": "8be48206901d206d8451282f8055770d293cc0e731661b0892da01466e9359ce",
+      "size": 8815
+    },
+    {
+      "path": "tests/unit/test_agents.py",
+      "sha256": "00715ca939611fc79d8320ba2d314189d525372af60ef283e8111ddfbadefad9",
+      "size": 15254
+    },
+    {
+      "path": "tests/unit/test_document_storage.py",
+      "sha256": "ca76a39b9155c31436ce55d302c623fa7f339f551ca53c82ed20ddf8358d4a73",
+      "size": 3724
+    },
+    {
+      "path": "tests/unit/test_domain_models.py",
+      "sha256": "1217dca5f2acbd1f5026a388ca4f950768ce757f0e1724a2ba43424678ccda7c",
+      "size": 14217
+    },
+    {
+      "path": "tests/unit/test_evidence_repository.py",
+      "sha256": "61fd7180cb1eadadb3c8bfaa7654bb8dc694eabdb4277d28dd2c429d086d149e",
+      "size": 1545
+    },
+    {
+      "path": "tests/unit/test_governance.py",
+      "sha256": "fcb7c03f34bee672eb191b8cf10044ae7b27fc66605df38c8e6e0e4f97086360",
+      "size": 9598
+    },
+    {
+      "path": "tests/unit/test_ingestion.py",
+      "sha256": "41132331061c661002ca744cadb06e33a817534b3f6a38c939e010e0185937c5",
+      "size": 4055
+    },
+    {
+      "path": "tests/unit/test_knowledge_graph.py",
+      "sha256": "957836d096d65bc78d5a8fa67986abed0785a2d6cf279f5a44247c6bb5cb7bc0",
+      "size": 6425
+    },
+    {
+      "path": "tests/unit/test_retrieval.py",
+      "sha256": "02438cd7aefe8a9380f9a0a903781398999d2f290bf6723a1453d9da7efbd9bb",
+      "size": 8934
+    },
+    {
+      "path": "tests/unit/test_settings.py",
+      "sha256": "554182d44cce6ee5dfc582adb2652eefca17086897ae8083b9142152869ab8c5",
+      "size": 1430
+    },
+    {
+      "path": "tests/unit/test_sqlite.py",
+      "sha256": "e924f51963cd07ace3cc048ffed1840a7d5f83c789cd597d2c8509875063ee12",
+      "size": 4624
+    }
+  ]
+}

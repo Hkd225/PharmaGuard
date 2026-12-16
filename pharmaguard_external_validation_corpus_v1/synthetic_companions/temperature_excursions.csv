@@ -1,0 +1,2 @@
+timestamp,location,sensor,value,unit,limit,note
+2026-11-02 10:05:00,WH-01,T-101,28.4,C,25.0,SYNTHETIC - not an actual record

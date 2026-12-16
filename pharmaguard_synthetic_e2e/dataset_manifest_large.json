@@ -1,0 +1,31 @@
+{
+  "level": "large",
+  "seed": 20261127,
+  "targets": {
+    "documents": 500,
+    "events": 2500,
+    "batches": 100,
+    "equipment": 30,
+    "locations": 20,
+    "sops": 50,
+    "deviations": 100
+  },
+  "created": 1796002678,
+  "counts": {
+    "documents": 500,
+    "document_versions": 500,
+    "document_chunks": 500,
+    "investigations": 100,
+    "timeline_events": 2526,
+    "evidence": 250,
+    "historical_incidents": 1,
+    "audit_events": 0
+  },
+  "declared_pools": {
+    "batch_ids": 100,
+    "equipment_ids": 30,
+    "locations": 20,
+    "sop_ids": 50,
+    "deviation_ids": 100
+  }
+}

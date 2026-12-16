@@ -1,0 +1,13 @@
+{
+  "seed": 20261128,
+  "chunk_size": 800,
+  "overlap": 100,
+  "core_documents": 27,
+  "queries": 9,
+  "levels": {
+    "medium": 100,
+    "large": 500,
+    "stress": 1000
+  },
+  "note": "Core data frozen; distractors only added per level."
+}

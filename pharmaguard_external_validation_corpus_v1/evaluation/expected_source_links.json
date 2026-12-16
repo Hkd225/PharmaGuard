@@ -1,0 +1,58 @@
+{
+  "SRC-A": {
+    "title": "FDA Data Integrity and Compliance With Drug CGMP: Questions and Answers",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers",
+    "type": "PUBLIC_REGULATORY_REFERENCE",
+    "local_path": "raw/public_regulatory/fda_data_integrity_guidance.html",
+    "original_sha256": "9a72c96bde919b0d7fe3e7d46c53588afce4d55b7aa08d7cee5e2c2dc426a880",
+    "public_case_status_note": ""
+  },
+  "SRC-B": {
+    "title": "21 CFR Part 211 (Current)",
+    "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211",
+    "type": "PUBLIC_REGULATORY_REFERENCE",
+    "local_path": "raw/public_regulatory/ecfr_21cfr211.html",
+    "original_sha256": "29f2ba62f270b347591047d65ab08dd61a4030991b510081e708ba92942da7c0",
+    "public_case_status_note": ""
+  },
+  "SRC-C": {
+    "title": "MHRA GxP Data Integrity Guidance and Definitions",
+    "url": "https://www.gov.uk/government/publications/guidance-on-gxp-data-integrity",
+    "type": "PUBLIC_REGULATORY_REFERENCE",
+    "local_path": "raw/public_regulatory/mhra_gxp_data_integrity.html",
+    "original_sha256": "0b23161efff5f84c356107ea59cc687580c4dafc709f51cf1d9fd73e6bbd0fe8",
+    "public_case_status_note": ""
+  },
+  "SRC-D": {
+    "title": "EudraLex Volume 4 - GMP guidelines",
+    "url": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+    "type": "PUBLIC_REGULATORY_REFERENCE",
+    "local_path": "raw/public_regulatory/eudralex_volume4.html",
+    "original_sha256": "7b4534aa6043e29fab8478f5deed4e2eedb3ceda5447ac56ea732cbf00c51b73",
+    "public_case_status_note": ""
+  },
+  "SRC-E": {
+    "title": "ICH Q9(R1) Quality Risk Management",
+    "url": "https://ich.org/guidelines/q9/",
+    "type": "PUBLIC_REGULATORY_REFERENCE",
+    "local_path": "raw/public_regulatory/ich_q9r1.html",
+    "original_sha256": "7ed85cdb891a4a5a9d60f4b6e998d6b1c33363c9a5289283dbe1f3d438be4d25",
+    "public_case_status_note": ""
+  },
+  "SRC-F": {
+    "title": "FDA Warning Letter - Brassica Pharma Pvt. Ltd.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/brassica-pharma-pvt-ltd-679005-07112024",
+    "type": "PUBLIC_REGULATORY_CASE",
+    "local_path": "raw/public_case_studies/fda_brassica_pharma_warning_letter_2024-07-11.html",
+    "original_sha256": "1fb4973c5485267095d2d5b438be0593ac00e41737bdedf37146ccf903355c03",
+    "public_case_status_note": "Warning-letter status is historical; FDA notes later interactions may change the current status."
+  },
+  "SRC-G": {
+    "title": "FDA Warning Letter - Viatris Inc.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/viatris-inc-690897-12192024",
+    "type": "PUBLIC_REGULATORY_CASE",
+    "local_path": "raw/public_case_studies/fda_viatris_warning_letter_2024-12-19.html",
+    "original_sha256": "122ec8f7a9c13f7a36f63595004b6712375b40e68c1053f9907da323c92393e2",
+    "public_case_status_note": "Warning-letter status is historical; FDA notes later interactions may change the current status."
+  }
+}

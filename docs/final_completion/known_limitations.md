@@ -1,0 +1,11 @@
+# Known Limitations
+- **Deployment:** lokal single-site/single-workstation (SQLite + filesystem); multi-workstation belum dievaluasi.
+- **Storage:** SQLite/filesystem; tidak ada PostgreSQL atau object storage.
+- **Authentication:** akun lokal + token HS256; OIDC eksternal belum dikonfigurasi; tanpa rate limit/revocation list.
+- **Provider:** LLM hanya opsional/Shadow; regression berjalan tanpa provider (127.0.0.1:1); kualitas model live tidak dinilai di sini.
+- **External trust:** checkpoint lokal bukan external immutable storage; AWS KMS/S3 belum.
+- **Measurement pairing:** teks tidak terstruktur dapat menghasilkan abstention.
+- **Export:** browser download E2E belum; font PDF default Latin.
+- **Human evaluation:** NOT PERFORMED.
+- **Independent validation:** NOT PERFORMED.
+- **Regulatory:** bukan GMP-compliant, bukan regulatory validated, bukan production-approved.

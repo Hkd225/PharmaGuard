@@ -1,0 +1,47 @@
+[
+  {
+    "query_id": "Q-S1_TEMP_EXCURSION",
+    "query_text": "temperature excursion storage sensor T-101 limit",
+    "scenario_id": "S1_TEMP_EXCURSION"
+  },
+  {
+    "query_id": "Q-S2_EQUIPMENT_FAILURE",
+    "query_text": "equipment failure mixer calibration EQ-07",
+    "scenario_id": "S2_EQUIPMENT_FAILURE"
+  },
+  {
+    "query_id": "Q-S3_PROCEDURAL_DEVIATION",
+    "query_text": "line clearance batch record operator training SOP",
+    "scenario_id": "S3_PROCEDURAL_DEVIATION"
+  },
+  {
+    "query_id": "Q-S4_MULTIPLE_FACTORS",
+    "query_text": "temperature equipment maintenance combined deviation",
+    "scenario_id": "S4_MULTIPLE_FACTORS"
+  },
+  {
+    "query_id": "Q-S5_NORMAL_OPERATION",
+    "query_text": "within specification monitoring complete normal",
+    "scenario_id": "S5_NORMAL_OPERATION"
+  },
+  {
+    "query_id": "Q-S6_INCOMPLETE_EVIDENCE",
+    "query_text": "unavailable calibration record missing",
+    "scenario_id": "S6_INCOMPLETE_EVIDENCE"
+  },
+  {
+    "query_id": "Q-S7_CONFLICTING_EVIDENCE",
+    "query_text": "conflicting readings same timestamp sensor",
+    "scenario_id": "S7_CONFLICTING_EVIDENCE"
+  },
+  {
+    "query_id": "Q-S8_HISTORICAL_RECURRENCE",
+    "query_text": "historical incident similar prior deviation",
+    "scenario_id": "S8_HISTORICAL_RECURRENCE"
+  },
+  {
+    "query_id": "Q-S9_NORMAL_PARTIAL_COVERAGE",
+    "query_text": "partial coverage period not confirmed",
+    "scenario_id": "S9_NORMAL_PARTIAL_COVERAGE"
+  }
+]

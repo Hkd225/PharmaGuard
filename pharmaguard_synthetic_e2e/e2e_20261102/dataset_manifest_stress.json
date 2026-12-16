@@ -1,0 +1,31 @@
+{
+  "level": "stress",
+  "seed": 20261102,
+  "targets": {
+    "documents": 1000,
+    "events": 5000,
+    "batches": 200,
+    "equipment": 50,
+    "locations": 30,
+    "sops": 100,
+    "deviations": 200
+  },
+  "created": 1796633526,
+  "counts": {
+    "documents": 1000,
+    "document_versions": 1000,
+    "document_chunks": 1000,
+    "investigations": 200,
+    "timeline_events": 5026,
+    "evidence": 500,
+    "historical_incidents": 1,
+    "audit_events": 0
+  },
+  "declared_pools": {
+    "batch_ids": 200,
+    "equipment_ids": 50,
+    "locations": 30,
+    "sop_ids": 100,
+    "deviation_ids": 200
+  }
+}

@@ -1,0 +1,12 @@
+# Independent Review Checklist
+- [ ] Verifikasi source manifest/hash.
+- [ ] Jalankan `pytest tests -q` di environment bersih.
+- [ ] Verifikasi database isolation (`PRAGMA database_list`).
+- [ ] Uji cross-investigation evidence (harus ditolak).
+- [ ] Uji konflik tak terkait (tidak boleh resolve).
+- [ ] Uji AI approval (harus 403).
+- [ ] Uji human approval.
+- [ ] Buka PDF dan DOCX hasil export; verifikasi sitasi.
+- [ ] Periksa audit chain.
+- [ ] Uji backup/restore ke target terpisah.
+- [ ] Catat temuan dengan severity dan reproduksi.

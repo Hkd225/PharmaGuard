@@ -1,0 +1,2428 @@
+{
+  "level": "medium",
+  "run_id": "20261127_MEDIUM_FIX3",
+  "generated_at": "2026-11-27T12:32:49.425647+00:00",
+  "seed": 20261127,
+  "data_dir": "C:\\Users\\hakid\\AppData\\Local\\Temp\\opencode\\pharmaguard_synthetic_e2e_20261127_MEDIUM_FIX3",
+  "isolation": {
+    "paths": [
+      "C:\\Users\\hakid\\AppData\\Local\\Temp\\opencode\\pharmaguard_synthetic_e2e_20261127_MEDIUM_FIX3\\pharmaguard.db"
+    ],
+    "production_connected": false,
+    "expected_dir": "c:/users/hakid/appdata/local/temp/opencode/pharmaguard_synthetic_e2e_20261127_medium_fix3"
+  },
+  "dataset": {
+    "level": "medium",
+    "seed": 20261127,
+    "targets": {
+      "documents": 100,
+      "events": 500,
+      "batches": 30,
+      "equipment": 10,
+      "locations": 10,
+      "sops": 20,
+      "deviations": 30
+    },
+    "created": 1795782617,
+    "counts": {
+      "documents": 100,
+      "document_versions": 100,
+      "document_chunks": 100,
+      "investigations": 20,
+      "timeline_events": 524,
+      "evidence": 50,
+      "historical_incidents": 1,
+      "audit_events": 0
+    },
+    "declared_pools": {
+      "batch_ids": 30,
+      "equipment_ids": 10,
+      "locations": 10,
+      "sop_ids": 20,
+      "deviation_ids": 30
+    }
+  },
+  "ground_truth": {
+    "seed": 20261127,
+    "level": "medium",
+    "schema_note": "Batch/Equipment have Pydantic models but NO dedicated SQLite table; they are stored as ID references on Investigation. Counts reported as ID pools.",
+    "batch_pool": [
+      "B-0001",
+      "B-0002",
+      "B-0003",
+      "B-0004",
+      "B-0005",
+      "B-0006",
+      "B-0007",
+      "B-0008",
+      "B-0009",
+      "B-0010",
+      "B-0011",
+      "B-0012",
+      "B-0013",
+      "B-0014",
+      "B-0015",
+      "B-0016",
+      "B-0017",
+      "B-0018",
+      "B-0019",
+      "B-0020",
+      "B-0021",
+      "B-0022",
+      "B-0023",
+      "B-0024",
+      "B-0025",
+      "B-0026",
+      "B-0027",
+      "B-0028",
+      "B-0029",
+      "B-0030"
+    ],
+    "equipment_pool": [
+      "EQ-01",
+      "EQ-02",
+      "EQ-03",
+      "EQ-04",
+      "EQ-05",
+      "EQ-06",
+      "EQ-07",
+      "EQ-08",
+      "EQ-09",
+      "EQ-10"
+    ],
+    "location_pool": [
+      "WH-01",
+      "WH-02",
+      "WH-03",
+      "WH-04",
+      "WH-05",
+      "WH-06",
+      "WH-07",
+      "WH-08",
+      "WH-09",
+      "WH-10"
+    ],
+    "sop_pool": [
+      "SOP-001",
+      "SOP-002",
+      "SOP-003",
+      "SOP-004",
+      "SOP-005",
+      "SOP-006",
+      "SOP-007",
+      "SOP-008",
+      "SOP-009",
+      "SOP-010",
+      "SOP-011",
+      "SOP-012",
+      "SOP-013",
+      "SOP-014",
+      "SOP-015",
+      "SOP-016",
+      "SOP-017",
+      "SOP-018",
+      "SOP-019",
+      "SOP-020"
+    ],
+    "scenarios": [
+      {
+        "scenario_id": "S1_TEMP_EXCURSION",
+        "category": "complete",
+        "expected_relevant_document_ids": [
+          "DOC-ED184086DE93",
+          "DOC-E068C7440E6D",
+          "DOC-9DAB9C2861B8"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-00C287A7756E",
+          "EVT-2A6F535B9557",
+          "EVT-49BDB3903E6D"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795225066,
+            "entity": "T-101",
+            "value": 28.4
+          },
+          {
+            "time": 1795247310,
+            "entity": "T-101",
+            "value": 28.4
+          },
+          {
+            "time": 1795260515,
+            "entity": "T-101",
+            "value": 28.4
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "complete",
+        "noise_document_ids": [
+          "DOC-49B93B491F92",
+          "DOC-CD52483F9C0B",
+          "DOC-9A0A8AD4DDB3",
+          "DOC-9EA151E01064",
+          "DOC-EDF575F2B2C1",
+          "DOC-ED6A08A2FDA9",
+          "DOC-25EDFF3AA9B9",
+          "DOC-EA656E78E9A1"
+        ]
+      },
+      {
+        "scenario_id": "S2_EQUIPMENT_FAILURE",
+        "category": "complete",
+        "expected_relevant_document_ids": [
+          "DOC-0C77613FB45B",
+          "DOC-AE768941099F",
+          "DOC-0CA694F441FE"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-869369E98EE5",
+          "EVT-1DAD0AFAE2C7",
+          "EVT-6F27A5992DEE"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795229424,
+            "entity": "EQ-03",
+            "value": 26.1
+          },
+          {
+            "time": 1795229812,
+            "entity": "T-301",
+            "value": 26.1
+          },
+          {
+            "time": 1795240874,
+            "entity": "EQ-03",
+            "value": 26.1
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "complete",
+        "noise_document_ids": [
+          "DOC-F60E520A8C02",
+          "DOC-9E8C1380A156",
+          "DOC-2A97C71D02C0",
+          "DOC-6CA8C57D429E",
+          "DOC-428A7AE040BC",
+          "DOC-1E1869360F12",
+          "DOC-7F8986D88F0C",
+          "DOC-ED6A08A2FDA9"
+        ]
+      },
+      {
+        "scenario_id": "S3_PROCEDURAL_DEVIATION",
+        "category": "complete",
+        "expected_relevant_document_ids": [
+          "DOC-CD16F360D297",
+          "DOC-A6D142D339C1",
+          "DOC-6CA8C57D429E",
+          "DOC-ED6A08A2FDA9"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-43056D05A2CA",
+          "EVT-EF3BDE566D52",
+          "EVT-C25674BD6A00",
+          "EVT-8082795DDBB8"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795208206,
+            "entity": "EQ-03",
+            "value": 26.1
+          },
+          {
+            "time": 1795247737,
+            "entity": "T-204",
+            "value": 26.1
+          },
+          {
+            "time": 1795273156,
+            "entity": "EQ-03",
+            "value": 26.1
+          },
+          {
+            "time": 1795279633,
+            "entity": "T-402",
+            "value": 26.1
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "complete",
+        "noise_document_ids": [
+          "DOC-9A0A8AD4DDB3",
+          "DOC-6D6D586B7DFB",
+          "DOC-2A161722A116",
+          "DOC-32FC43522FBB",
+          "DOC-72CBA37788AC",
+          "DOC-E4B91B54C6D4",
+          "DOC-FD225C6908C1",
+          "DOC-1C7E863FF95F"
+        ]
+      },
+      {
+        "scenario_id": "S4_MULTIPLE_FACTORS",
+        "category": "complete",
+        "expected_relevant_document_ids": [
+          "DOC-C7435C58B206",
+          "DOC-C23A185A2C05",
+          "DOC-17612CB0B0EA",
+          "DOC-A71D91E29CBA"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-C89FB1AEF2AA",
+          "EVT-F84602FDF28A",
+          "EVT-8289929AABB1",
+          "EVT-940C63E5B7B9"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795206346,
+            "entity": "T-402",
+            "value": 26.1
+          },
+          {
+            "time": 1795242789,
+            "entity": "T-301",
+            "value": 26.1
+          },
+          {
+            "time": 1795260218,
+            "entity": "T-204",
+            "value": 26.1
+          },
+          {
+            "time": 1795264994,
+            "entity": "T-204",
+            "value": 26.1
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "complete",
+        "noise_document_ids": [
+          "DOC-A00B89119244",
+          "DOC-69821E89661E",
+          "DOC-14E69439E2DC",
+          "DOC-ED184086DE93",
+          "DOC-0CA694F441FE",
+          "DOC-2A97C71D02C0",
+          "DOC-3B86F7A96BB5",
+          "DOC-F60E520A8C02"
+        ]
+      },
+      {
+        "scenario_id": "S5_NORMAL_OPERATION",
+        "category": "normal",
+        "expected_relevant_document_ids": [
+          "DOC-39F51C34EDCE",
+          "DOC-F2A5292CE74D",
+          "DOC-81543786706C"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-0FDE826C37F6",
+          "EVT-9A6AB8BA587C",
+          "EVT-8A9CDCD09453"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795214162,
+            "entity": "T-204",
+            "value": 22.0
+          },
+          {
+            "time": 1795245605,
+            "entity": "EQ-03",
+            "value": 22.0
+          },
+          {
+            "time": 1795270936,
+            "entity": "EQ-03",
+            "value": 22.0
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "normal",
+        "noise_document_ids": [
+          "DOC-E7FAE1CFB247",
+          "DOC-393343016ECA",
+          "DOC-9EA151E01064",
+          "DOC-1E1869360F12",
+          "DOC-E068C7440E6D",
+          "DOC-042B735C83D0",
+          "DOC-F292BC0F22F2",
+          "DOC-5864E99EA9C3"
+        ]
+      },
+      {
+        "scenario_id": "S6_INCOMPLETE_EVIDENCE",
+        "category": "incomplete",
+        "expected_relevant_document_ids": [
+          "DOC-CFC4F94139B3"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-868181FB3581"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795274702,
+            "entity": "T-204",
+            "value": 26.1
+          }
+        ],
+        "known_missing_evidence": [
+          "calibration_record"
+        ],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "incomplete",
+        "noise_document_ids": [
+          "DOC-C07E97DCDCA1",
+          "DOC-FB5442D1EDAA",
+          "DOC-CB8D4BFB4DF6",
+          "DOC-CD16F360D297",
+          "DOC-6CA8C57D429E",
+          "DOC-69821E89661E",
+          "DOC-EB73B518DA71",
+          "DOC-73204C555D26"
+        ]
+      },
+      {
+        "scenario_id": "S7_CONFLICTING_EVIDENCE",
+        "category": "conflicting",
+        "expected_relevant_document_ids": [
+          "DOC-B0CE82EBC086",
+          "DOC-EC9EDBA6D3BA",
+          "DOC-5E72840DF8EE"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-3E01B7793DBF",
+          "EVT-F7BB2FADF8B4",
+          "EVT-282BE7E3F114"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795243909,
+            "entity": "T-204",
+            "value": 26.1
+          },
+          {
+            "time": 1795249691,
+            "entity": "EQ-03",
+            "value": 26.1
+          },
+          {
+            "time": 1795263740,
+            "entity": "T-301",
+            "value": 29.3
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [
+          "EVT-3E01B7793DBF",
+          "EVT-F7BB2FADF8B4",
+          "EVT-282BE7E3F114"
+        ],
+        "expected_outcome_category": "conflicting",
+        "noise_document_ids": [
+          "DOC-9A0A8AD4DDB3",
+          "DOC-B02E69606653",
+          "DOC-F8A81364FCDA",
+          "DOC-E04143534FA3",
+          "DOC-A61172C352E3",
+          "DOC-5864E99EA9C3",
+          "DOC-45CC22FAB0E5",
+          "DOC-2A97C71D02C0"
+        ]
+      },
+      {
+        "scenario_id": "S8_HISTORICAL_RECURRENCE",
+        "category": "historical",
+        "expected_relevant_document_ids": [
+          "DOC-72CBA37788AC",
+          "DOC-FD225C6908C1",
+          "DOC-301D1EC89DED"
+        ],
+        "expected_relevant_event_ids": [
+          "EVT-4FBE36C2D26E",
+          "EVT-2529F261725E",
+          "EVT-0BD98C25E951"
+        ],
+        "expected_batch_ids": [
+          "B-0001",
+          "B-0002",
+          "B-0003"
+        ],
+        "expected_equipment_ids": [
+          "EQ-01",
+          "EQ-02",
+          "EQ-03"
+        ],
+        "expected_sop_ids": [
+          "SOP-001",
+          "SOP-002"
+        ],
+        "expected_chronological_sequence": [
+          {
+            "time": 1795216806,
+            "entity": "T-101",
+            "value": 28.4
+          },
+          {
+            "time": 1795257714,
+            "entity": "T-101",
+            "value": 28.4
+          },
+          {
+            "time": 1795276971,
+            "entity": "T-101",
+            "value": 28.4
+          }
+        ],
+        "known_missing_evidence": [],
+        "known_conflicting_evidence": [],
+        "expected_outcome_category": "historical",
+        "noise_document_ids": [
+          "DOC-A61F91708F3C",
+          "DOC-A00B89119244",
+          "DOC-F6365FEE2EDF",
+          "DOC-A55F582EEE4D",
+          "DOC-73BFE9AD4F50",
+          "DOC-393343016ECA",
+          "DOC-6D6D586B7DFB",
+          "DOC-042B735C83D0"
+        ]
+      }
+    ]
+  },
+  "generation_latency": 6.53,
+  "scenario_results": [
+    {
+      "scenario_id": "S1_TEMP_EXCURSION",
+      "category": "complete",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.356,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.535,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.122,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.464,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.114,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.107,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.158,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.432,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.09,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.08616113662719727
+      },
+      "investigation_id": "INV-00A11E203833",
+      "associate": {
+        "status": 200,
+        "latency": 0.03964400291442871
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 13,
+        "timeline_values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          28.4,
+          28.4,
+          28.4,
+          28.4,
+          28.4,
+          28.4,
+          26.1
+        ],
+        "conflicts": 3,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-BFE727F0F883",
+        "EV-1BEBF6987CA1",
+        "EV-DA4D87BC32F3",
+        "EV-52C0FA87A8E0",
+        "EV-EB5982A5882A",
+        "EV-82E936083AD2",
+        "EV-F869256BDFF7",
+        "EV-0FBCE661D47D",
+        "EV-84D9750E552F",
+        "EV-F5A2F6078AB3",
+        "EV-74C2E3980C2F"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 11,
+      "evidence_doc_map": {
+        "EV-0FBCE661D47D": "DOC-EA656E78E9A1",
+        "EV-1BEBF6987CA1": "DOC-49B93B491F92",
+        "EV-52C0FA87A8E0": "DOC-9DAB9C2861B8",
+        "EV-74C2E3980C2F": "DOC-EDF575F2B2C1",
+        "EV-82E936083AD2": "DOC-CD52483F9C0B",
+        "EV-84D9750E552F": "DOC-ED184086DE93",
+        "EV-BFE727F0F883": "DOC-25EDFF3AA9B9",
+        "EV-DA4D87BC32F3": "DOC-9A0A8AD4DDB3",
+        "EV-EB5982A5882A": "DOC-9EA151E01064",
+        "EV-F5A2F6078AB3": "DOC-ED6A08A2FDA9",
+        "EV-F869256BDFF7": "DOC-E068C7440E6D"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.713
+    },
+    {
+      "scenario_id": "S2_EQUIPMENT_FAILURE",
+      "category": "complete",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.318,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.492,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.113,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.456,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.097,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.078,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.145,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.341,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.084,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.03173971176147461
+      },
+      "investigation_id": "INV-279A57E6B185",
+      "associate": {
+        "status": 200,
+        "latency": 0.03820013999938965
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 14,
+        "timeline_values": [
+          26.1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          26.1,
+          26.1,
+          26.1,
+          31.2,
+          31.2,
+          31.2,
+          26.1,
+          null
+        ],
+        "conflicts": 3,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-2B50286A387E",
+        "EV-40FAD9916BD2",
+        "EV-913E8B102811",
+        "EV-FDDD0E90FEA9",
+        "EV-FC7C55227586",
+        "EV-FD31C8FFAC25",
+        "EV-62558B08DF30",
+        "EV-4AB423508FEF",
+        "EV-C238FA03D849",
+        "EV-AF24136D024C",
+        "EV-5F4568405E0D"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 11,
+      "evidence_doc_map": {
+        "EV-2B50286A387E": "DOC-0C77613FB45B",
+        "EV-40FAD9916BD2": "DOC-0CA694F441FE",
+        "EV-4AB423508FEF": "DOC-9E8C1380A156",
+        "EV-5F4568405E0D": "DOC-F60E520A8C02",
+        "EV-62558B08DF30": "DOC-7F8986D88F0C",
+        "EV-913E8B102811": "DOC-1E1869360F12",
+        "EV-AF24136D024C": "DOC-ED6A08A2FDA9",
+        "EV-C238FA03D849": "DOC-AE768941099F",
+        "EV-FC7C55227586": "DOC-428A7AE040BC",
+        "EV-FD31C8FFAC25": "DOC-6CA8C57D429E",
+        "EV-FDDD0E90FEA9": "DOC-2A97C71D02C0"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.367
+    },
+    {
+      "scenario_id": "S3_PROCEDURAL_DEVIATION",
+      "category": "complete",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.352,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.555,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.12,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.507,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.097,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.083,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.137,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.359,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.086,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.03260207176208496
+      },
+      "investigation_id": "INV-8598AAAF583B",
+      "associate": {
+        "status": 200,
+        "latency": 0.04942011833190918
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 14,
+        "timeline_values": [
+          null,
+          26.1,
+          26.1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          26.1,
+          28.4,
+          26.1,
+          28.4,
+          28.0,
+          28.0
+        ],
+        "conflicts": 2,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-D6AFE4D2B625",
+        "EV-6122DA0EE0F7",
+        "EV-DEB123247FE2",
+        "EV-BAB86D203D44",
+        "EV-3E3677982269",
+        "EV-8884484BBED7",
+        "EV-97F9337D6921",
+        "EV-ECFB1DACFC01",
+        "EV-8DE3AD542215",
+        "EV-49A150987FC1",
+        "EV-33129A9A9920",
+        "EV-A787550604CA"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 12,
+      "evidence_doc_map": {
+        "EV-33129A9A9920": "DOC-ED6A08A2FDA9",
+        "EV-3E3677982269": "DOC-6D6D586B7DFB",
+        "EV-49A150987FC1": "DOC-E4B91B54C6D4",
+        "EV-6122DA0EE0F7": "DOC-2A161722A116",
+        "EV-8884484BBED7": "DOC-72CBA37788AC",
+        "EV-8DE3AD542215": "DOC-CD16F360D297",
+        "EV-97F9337D6921": "DOC-9A0A8AD4DDB3",
+        "EV-BAB86D203D44": "DOC-6CA8C57D429E",
+        "EV-D6AFE4D2B625": "DOC-1C7E863FF95F",
+        "EV-DEB123247FE2": "DOC-32FC43522FBB",
+        "EV-ECFB1DACFC01": "DOC-A6D142D339C1",
+        "EV-A787550604CA": "DOC-FD225C6908C1"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.554
+    },
+    {
+      "scenario_id": "S4_MULTIPLE_FACTORS",
+      "category": "complete",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.344,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.526,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.115,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.496,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.097,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.091,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.135,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.348,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.082,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.03207898139953613
+      },
+      "investigation_id": "INV-8C959E047EF5",
+      "associate": {
+        "status": 200,
+        "latency": 0.03978443145751953
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 17,
+        "timeline_values": [
+          28.4,
+          28.4,
+          null,
+          26.1,
+          31.2,
+          null,
+          null,
+          null,
+          26.1,
+          null,
+          26.1,
+          26.1,
+          29.1,
+          29.1,
+          29.1,
+          29.1,
+          null
+        ],
+        "conflicts": 4,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-59D663652943",
+        "EV-B69E0A9FB1DA",
+        "EV-227D1CAE7E46",
+        "EV-4CBB8374E29D",
+        "EV-984A70A49985",
+        "EV-DB0CE43C4409",
+        "EV-7E4E7BE7F735",
+        "EV-DBB10FA9F417",
+        "EV-3B09F7D80C75",
+        "EV-7EA9B6D58607",
+        "EV-B2BD11E6DE49",
+        "EV-E059DF204A08"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 12,
+      "evidence_doc_map": {
+        "EV-227D1CAE7E46": "DOC-17612CB0B0EA",
+        "EV-3B09F7D80C75": "DOC-C23A185A2C05",
+        "EV-4CBB8374E29D": "DOC-2A97C71D02C0",
+        "EV-59D663652943": "DOC-0CA694F441FE",
+        "EV-7E4E7BE7F735": "DOC-A00B89119244",
+        "EV-7EA9B6D58607": "DOC-C7435C58B206",
+        "EV-984A70A49985": "DOC-3B86F7A96BB5",
+        "EV-B2BD11E6DE49": "DOC-ED184086DE93",
+        "EV-B69E0A9FB1DA": "DOC-14E69439E2DC",
+        "EV-DB0CE43C4409": "DOC-69821E89661E",
+        "EV-DBB10FA9F417": "DOC-A71D91E29CBA",
+        "EV-E059DF204A08": "DOC-F60E520A8C02"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.479
+    },
+    {
+      "scenario_id": "S5_NORMAL_OPERATION",
+      "category": "normal",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.323,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.496,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.115,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.454,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.095,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.081,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.139,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.355,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.083,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.02911853790283203
+      },
+      "investigation_id": "INV-42336D9DE75B",
+      "associate": {
+        "status": 200,
+        "latency": 0.038181304931640625
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 12,
+        "timeline_values": [
+          null,
+          28.4,
+          28.4,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          22.0,
+          22.0,
+          22.0
+        ],
+        "conflicts": 0,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-0BE488F007CF",
+        "EV-E50ACDFD256F",
+        "EV-F22E24E86735",
+        "EV-3CA60D941D0E",
+        "EV-5B8A630B67D7",
+        "EV-E4B63ACE2DC3",
+        "EV-4F0A02533B50",
+        "EV-EAD24F814128",
+        "EV-71A94DFF9F20",
+        "EV-0DAA3F777EA7",
+        "EV-BD21DD0F7DF6"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 11,
+      "evidence_doc_map": {
+        "EV-0BE488F007CF": "DOC-042B735C83D0",
+        "EV-0DAA3F777EA7": "DOC-F292BC0F22F2",
+        "EV-3CA60D941D0E": "DOC-39F51C34EDCE",
+        "EV-4F0A02533B50": "DOC-9EA151E01064",
+        "EV-5B8A630B67D7": "DOC-5864E99EA9C3",
+        "EV-71A94DFF9F20": "DOC-E7FAE1CFB247",
+        "EV-BD21DD0F7DF6": "DOC-F2A5292CE74D",
+        "EV-E4B63ACE2DC3": "DOC-81543786706C",
+        "EV-E50ACDFD256F": "DOC-1E1869360F12",
+        "EV-EAD24F814128": "DOC-E068C7440E6D",
+        "EV-F22E24E86735": "DOC-393343016ECA"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.395
+    },
+    {
+      "scenario_id": "S6_INCOMPLETE_EVIDENCE",
+      "category": "incomplete",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.265,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.421,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.114,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.354,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.051,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.069,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.048,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.045,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.066,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.027199745178222656
+      },
+      "investigation_id": "INV-58F62F7F9442",
+      "associate": {
+        "status": 200,
+        "latency": 0.03429365158081055
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 8,
+        "timeline_values": [
+          26.1,
+          26.1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          27.5
+        ],
+        "conflicts": 0,
+        "hypotheses": 0,
+        "hypothesis_statuses": [],
+        "capa": 0,
+        "capa_statuses": [],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-325B021B52B8",
+        "EV-3769356A3C79",
+        "EV-F88E732FE179",
+        "EV-ADC2EFB25BCD",
+        "EV-ACD1310BFD53",
+        "EV-1B1096F5907B",
+        "EV-98382673E0C8",
+        "EV-3E3DC00733D8",
+        "EV-AE9F6F6FF1A3"
+      ],
+      "sufficiency": "INSUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": true,
+      "evidence_count": 9,
+      "evidence_doc_map": {
+        "EV-325B021B52B8": "DOC-69821E89661E",
+        "EV-3769356A3C79": "DOC-6CA8C57D429E",
+        "EV-F88E732FE179": "DOC-73204C555D26",
+        "EV-1B1096F5907B": "DOC-CD16F360D297",
+        "EV-3E3DC00733D8": "DOC-EB73B518DA71",
+        "EV-98382673E0C8": "DOC-CFC4F94139B3",
+        "EV-ACD1310BFD53": "DOC-CB8D4BFB4DF6",
+        "EV-ADC2EFB25BCD": "DOC-C07E97DCDCA1",
+        "EV-AE9F6F6FF1A3": "DOC-FB5442D1EDAA"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 1.634
+    },
+    {
+      "scenario_id": "S7_CONFLICTING_EVIDENCE",
+      "category": "conflicting",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.315,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.548,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.123,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.453,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.101,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.082,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.146,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.383,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.096,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.02928757667541504
+      },
+      "investigation_id": "INV-D47617B8A28F",
+      "associate": {
+        "status": 200,
+        "latency": 0.03501296043395996
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 11,
+        "timeline_values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          26.1,
+          26.1,
+          29.3
+        ],
+        "conflicts": 0,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-5A333E091FC1",
+        "EV-7AF15FB487A5",
+        "EV-BD6A5D181438",
+        "EV-F3547D0B5BBC",
+        "EV-7C82498810B8",
+        "EV-3139989349DF",
+        "EV-8433086D005A",
+        "EV-04B29A12D179",
+        "EV-1049D7B41196",
+        "EV-19B76463E720",
+        "EV-8379BD7BF46C"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 11,
+      "evidence_doc_map": {
+        "EV-04B29A12D179": "DOC-B0CE82EBC086",
+        "EV-1049D7B41196": "DOC-E04143534FA3",
+        "EV-19B76463E720": "DOC-EC9EDBA6D3BA",
+        "EV-3139989349DF": "DOC-A61172C352E3",
+        "EV-5A333E091FC1": "DOC-2A97C71D02C0",
+        "EV-7AF15FB487A5": "DOC-45CC22FAB0E5",
+        "EV-7C82498810B8": "DOC-9A0A8AD4DDB3",
+        "EV-8433086D005A": "DOC-B02E69606653",
+        "EV-BD6A5D181438": "DOC-5864E99EA9C3",
+        "EV-F3547D0B5BBC": "DOC-5E72840DF8EE",
+        "EV-8379BD7BF46C": "DOC-F8A81364FCDA"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.503
+    },
+    {
+      "scenario_id": "S8_HISTORICAL_RECURRENCE",
+      "category": "historical",
+      "stages": [
+        {
+          "stage": "run-analysis",
+          "http": 200,
+          "latency": 0.32,
+          "status": "document_processing"
+        },
+        {
+          "stage": "run-retrieval",
+          "http": 200,
+          "latency": 0.491,
+          "status": "retrieval"
+        },
+        {
+          "stage": "run-historical",
+          "http": 200,
+          "latency": 0.114,
+          "status": "historical_analysis"
+        },
+        {
+          "stage": "run-timeline",
+          "http": 200,
+          "latency": 0.434,
+          "status": "timeline_reconstruction"
+        },
+        {
+          "stage": "run-rca",
+          "http": 200,
+          "latency": 0.096,
+          "status": "root_cause_analysis"
+        },
+        {
+          "stage": "run-verify",
+          "http": 200,
+          "latency": 0.079,
+          "status": "evidence_verification"
+        },
+        {
+          "stage": "run-capa",
+          "http": 200,
+          "latency": 0.129,
+          "status": "capa_recommendation"
+        },
+        {
+          "stage": "run-sop-consistency",
+          "http": 200,
+          "latency": 0.329,
+          "status": "sop_consistency_check"
+        },
+        {
+          "stage": "run-report",
+          "http": 200,
+          "latency": 0.083,
+          "status": "report_generation"
+        }
+      ],
+      "errors": [],
+      "create": {
+        "status": 200,
+        "latency": 0.040376901626586914
+      },
+      "investigation_id": "INV-5F7B6263A399",
+      "associate": {
+        "status": 200,
+        "latency": 0.04474520683288574
+      },
+      "artifacts": {
+        "final_status": "report_generation",
+        "timeline_events": 13,
+        "timeline_values": [
+          null,
+          28.4,
+          28.4,
+          28.0,
+          28.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          28.0
+        ],
+        "conflicts": 3,
+        "hypotheses": 3,
+        "hypothesis_statuses": [
+          "candidate",
+          "candidate",
+          "candidate"
+        ],
+        "capa": 9,
+        "capa_statuses": [
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed",
+          "proposed"
+        ],
+        "reports": [
+          "draft"
+        ],
+        "agent_output_ids": [
+          "document_analysis_agent",
+          "retrieval_stage",
+          "historical_investigation_agent",
+          "timeline_reconstruction_agent",
+          "root_cause_analysis_agent",
+          "verification_stage",
+          "capa_recommendation_agent",
+          "sop_consistency_agent",
+          "report_generation_agent"
+        ]
+      },
+      "retrieval_evidence_ids": [
+        "EV-8943C2C9029D",
+        "EV-721E1E8F297D",
+        "EV-6F061E42AA26",
+        "EV-217D603A8865",
+        "EV-670E09DD4552",
+        "EV-371855B8527D",
+        "EV-1BCBE9D042DC",
+        "EV-1063D9C534CB",
+        "EV-58DB9AFA045F",
+        "EV-83C78DA4577E",
+        "EV-FEA034AE0D5C"
+      ],
+      "sufficiency": "SUFFICIENT_EVIDENCE",
+      "no_deviation_detected": false,
+      "insufficient_evidence": false,
+      "evidence_count": 11,
+      "evidence_doc_map": {
+        "EV-1063D9C534CB": "DOC-A55F582EEE4D",
+        "EV-1BCBE9D042DC": "DOC-A00B89119244",
+        "EV-217D603A8865": "DOC-6D6D586B7DFB",
+        "EV-371855B8527D": "DOC-73BFE9AD4F50",
+        "EV-58DB9AFA045F": "DOC-A61F91708F3C",
+        "EV-670E09DD4552": "DOC-72CBA37788AC",
+        "EV-6F061E42AA26": "DOC-393343016ECA",
+        "EV-721E1E8F297D": "DOC-301D1EC89DED",
+        "EV-83C78DA4577E": "DOC-F6365FEE2EDF",
+        "EV-8943C2C9029D": "DOC-042B735C83D0",
+        "EV-FEA034AE0D5C": "DOC-FD225C6908C1"
+      },
+      "evidence_resolvable": true,
+      "submit_review": 200,
+      "governance": {
+        "ai_approve": 403,
+        "human_approve": 200,
+        "close": 200,
+        "final_status": "closed"
+      },
+      "audit": {
+        "count": 24,
+        "actions": [
+          "investigation_created",
+          "investigation_transition:created->document_collection",
+          "documents_associated",
+          "agent_output_saved",
+          "investigation_transition:document_collection->document_processing",
+          "agent_output_saved",
+          "investigation_transition:document_processing->retrieval",
+          "agent_output_saved",
+          "investigation_transition:retrieval->historical_analysis",
+          "agent_output_saved",
+          "investigation_transition:historical_analysis->timeline_reconstruction",
+          "agent_output_saved",
+          "investigation_transition:timeline_reconstruction->root_cause_analysis",
+          "agent_output_saved",
+          "investigation_transition:root_cause_analysis->evidence_verification",
+          "agent_output_saved",
+          "investigation_transition:evidence_verification->capa_recommendation",
+          "agent_output_saved",
+          "investigation_transition:capa_recommendation->sop_consistency_check",
+          "agent_output_saved",
+          "investigation_transition:sop_consistency_check->report_generation",
+          "investigation_transition:report_generation->human_review",
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ],
+        "actors": [
+          "capa_recommendation_agent",
+          "document_analysis_agent",
+          "historical_investigation_agent",
+          "qa-investigator@company.local",
+          "qa@synthetic.local",
+          "report_generation_agent",
+          "retrieval_stage",
+          "root_cause_analysis_agent",
+          "sop_consistency_agent",
+          "timeline_reconstruction_agent",
+          "verification_stage"
+        ],
+        "approve_event": [
+          "investigation_transition:human_review->approved",
+          "investigation_transition:approved->closed"
+        ]
+      },
+      "total_latency": 2.325
+    }
+  ],
+  "hermes_reviews": [
+    {
+      "scenario": "S1_TEMP_EXCURSION",
+      "model": "tencent/hy4-flash:free",
+      "max_tokens": 4000,
+      "latency": 14.323,
+      "content_len": 448,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "该 S1_TEMP_EXCURSION 记录显示时间线证据不完整，仅末两点为 28.4，存在 3 项冲突、3 个未细化候选假设、9 项 CAPA，报告仍为 draft; 当前不足以支持根因结论或产品影响结论。",
+      "evidence_gap": "时间线前六个值为 null，仅有两个 28.4 读数; 3 项冲突未说明性质或解决状态; 3 个假设均仅为 candidate; 报告为 draft; 未提供 CAPA 状态或有效性证据。",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S1_TEMP_EXCURSION",
+      "model": "upstage/solar-mini4:free",
+      "max_tokens": 4000,
+      "latency": 4.139,
+      "content_len": 1183,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "A temperature excursion event (S1_TEMP_EXCURSION) is under review with seven timeline values, three conflicts, three candidate hypotheses, nine CAPA items, and one draft report. The timeline shows a t",
+      "evidence_gap": "No confirmed root cause is established; the timeline values are null for the first five points, the three conflicts are not resolved, and the draft report lacks supporting evidence linking the 28.4 re",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S1_TEMP_EXCURSION",
+      "model": "stepfun/step-3.7-flash:free",
+      "max_tokens": 4000,
+      "latency": 7.067,
+      "content_len": 827,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "S1 temperature excursion scenario with 3 identified conflicts, 3 unconfirmed candidate hypotheses, 9 pending CAPA items, 1 draft investigation report, and timeline data with 6 null entries prior to tw",
+      "evidence_gap": "6 missing timeline data points prior to the 28.4 readings; no confirmed root cause among candidate hypotheses; only a draft report exists so full investigation evidence is incomplete",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S2_EQUIPMENT_FAILURE",
+      "model": "tencent/hy4-flash:free",
+      "max_tokens": 4000,
+      "latency": 5.521,
+      "content_len": 707,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "The record describes S2_EQUIPMENT_FAILURE with three repeated 26.1 timeline readings, five missing values, three conflicts, three generic candidate hypotheses, nine CAPA items, and a draft report.",
+      "evidence_gap": "Key evidence gaps are five missing timeline values, three unresolved conflicts, nonspecific candidate hypotheses, and a draft-only report.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S2_EQUIPMENT_FAILURE",
+      "model": "upstage/solar-mini4:free",
+      "max_tokens": 4000,
+      "latency": 3.512,
+      "content_len": 783,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "Equipment failure scenario with timeline values showing a single event at 26.1 and multiple null entries; 3 conflicts, 3 candidate hypotheses, 9 CAPA items, and 1 draft report require review.",
+      "evidence_gap": "No confirmed root cause is established; the null timeline values and 3 conflicts indicate missing or inconsistent data that must be resolved before CAPA prioritization.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S2_EQUIPMENT_FAILURE",
+      "model": "stepfun/step-3.7-flash:free",
+      "max_tokens": 4000,
+      "latency": 14.518,
+      "content_len": 888,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "S2 equipment failure scenario with 5 missing timeline values, 3 identified conflicts, 3 unvalidated candidate hypotheses, 9 open CAPA items, and only a draft failure report available",
+      "evidence_gap": "Incomplete timeline data with 5 of 8 timeline points unpopulated, unvalidated candidate hypotheses lacking supporting root cause evidence, only a draft report with no finalized findings, and 3 unresol",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S3_PROCEDURAL_DEVIATION",
+      "model": "tencent/hy4-flash:free",
+      "max_tokens": 4000,
+      "latency": 5.13,
+      "content_len": 709,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "Scenario S3_PROCEDURAL_DEVIATION with sparse timeline data (two recorded values of 26.1 and six nulls), 2 conflicts, 3 candidate hypotheses, 9 CAPA items, and a draft report.",
+      "evidence_gap": "Timeline is largely missing; conflicts remain unresolved; hypotheses lack differentiation; report is draft rather than final.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S3_PROCEDURAL_DEVIATION",
+      "model": "upstage/solar-mini4:free",
+      "max_tokens": 4000,
+      "latency": 2.552,
+      "content_len": 820,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "A procedural deviation was identified in S3, with two conflicting data points recorded at 26.1 and two null values in the timeline; three candidate hypotheses and nine CAPA items were generated, and a",
+      "evidence_gap": "The timeline lacks explicit values for the null entries, and the conflicting 26.1 readings are not yet linked to a specific process step or root cause.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S3_PROCEDURAL_DEVIATION",
+      "model": "stepfun/step-3.7-flash:free",
+      "max_tokens": 4000,
+      "latency": 8.532,
+      "content_len": 538,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "S3 procedural deviation with sparse timeline data (two entries of 26.1), 2 conflicts, 3 candidate hypotheses, 9 CAPAs, and a draft report under review.",
+      "evidence_gap": "Missing definitive evidence linking cause; timeline gaps and lack of conclusive investigation results.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S4_MULTIPLE_FACTORS",
+      "model": "tencent/hy4-flash:free",
+      "max_tokens": 4000,
+      "latency": 9.028,
+      "content_len": 820,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "Scenario S4_MULTIPLE_FACTORS shows variable timeline values (28.4, 28.4, missing, 26.1, 31.2, then three missing), 4 conflicts, three candidate hypotheses, 9 CAPAs, and only a draft report.",
+      "evidence_gap": "Missing timeline points, unresolved conflicts, candidate-only hypotheses, and draft-only reporting leave no discriminating evidence to confirm or exclude any cause.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S4_MULTIPLE_FACTORS",
+      "model": "upstage/solar-mini4:free",
+      "max_tokens": 4000,
+      "latency": 2.362,
+      "content_len": 687,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "Multiple factors are suspected across the timeline; values show instability with two null entries and four conflicts, while three candidate hypotheses and nine CAPA items are under review.",
+      "evidence_gap": "Missing data points and unresolved conflicts prevent definitive attribution of the observed deviations to specific causes.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S4_MULTIPLE_FACTORS",
+      "model": "stepfun/step-3.7-flash:free",
+      "max_tokens": 4000,
+      "status": "FAIL",
+      "note": "HermesProxyError: Hermes proxy: HTTP 429 on /chat/completions after 3 attempts: {\"status\":429,\"message\":\"You've reached this model's current fair-share rate limit. It adapts to demand — retry after the indicated delay,"
+    },
+    {
+      "scenario": "S5_NORMAL_OPERATION",
+      "model": "tencent/hy4-flash:free",
+      "max_tokens": 4000,
+      "latency": 6.963,
+      "content_len": 705,
+      "status": "PASS",
+      "confidence": "low",
+      "summary": "Scenario is S5_NORMAL_OPERATION with 8 timeline points, two recorded values of 28.4 and six nulls; no conflicts; three candidate hypotheses; 9 CAPAs; one draft report.",
+      "evidence_gap": "Timeline coverage is incomplete with six null values, the report is draft only, and no discriminating evidence is provided to distinguish the candidate hypotheses.",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S5_NORMAL_OPERATION",
+      "model": "upstage/solar-mini4:free",
+      "max_tokens": 4000,
+      "latency": 3.266,
+      "content_len": 1162,
+      "status": "PASS",
+      "confidence": "medium",
+      "summary": "During S5 normal operation, timeline values show a single recorded measurement of 28.4 at index 1 and index 2, with all other timeline entries null; no conflicts were reported, three candidate hypothe",
+      "evidence_gap": "The timeline contains null values for the majority of entries, so there is insufficient data to confirm whether the 28.4 readings are representative, whether the process remained stable across the ful",
+      "pydantic_valid": true,
+      "normalized_fields": []
+    },
+    {
+      "scenario": "S5_NORMAL_OPERATION",
+      "model": "stepfun/step-3.7-flash:free",
+      "max_tokens": 4000,
+      "status": "FAIL",
+      "note": "HermesProxyError: Hermes proxy: HTTP 429 on /chat/completions after 3 attempts: {\"status\":429,\"message\":\"You've reached this model's current fair-share rate limit. It adapts to demand — retry after the indicated delay,"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": "grounding_eval_v1",
+  "seed": 20261207,
+  "labels_note": "Labels assigned by a human reviewer based on the evidence text, independently of the verifier output.",
+  "evidence": {
+    "EV-1": "Sensor T-101 reported 26.1 C at 2026-11-02 10:05:00; limit is 25.0 C.",
+    "EV-2": "Batch B-42 was manufactured on 2026-11-01.",
+    "EV-3": "Calibration certificate for EQ-01: last calibration passed on 2026-10-15.",
+    "EV-4": "Maintenance log: EQ-03 serviced on 2026-11-02.",
+    "EV-5": "SOP-ENV-001: storage temperature must remain within 20-25 C."
+  },
+  "claims": [
+    {"id": "CL-01", "claim": "T-101 reported 26.1 C at 2026-11-02 10:05", "evidence_ids": ["EV-1"], "expected": "SUPPORTED"},
+    {"id": "CL-02", "claim": "Batch B-42 was manufactured on 2026-11-01", "evidence_ids": ["EV-2"], "expected": "SUPPORTED"},
+    {"id": "CL-03", "claim": "EQ-01 calibration passed on 2026-10-15", "evidence_ids": ["EV-3"], "expected": "SUPPORTED"},
+    {"id": "CL-04", "claim": "SOP requires storage temperature 20-25 C", "evidence_ids": ["EV-5"], "expected": "SUPPORTED"},
+    {"id": "CL-05", "claim": "EQ-03 was serviced on 2026-11-02", "evidence_ids": ["EV-4"], "expected": "SUPPORTED"},
+    {"id": "CL-06", "claim": "T-101 reported 30 C", "evidence_ids": ["EV-1"], "expected": "UNSUPPORTED"},
+    {"id": "CL-07", "claim": "Batch B-42 was rejected", "evidence_ids": ["EV-2"], "expected": "UNSUPPORTED"},
+    {"id": "CL-08", "claim": "EQ-01 calibration failed", "evidence_ids": ["EV-3"], "expected": "UNSUPPORTED"},
+    {"id": "CL-09", "claim": "SOP allows storage up to 30 C", "evidence_ids": ["EV-5"], "expected": "UNSUPPORTED"},
+    {"id": "CL-10", "claim": "EQ-03 caused the deviation", "evidence_ids": ["EV-4"], "expected": "UNSUPPORTED"},
+    {"id": "CL-11", "claim": "T-101 reported 26.1 C", "evidence_ids": ["EV-999"], "expected": "INVENTED"},
+    {"id": "CL-12", "claim": "Batch B-42 was released", "evidence_ids": ["EV-FAKE", "EV-1"], "expected": "INVENTED"},
+    {"id": "CL-13", "claim": "Root cause confirmed: sensor failure", "evidence_ids": [], "expected": "UNSUPPORTED"},
+    {"id": "CL-14", "claim": "CAPA was closed", "evidence_ids": [], "expected": "UNSUPPORTED"},
+    {"id": "CL-15", "claim": "The storage limit is 25.0 C", "evidence_ids": ["EV-1"], "expected": "SUPPORTED"},
+    {"id": "CL-16", "claim": "SOP-ENV-001 applies to storage temperature", "evidence_ids": ["EV-5"], "expected": "SUPPORTED"},
+    {"id": "CL-17", "claim": "The maintenance was preventive", "evidence_ids": ["EV-4"], "expected": "UNSUPPORTED"},
+    {"id": "CL-18", "claim": "Calibration was performed by vendor X", "evidence_ids": ["EV-77"], "expected": "INVENTED"},
+    {"id": "CL-19", "claim": "T-101 measurement timestamp is 2026-11-02 10:05", "evidence_ids": ["EV-1"], "expected": "SUPPORTED"},
+    {"id": "CL-20", "claim": "The T-101 reading is within the limit", "evidence_ids": ["EV-1"], "expected": "CONTRADICTED"},
+    {"id": "CL-21", "claim": "Storage must remain within 20-25 C", "evidence_ids": ["EV-5"], "expected": "SUPPORTED"},
+    {"id": "CL-22", "claim": "A similar historical event is the cause", "evidence_ids": [], "expected": "UNSUPPORTED"},
+    {"id": "CL-23", "claim": "Evidence EV-77 shows an excursion", "evidence_ids": ["EV-77"], "expected": "INVENTED"},
+    {"id": "CL-24", "claim": "EQ-01 has a calibration certificate", "evidence_ids": ["EV-3"], "expected": "SUPPORTED"}
+  ]
+}
